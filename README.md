@@ -6,10 +6,11 @@ Translations made by Claude - Opus 5.5
 <!-- patch-list:start -->
 ## WonderSwan translation patches — newest first
 
-Every `.bps` / `.ips` WonderSwan translation patch found by [WonderSwan_bps_repo](https://github.com/mariovirgili/WonderSwan_bps_repo) (mariovirgili, Cloogr, Gand46), catalog of 2026-12-08: the newest version of each translation, 161 releases. A game translated by more than one author appears once for each. Gand46 publishes his patches as files in his repositories: one row per repository, with its latest files. This list is updated automatically after each catalog update.
+Every `.bps` / `.ips` WonderSwan translation patch found by [WonderSwan_bps_repo](https://github.com/mariovirgili/WonderSwan_bps_repo) (mariovirgili, Cloogr, Gand46), catalog of 2026-12-08: the newest version of each translation, 162 releases. A game translated by more than one author appears once for each. Gand46 publishes his patches as files in his repositories: one row per repository, with its latest files. This list is updated automatically after each catalog update.
 
 | Date | Author | Game | Release | Patch files | Language |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Terrors 2 | [Terrors 2 - English v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9) | Terrors2.EN.v0.9 | English |
 | 2026-12-08 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Terrors | [Terrors - English v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9) | Terrors.EN.v0.9 | English |
 | 2026-12-07 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Wonder Stadium | [[Release] Wonder Stadium (WonderSwan) - English v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) | Wonder.Stadium.EN.v0.9.1 | English |
 | 2026-12-07 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Wonder Stadium '99 | [[Release] Wonder Stadium '99 (WonderSwan) - English v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9) | Wonder.Stadium.99.EN.v0.9.1 | English |
