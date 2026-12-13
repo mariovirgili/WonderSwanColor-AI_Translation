@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Humming Cat Sound Driver for WonderWitch · history.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 73 / history.txt</div><h1>Humming Cat Sound Driver for WonderWitch</h1><nav class="nav"><a href="../index.html#e2002-73">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Humming Cat Sound Driver for WonderWitch  /  history.txt
+English reference translation  /  WWGP 2002-73
+
+Sound Driver &#x27;Humming Cat&#x27; for WonderWitch
+               Copyright (C) 2002  DOI Hiroyuki
+Change log
+
+•Format
+Release No. Date
+Program-name Version
+· Contents
+
+* If nothing is written in the content field, it is not changed.
+
+•History
+β01				2002/02/10
+	hcatIL		0.01
+· First release.
+
+β02				2002/03/05
+· Other works in the item of &quot;Handling · Disclaimer&quot; of readme.txt
+Adding the handling when embedded.
+	hcatIL		0.02
+· Volume command, corresponding to the detune command.
+· Fix some bugs when playing multiple tracks.
+	hcmml		0.01
+· First version. Only compile score data.
+(No waveform, no envelop)
+	libbcat
+· HummingCat Support, Memory Management, console backdrop
+The function group of temporary release.
+
+β03				2002/03/10
+	hcatIL		0.03
+· Change the scaling setting when the built-in speaker output.
+(You may be able to specify it by the user in the future)
+· Corresponsible for closures.
+· Supports tempo command · default length command.
+	hcmml		0.02
+· Fixed a bug that the affix did not work when the sound length is omitted.
+· Corresponsible for closures.
+· Supports tempo command · default length command.
+· Fix memory release forget to mid-half.
+	libbcat
+
+β04				2002/05/12
+· Change the format of the resource pack. ( Groonga--&gt;0.02)
+Recompile from MML files because there is no compatibility.
+· Added DMC version to 8.26--&gt; 8.27.
+	hcatIL		0.04
+· Remove push/pop before and after BIOS call (other than ax).
+· Waveform switch, Implement volume/sound level envelop switch.
+· Sound length ratio / relative volume / pan pot (absolute / relative) / relative detune /
+Implement pitch shift (absolute/relative).
+· Implement master volume change function.
+· New function_hcat_set_driver_mode.
+· Supports Ch3 noise mode.
+· Supports loop commands.
+· After the performance, fix the bug that you forgot to rewind the score state.
+· After set score data, perform start request before interruption
+Fix bugs that were not played properly when they were put out.
+· Implement pronuncising permission/banning mode.
+	hcmml		0.03
+· When processing the default length command, inside the compiler
+Fixed a bug that had forgotten to change the default sound length.
+· The upper case/lowercase should not be distinguished,
+Fixed a bug that only uppercase accepted.
+· Supports weight/pitch shift.
+· Supports formatting changes in resource packs.
+hcmmlj 0.04 (Starting from 0.04)
+· Rewrite the same level as hcmml 0.03 with Java.
+· Change the description method of command line.
+-In/-Fn/-En/-Sn
+· Corres to the definition of waveform/volume envelop/volume Envelop.
+· Relative volume / pan pot (absolute / relative) / relative detune /
+Supports relative pitch shift.
+· Pack comments supported.
+· Waveform switch, corresponding to volume/sound level envelop switch.
+· Supports noise mode switch.
+· Supports loop commands. (but not nested level)
+· Multiple score description, corresponding to score comments.
+	hcplay		0.01
+· First release.
+	libbcat</div><footer><a href="../index.html#e2002-73">← Entry &amp; downloads</a></footer></main></body></html>

@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BeWitch ver.0.06 · README2.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 26 / README2.htm</div><h1>BeWitch ver.0.06</h1><nav class="nav"><a href="../index.html#e2002-26">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">BeWitch v0.06 [won-wan]
+How to use
+To run the program for WonderWitch with BeWitch
+1. Source file required
+BeWitch is not an emulator for CPU.
+Always require the source of the application.
+2.Include for BeOS
+You need to make a fix to the include file for WonderWitch.
+It may be a bit harder.
+Please make your own because you do not apply for the distribution permission of the modified goods.
+3. Fix source file for the application
+Just add a little bit for BeWitch.
+4. Font file required
+You need to replace fonts built in WonderWitch.
+(maybe) Fortunately Witch is a free Erisa font.
+Prepare according to the explanation after.
+If you don’t see the character, you can move even if you don’
+Specific work
+/boot/home/bewitch/
+1.Install BeWitch on BeOS
+/boot/home/bewitch directory
+BeWitch /boot/home/bewitch/install
+libwitch.so /boot/home/config/lib/
+2.Building a compile environment for BeWitch
+Copy the include file for WonderWitch to /boot/home/bewitch/include/
+Make the following modifications to each include file.
+1
+Change header file definition to BeWitch
+The first two places and one of the last places
+#ifndef _FCNTL_H_ → #ifndef _BW_FCNTL_H_
+to try to ...  . 
+2
+remove far,near pointer
+Take all far,near, or at the beginning of the file
+#define far
+#define near
+to try to ...  . 
+3
+Change int type to sh
+Unsigned int
+4
+Remove duplicate definitions with the include file on BeOS
+Remove the corresponding thing because it actually compiles and swarning appears.
+3. Create font files
+swan is the best to get out of,
+Please make each own because there is a problem with various.
+The format is the 8x8dot font in the 8bytes binary and is arranged in the following order.
+000000-0003ff 1byte-character( ank: 0x00 - 0x7f )
+000400-07ffff 2byte-character(sjis:0x8080-0xffff)
+It makes a very wasteful composition to make the process easier.
+The current file name is &quot;/boot/home/bewitch/font/swanfont&quot;.
+4. Fix source file
+1
+Change line code if necessary.
+(when using backslash at the end of the line, etc.)
+2
+include bw.h at the beginning of each file.
+Add bw_start() to the top of main().
+Return value 0.. success positive.. failure negative.. font file is not found but success
+When the program is finished, add bw_().
+3
+If you want to use the file, please specify the directory in Be.
+Also, please read all memory because mmap is not available.
+(It is not related to the witch capacity because it is not memory emulation)
+Note
+Please use the character code as SJIS.
+Int type is 16bit in WonderWitch, and 32bit in BeOS.
+Use the sh-nick in the bit number.
+5. Recovery link
+Don’t forget to link libwitch.so.
+6. ACTIVITIES
+Run the application after launching BeWitch.
+(We recommend starting from ter.)
+Do not run multiple applications simultaneously.
+BeWitch and application are independently running, even if one of the programs is finished
+The other one will not end. Please note.
+The key is now fixed, as follows:
+x1-4
+Numeric keypad
+y1-4
+Cursor keys
+a
+&#x27;a&#x27;
+b
+&#x27;b&#x27;
+start
+&#x27;s&#x27;
+The position of the x,y key will change when the horizontal display is displayed.
+Running speed changes in the slider.
+key, tick_count, cursor. (Note: sys_wait does not change)
+Start BeWitch
+Next, m-brd was launched
+Reference: start m-brd from ter, end</div><footer><a href="../index.html#e2002-26">← Entry &amp; downloads</a></footer></main></body></html>

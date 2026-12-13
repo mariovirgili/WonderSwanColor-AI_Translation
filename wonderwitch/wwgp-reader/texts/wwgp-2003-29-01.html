@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coven · README.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2003 / No. 29 / README.htm</div><h1>Coven</h1><nav class="nav"><a href="../index.html#e2003-29">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Coven (Console Shell for WonderWitch)
+Coven (Console Shell for WonderWitch)
+ver 1.0.0
+FancyRaRa
+fancyrara@hotmail.com
+http://home4.highway.ne.jp/RaRa/
+Contents
+Overview
+Operation Environment &amp; Creation Environment
+How to create
+How to use
+Screenshot
+Files
+Overview
+Coven is a user shell that replaces Meg, and is a program that executes the commands entered on the console.
+The command is processed using R-R-R-Lital which indirectly librarys the remote shell functions, and is implemented only on the part related to the input and output of the console.
+Because Coven and R.R.al are closely related, R.Rsal itself is integrated as Coven resources.
+In addition, since the indirect library is embedded as a resource, IlibIL is not available so I do load and address resolution of indirect libraries in advance.
+Operation Environment &amp; Creation Environment
+Supported hardware
+Wonder-Rock, Wonder-Row, Wonder-Like, Wonder-Root, Wonder-Square, Wonder-Responsive, Wonder-Edge, Wonder-Hide, Wonder-Own, Wonder-Zoo, Wonder-Level, Wonder-Loot, Wonder, Wonder-It-Row
+System requirements
+Wonder Witch OS ver. 1.2.0
+Compile environment
+Windows2000
+Compiler
+Digital Mars C and C++ ver. 8.28n
+Terminal Software
+Tera Term Pro version 2.3
+The operation check is done only with Wonder-Run Color, but it should work because it is not using the color function.
+*It may work other than the above environment.
+How to create
+Digital Mars C and C++
+src\makefile
+src\ execute make, and create an indirect library
+Changes to makefile (src\makefile)
+###############################################################################
+# makefile for WonderWitch
+#
+# make compile &amp; link
+# make install
+# make clean initialization
+###############################################################################
+###############################################################################
+# User preferences
+###############################################################################
+WWITCH = c:\WWitch WonderWitch path
+WWITCH_INCLUDE = $(WWITCH)\include WonderWitch
+WWITCH_LIB = $(WWITCH)\lib WonderWitch library path
+COMPORT = /com2 Transfer serial port
+COMSPEED = /38400 Transmission speed
+###############################################################################
+# Source Settings
+###############################################################################
+·
+·
+·
+How to use
+Startup method
+Coven.fx to /rom0
+Reboot WonderWitch (start to the Spend screen, Y3)
+*If you want to use Meg, press Y1 and Y4 to start WonderWitch
+Controls
+Select X1 and X3 characters
+Decide by A, Deleted by B
+Run commands with start
+Move cursor on X2 and X4
+Screen scrolling with Y1 and Y3
+Y1 and Y2 and Y3 and Y4 and start simultaneously push restart
+Supported Commands
+R-Synthetic
+*help command shows the corresponding command and how to use it (R)
+Screenshot
+Enter the &quot;HELO&quot; command in Coven and execute it with START button, the result of the R.
+In addition, using Terminal Pro, you can get the processing result like Figure 2-5 by sending HELO command, cd command, ls command, df command, and ps command.
+In each figure, the left side is interactive mode, and the right side is the result of non-interactive mode, and in interactive mode, it outputs in Japanese.
+Screenshots of sample programs
+HELO command (Figure 1)
+HELO command (Figure 2)
+ls command (Figure 3)
+df command (Figure 4)
+ps command (Figure 5)
+Files
+coven.fx
+User shell body
+README\
+Documentation
+┣ df1.png
+┣ df2.png
+┣ HELO.png
+┣ HELO1.png
+┣ HELO2.png
+┣ ls1.png
+┣ ls2.png
+┣ ps1.png
+┣ ps2.png
+┗ README.htm
+Coven documentation
+src\
+User shell source file
+┣ coven.cf
+┣ io_func.c
+┣ io_func.h
+┣ main.c
+┣ makefile
+┣ remote.h
+┣ remote.il
+┗ shell_il.c
+makefnt file
+Make-up File
+RemoteIL Header
+RemoteIL
+RunnableIL Structure</div><footer><a href="../index.html#e2003-29">← Entry &amp; downloads</a></footer></main></body></html>

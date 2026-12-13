@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Humming Cat Sound Driver for WonderWitch · function.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 73 / function.txt</div><h1>Humming Cat Sound Driver for WonderWitch</h1><nav class="nav"><a href="../index.html#e2002-73">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Humming Cat Sound Driver for WonderWitch  /  function.txt
+English reference translation  /  WWGP 2002-73
+
+• Function Commentary
+__hcat_calc_workarea_size Calibrate work area size
+__hcat_init Initialize drivers
+__hcat_release Free Driver
+__hcat_chain_hook Chain/Unlock interrupt hucks (unmounted)
+__hcat_get_workarea Get the address of the work area
+__hcat_set_waveform Set waveform data
+__hcat_set_ampenv Set the volume envelop
+__hcat_set_pchenv Set the sound level envelop
+__hcat_assign_track Assign tracks to slots
+__hcat_set_score Set score data
+__hcat_check_status Check the status of the performance
+__hcat_play Play from the top
+__hcat_continue Resume Performance
+__hcat_stop Stop playing
+__hcat_enable_output Pronuncising (34)
+__hcat_change_speed Change the speed of the performance
+__hcat_change_mastervol Change Master Volume
+__hcat_start_cs Start a conduct sequence (unimplemented)
+__hcat_stop_cs Stop the conduct sequence (unimplemented)
+__hcat_set_driver_mode Setting Driver Operating Mode
+
+__hcat_calc_workarea_size { Specify the size of the work area }
+Input: [BP+ 6](w) = number of slots to be secure
+[BP+ 8](w)=Number of tracks to be secure
+Output: AX=Work area size
+Operation: Slots · From Tracks, Work Area Size
+Calculator
+__hcat_init can be used before calling.
+(it doesn’t mean it)
+
+__hcat_init { initialize the driver }
+Input: [BP+ 6](d)=far pointer to intvector_t type structure
+[BP+10](d)=far pointer to the top of the work area (0:0 is secure from IRAM)
+[BP+14](w)=Number of slots to be secure
+[BP+16](w)=Number of tracks to be secure
+[BP+18](w)=Interrupted Frequency
+[BP+20](w)=SRAM bank number of user process
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Initialize the work area used by the driver.
+The work area is paragraph boundary (16 bytes)
+must be aligned.
+If the address of the work area is not specified,
+Automatically secures from IRAM. (Not tested)
+Specify the total number of tracks to be used in all slots.
+Connection to interrupt hucks is on the user process side
+__hcat_init is intvector_t type structure
+set the data you need, so it is
+Please register with Hock.
+
+__hcat_n { free driver }
+Input: None
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Free Driver.
+Before calling this function, unsubscribe the interrupt foot
+Please do it.
+
+__hcat_chain_n { chain/uncheck interrupt fock }
+Input: [BP+ 6](d)=far pointer to intvector_t type structure
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Chains the specified routine behind the driver.
+Whenever interrupted, the routine after the driver is processed
+Called.
+Passing the NULL pointer, unchained.
+
+__hcat_get_workarea { get the address of the work area }
+Input: None
+Output: DX: AX = Head address of work area (far pointer)
+(Nur (0000:0000) is returned when error occurs.
+Operation: The first address of the work area that the driver uses
+Get.
+In principle, writing is prohibited for work area.
+If the work area is rewritten during the driver operation,
+What&#x27;s happening is not known.
+
+__hcat_set_waveform { Set Waveform data }
+Input: [BP+ 6](w)=Corrugated Data Number
+[BP+ 8](d)=far pointer to waveform data
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Set waveform data.
+
+__hcat_set_ampenv { Set volume envelop }
+Input: [BP+ 6](w)=Volume Envelop Number
+[BP+ 8](d)=far pointer to volume envelop
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Set the volume envelop.
+
+__hcat_set_pchenv { Set the sampling envelop }
+Input: [BP+ 6](w) = ontei enberee
+[BP+ 8](d)=far pointer to the pitch envelop
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Set the pitch envelop.
+
+__hcat_assign_track { assign track to slots }
+Input: [BP+ 6](w)=Slot number
+[BP+ 8](w) = number of tracks assigned
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Action: Assign the number specified in the slot.
+before set score data with __hcat_set_score
+You must assign a track.
+Once assigned slots, unless you release the driver
+You can not re-assign.
+
+__hcat_set_score { Set score data }
+Input: [BP+ 6](w)=Slot number
+[BP+ 8](d) = Far pointer to score data
+[BP+12](w)=Priority
+[BP+14](w)=Instant mode (0: Dataset only, 1: Immediated performance)
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Work: Set score data.
+When you specify 1 in the instant mode, start playing immediately. (Untested)
+
+__hcat_check_status { Check the status of the performance }
+Input: [BP+ 6](w)=Slot number
+Output: AX=0:During stop, 1:Discosed request,
+2: The request for playing, 3: playing, Negative: error
+Action: Check the slot status of the specified number, return.
+
+__hcat_play { Play from the beginning }
+Input: [BP+ 6](w)=Slot number
+: [BP+ 8](w) = Pronuncting mode (0: Prohibition, 1: Permission)
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Action: Start playing score data from the beginning.
+The performance begins at the time of the next interrupt.
+Normally, 1 is specified in the pronuncising mode. If 0 is specified,
+The performance process is not actually pronounced.
+
+__hcat_cospere { resume playing }
+Input: [BP+ 6](w)=Slot number
+: [BP+ 8](w) = Pronuncting mode (0: Prohibition, 1: Permission)
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Work: Resume playing score data from the previous stop position.
+The performance begins at the time of the next interrupt.
+If you have not yet played yet, you can still play until the score ends
+If the performance is finished, play from the beginning.
+If you are playing now, continue playing as it is.
+Normally, 1 is specified in the pronuncising mode. If 0 is specified,
+The performance process is not actually pronounced.
+
+__hcat_stop { stop playing }
+Input: [BP+ 6](w)=Slot number
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Works: Stop playing scores.
+If you are actually playing, it is the next interrupt is entered.
+
+__hcat_enable_output { pronuncunciation value }
+Input: [BP+ 6](w)=Slot number
+[BP+ 8](w)=Track number(bit0:Track 0,...)
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Allows the pronuncising of the specified slot/track.
+However, whether the actual pronuncising is determined according to the priority
+. If there is a slot that accounts for higher priority, then
+will be pronounced.
+If there is a slot that is playing before the same priority, then
+Pronuncising allowed slots will be preferred. Previously playing
+Slots are automatically prohibition. (Performance processing itself)
+Follow Us
+
+__hcat_change_speed { Change the speed of the performance }
+Input: [BP+ 6](w)=Slot number
+[BP+ 8](w)=Speed(Standard)
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Action: Change the playing speed of the specified slot.
+
+__hcat_change_mastervol { Change Master Volume }
+Input: [BP+ 6](w)=Slot number
+[BP+ 8](w)=Track number(bit0:Track 0,...)
+[BP+10](w)=Master Volume
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Action: Change the master volume of the specified slot.
+You can specify each track.
+
+__hcat_start_n { Start a conduct sequence }
+Input: [BP+ 6](d) = far pointer to the conduct sequence data
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Starts a conduct sequence.
+
+__hcat_stop_n { Stop the conduct sequence }
+Input: None
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Operation: Stops the conduct sequence.
+
+__hcat_set_driver_mode { Setting the driver&#x27;s operating mode }
+Input: [BP+ 6](w)=function number
+[BP+ 8](w)=Parameter
+Output: AX=Ejector code(0:Success, Negative:Failure)
+Function: Set the operation mode of the sound driver.
+The following features are currently implemented.
+Function Number 0: Built-in speaker output scaling setting
+(Parameter = 0)</div><footer><a href="../index.html#e2002-73">← Entry &amp; downloads</a></footer></main></body></html>

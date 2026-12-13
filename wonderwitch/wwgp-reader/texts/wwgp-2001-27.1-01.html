@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two-Player Othello · readme.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 27.1 / readme.txt</div><h1>Two-Player Othello</h1><nav class="nav"><a href="../index.html#e2001-27.1">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00027.1/othello/readme.txt" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Two-Player Othello  /  readme.txt
+English reference translation  /  WWGP 2001-27.1
+
+&lt;Title&gt;
+Two-Player Othello
+
+&lt;Contents&gt;
+Two-player jack game with communication cable
+It is not easy to think about the algorithm of ointment, to the game
+I&#x27;m not. I&#x27;m just a hand-cut.
+The ozone part was about two weeks, but it took three weeks for the communication part.
+I got. It might be better to think of the algorithm of Owen.
+,, &#x27;, },.,?,!, :, ], ; } }. } &#x27;.. &#x27; } }}, y.? }?
+WonderSwan is a game that is just like playing the game.
+No, I don’t.
+
+&lt;System requirements&gt;
+Connect two WonderSwan with a communication cable.
+ OS:V1.03(V1.10)
+
+&lt;Controls&gt;
+Connect two WonderSwan with a communication cable and run program
+. The program takes asynchronous when it is executed. Until it is connected
+It becomes a standby state.
+When the communication is established, move to the pre-government/go-gover. The pre-ghost is black and the back attack is white
+. If you enter one of the most common, the other is the same
+I will, I will decide the attack after the attack by talking, and then I can enter one
+it seems  . 
+After that, it is a normal game. There is no place to go and the path is generated
+Press A to move the order to the opponent.
+lay stones in all locations, or games if both sides are gone
+End. The exit judgment appears, or the input state of whether to continue the game
+will. If one enters in this case, the other is the form according to it
+&#x27;A: From the beginning&#x27;, you can re-enter the attack after the attack.
+Start, select “B: End” to finish two programs simultaneously
+shimasu  . 
+Press the “START” button to finish the game.
+END? Then, press A button. (B)
+(Send and cancel) Message of interrupt request is issued on the screen of the opponent
+&#x27;A:Yes&#x27; program is finished, and &#x27;B:Cancellation&#x27; is pressed.
+and, on this screen &quot;rejected. ”It appears, the game is
+Continue as it is. (However, if you press the START button twice, force
+END) Press START button to make the interrupt request mode
+Whenever, the game will end when the interrupt request from the opponent comes.
+
+&lt;Technical notes&gt;
+RS232C received part was interrupted.
+I wanted to use a fixed-cycle interrupt (VBLANK), but I would like to do it well
+I didn’t. I didn’ts test separately but I didn’
+set interrupts, not going well. Simultaneously two interrupts
+Do you have to set up? Or, what is wrong setting
+? I realized in another way because I can not do it.
+There is a buffer for the above program, so there is a lot of
+data is received, and the buffer used in the program
+When the received data is over the end of the buffer and at the beginning of the buffer
+to identify, flag (named bounds in this program)
+I&#x27;m not required by WS, so I&#x27;m ready
+but not used.
+I thought I would be able to deal with NAK responses to initial data, but,
+must be, quite a lot. Can not check the reception
+If there is an error, do not send NAK, re-by timeout all
+I decided to deal with it by sending. I think that I should be doing so 1/3
+I&#x27;ve lost it.
+The connector can be considered as when the communication is disconnected during the game
+err, program crashed, WS cut off, (progra
+There was a bug in the um) etc. If the connector is out, it is a problem if you connect immediately
+If you have any other problem, the game itself is not able to continue,
+I don&#x27;t care about the communication. If an abnormality occurs,
+I think I can only do it from the beginning because I get out. It seems cold.
+(I&#x27;m sorry)
+VC++ has created a communication test program
+However, the way of sending and receiving is almost the same.
+
+The debugger-free program was so hard, and the debug
+I realized that the buga is the thing that was.
+The editor uses the visual studio editor.
+The most familiar thing. Empty project as a console app
+Create, use only the editor part. Functions in the class view
+The list is displayed, so it is quite convenient because it can fly to each function from there.
+With DOS windows to the tool in the Al-studio menu, register the transfer tool
+I just started to make the kimmake from DOS window.
+You can also start the transfer tool from there.
+
+&lt;I&gt;
+Katsuhiro Shishido
+Lives in Tamiko-cho, Tobetsu-cho, Ishikari-gun, Hokkaido
+Graduated from Department of Mechanical Engineering, Hokkaido Institute of Technology (Hydraulic Dynamics Laboratory)
+Computers are not to be a friend of this 23 years.</div><footer><a href="../index.html#e2001-27.1">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00027.1/othello/readme.txt" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></footer></main></body></html>

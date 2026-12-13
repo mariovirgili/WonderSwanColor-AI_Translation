@@ -1,0 +1,187 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A Beginner&#x27;s Guide to WonderWitch · sound2.html</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 40 / sound2.html</div><h1>A Beginner&#x27;s Guide to WonderWitch</h1><nav class="nav"><a href="../index.html#e2002-40">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Sound 2
+Use Indirect Library
+Soundin Direct Library (soundIL) is a driver that performs music based on the performance data by using the slank interrupt. We have a detailed explanation in WonderWitch manual for SoundIL usage. Here are some examples of actual programming.
+Preparation for indirect library use
+To use the sound-indirect library, you need to prepare the following.
+Transfer the SoundIL body (sound.il) in the 1WWitch/il/sound directory to the WonderSwan body.
+Copy il_sound.h in the 2WWitch/il/sound directory to the include directory.
+Music Macro Language
+Sound Indirect Library is used as a cell phone ringtone data, BGM (4 tracks), sound effects (2 tracks)
+can be output as
+An example of repeating Dremi Fasolashi (CDEFGAB) as a BGM (P.S.) is shown.
+#include &lt;sys/bios.h&gt;
+#include &lt;il_sound.h&gt;
+SoundIL soundIL;
+static BYTE buf[1000]; /* buffer for data */
+void main()
+{
+if ( open_sound_il(&amp;soundIL) != E_FS_SUCCESS ) {
+return; /* No driver exists */
+}
+sounddrv_init(); /* Ensuring work for drivers */
+sound_open(); /* Start sampling */
+parse_mml( buf, &quot;#1CDEFGAB&quot;, 0 ); /* Stores the performance data to the buffer */
+bgm_play( buf, P.O.P.); /* BGM start playing(loop) */
+key_wait(); /* Waiting for key */
+sound_close(); /* sampling stop */
+sounddrv_n(); /* Open work for drivers */
+}
+#include &lt;il_sound.h&gt;
+SoundIL soundIL;
+static BYTE buf[1000];
+The program using sound driver includes il_sound.h.
+Defining global variables that are the functions table of SoundIL
+The function of sound driver is macro-defined in il_sound.h, which is actually called via the function table of soundIL
+Ensure buffers for playing data.
+if ( open_sound_il(&amp;soundIL) != E_FS_SUCCESS ) {
+return;
+}
+Open sound driver. If the driver does not exist (if not in the main ROM)
+ending program.
+sounddrv_init();
+sound_open();
+256+16 bytes for sound driver. If you already have a securing, you will not do anything.
+Set the timer interrupt of the game LANK, making it possible to play.
+If sounddrv_init() is not executed, call sounddrv-init();
+parse_mml( buf, &quot;#1CDEFGAB&quot;, 0 );
+Analyze MML text and convert it to sequence resources, and store it in the buffer.
+The last value is 0=BGM, 0 except = maximum number of sound effects.
+In this example, we have set the sound of the Doremi Fasolasi to #1 (Channel 1).
+bgm_play( buf, PLAY_LOOP );
+Start playing BGM. P.O._LOOP is in play mode, only once in 0, will be playing repeatedly in 1.
+sound_close();
+sounddrv_release();
+Stop the timer interrupt of the program LANK.
+If sound_open() is called overlapping, you must call sound_close() the same number of times.
+Opens work for sound driver.
+Sound Effect
+In the following example, by pushing the key, it sounds a simple sound effect (MML).
+The effect sound is set to Channel 3 and output by se_play function. The second value is
+The number of sound effects (0 to 0) that is registered.
+#include &lt;sys/bios.h&gt;
+#include &lt;il_sound.h&gt;
+static BYTE buf[1000];
+SoundIL soundIL;
+void main(void)
+{
+if ( open_sound_il( &amp;soundIL ) != E_FS_SUCCESS )
+return;
+sounddrv_init();
+sound_open();
+parse_mml( buf, &quot;#3C40B40&quot;, 1 ); /* Register one sound */
+while(key_wait()!= KEY_START ){ /* When the key is pressed */
+se_play(buf, 0); /* 0
+}
+sound_close();
+sounddrv_release();
+}
+Play BGM to sound effects
+The following program is an example of playing BGM.
+#include &lt;sys/bios.h&gt;
+#include &lt;il_sound.h&gt;
+static BYTE bgmbuf[500],sebuf[500];
+SoundIL soundIL;
+void main(void)
+{
+if ( open_sound_il( &amp;soundIL ) != E_FS_SUCCESS )
+return;
+sounddrv_init();
+sound_open();
+parse_mml( bgmbuf, &quot;#1CDEFGAB&quot;, 0 ); /* Store BGM data to buffer */
+parse_mml( sebuf, &quot;#3C40B40&quot;, 1 ); /* Store sound effects data to buffer */
+bgm_play( bgmbuf, p.c.) ); /* BGM start playing(loop) */
+while(key_wait()!= KEY_START ){ /* When the key is pressed */
+se_play(sebuf, 0); /* Sound effects*/
+}
+sound_close();
+sounddrv_release();
+}
+Convert Wave files to resource file and ring them
+The program that reads the resource file.
+Wave file format &quot;8bit, &#x27;12KHz&#x27;&quot; which can be used in WonderSwan with sound recorder etc.
+Then, convert the included tool to resource file (.fr) using Sndcnv.
+The resource file you created is forwarded to WonderSwan.
+#include &quot;il_sound.h&quot;
+#include &quot;sys/bios.h&quot;
+#include &quot;stdio.h&quot;
+static BYTE buf[20000];
+SoundIL soundIL;
+void main(void)
+{
+int iFd;
+if ( open_sound_il( &amp;soundIL ) != E_FS_SUCCESS )
+return;
+sounddrv_init();
+sound_open();
+if((iFd = open(&quot;abu.fr&quot;, FMODE_R, 0)) &gt;= 0) {
+read(iFd,buf, 20000 ); /* Open resource file */
+close(iFd);
+}
+while(key_wait() != KEY_START) {
+voice_play (buf, 0); /* PCM Voice Play */
+} /* Parameter 0 is not used */
+sound_close();
+sounddrv_release();
+}
+Scroll while sounding
+I tried to sound in the sample of &quot;Space Flight&quot; introduced in &quot;Screen Function&quot;.
+Just repeatedly playing, but it is a bit of a ambience.
+#include &quot;sys/bios.h&quot;
+#include &quot;stdlib.h&quot;
+#include &quot;il_sound.h&quot;
+static BYTE bgmbuf[500];
+SoundIL soundIL;
+#include &quot;star0.h&quot;
+#include &quot;star1.h&quot;
+unsigned star0[]={2};
+unsigned star1[]={3};
+#include &quot;rocket.h&quot;
+unsigned char bmp_black[]={ 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF };
+void main()
+{
+int x,y,i,j,k;
+display_control( DCM_SCR2 | DCM_SPR );
+font_set_monodata( 1, 1, bmp_black); /* Background black */
+font_set_colordata( 2, 1, bmp_star0); /* ;
+font_set_colordata( 3, 1, bmp_star1); /* star (usu. excluding the Sun) */
+font_set_colordata(&#x27;&#x27;&#x27;); /* Rocket */
+for(i=0;i&lt;16;i++)
+sprite_set_char(i,(i+4) | 4&lt;&lt;9 | CFM_SPR_UPPER);
+sprite_set_range( 0, 16 );
+screen_fill_char(SCREEN2, 0, 0, 32, 32, 1); /* black all */
+for(i=0;i&lt;200;i++){
+x = rand() % 31;
+y = rand() % 31;
+star0[0]= 2 | (rand()%3)&lt;&lt;14;
+if(i&lt;180)
+screen_set_char(SCREEN2, x, y, 1, 1 )
+else
+screen_set_char(SCREEN2, x, y, 1, 1 ); /* Show big stars */
+}
+x=30; y=56; /* Show the rocket */
+for ( i=0; i&lt;4; i++ ) {
+for ( j=0; j&lt;4; j++ ) {
+sprite_set_location( i*4+j, x+j*8, y+i*8 );
+}
+}
+if ( open_sound_il( &amp;soundIL ) != E_FS_SUCCESS )
+return;
+sounddrv_init();
+sound_open(); /* Stores the performance data to the buffer */
+parse_mml( bgmbuf, &quot;#1f12f12f12a+2&gt;f4d+12d12c12a+2f4
+d+12d12c12a+2f4d+12d12d+12c2r6&quot;, 0 );
+bgm_play( bgmbuf, p.c.) ); /* BGM start playing(loop) */
+x=0; y=0;
+while( (k=key_press_check() )!= KEY_START ){ /* END by START button */
+switch (k) {
+case KEY_RIGHT2:x+=1; break; /* scroll by key input */
+case KEY_DOWN2: y+=1; break;
+case KEY_UP2: y-=1; break;
+}
+x+=1; /* scroll to always move */
+screen_set_scroll(SCREEN2, x, y);
+sys_wait(2); /* Time delay */
+}
+sound_close();
+sounddrv_release();
+}</div><footer><a href="../index.html#e2002-40">← Entry &amp; downloads</a></footer></main></body></html>

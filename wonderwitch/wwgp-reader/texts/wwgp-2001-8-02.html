@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WonderCommand · exthw.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 8 / exthw.htm</div><h1>WonderCommand</h1><nav class="nav"><a href="../index.html#e2001-8">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">WonderCommand: Extended Hardware
+WonderCommand: Extended Hardware
+Hardware
+The figure below is the schematic of the extension hardware.
+D1 is suitable for infrared LED.
+D2 is also used as an indicator so it is not suitable LED.
+The connection with WonderSwan uses the connector removed from WonderWave.
+By connecting infrared LEDs to two ports, the ports are suppressed.
+(One side is shared with LEDs for indicators)
+Circuit diagram
+Click to enlarge.
+Bill of materials
+Type
+Product name
+Quantity
+Sign
+Notes
+Microcomputer
+AT90S2323-10
+*1
+1
+U1
+LED
+Infrared LED TLN115
+1
+D1
+Red LED
+1
+D2
+oscillation
+Ceramic oscillator 4.00MHz
+1
+X1
+Resistance
+100
+2
+R1,R2
+1.1K
+1
+R3
+10K
+1
+R4
+Capacitor
+0.01U
+1
+C1
+0.1U
+1
+C2
+47U 16V
+1
+C3
+Connector
+1
+What is removed from the Wonder Cube
+Case (container)
+1
+(circuit) board
+1
+*1
+AT90LS2323-4 (2.7~6.0V)
+I need to use it, but I can not get -4 items, so I can use -10 items
+I use it.
+Parts placement/route diagram of extended hardware (Figure seen from the component surface).
+C2 is implemented on the solder side.
+The blue wire in the figure is wired on the board using thick wire (such as lead wire of the parts that are too cut),
+UEW (Polyur-Coronous Wire) is used for thin green lines,
+The thick green line is an aerial wiring.
+Parts placement/route diagram
+Click to enlarge.
+Picture of the extended hardware substrate.
+Connector and LED wiring are airborne wiring.
+Substrate (part surface)
+Board (hander surface)
+I put the board in WonderWave case.
+Board (with case)
+firmware
+Mykon firmware.
+Source and HEX files (2,610 bytes)
+Serial Receiver
+The following figure is the timing of receiving serial signals (9600bps) from WonderSwan.
+The received data column (0x55,0xFF,0x00...) is stored in the buffer (32byte).
+Serial (9600bps) reception operation timing
+When the microcomputer is Idle Mode, the timer interrupt is disabled and the external interrupt is Enabled.
+When &quot;PB1&quot; is &quot;High&quot;, the microcomputer will move to Active, and the timer interrupt becomes Enable and the external interrupt becomes Disable.
+We use timer interrupt (about 13us) to process serial reception.
+&quot;PB1&quot; becomes &quot;High&quot;.
+When &quot;High&quot; is set, check the &quot;start bit&quot; wait for 1/2 bit (interrupted 4 times).
+After confirming &quot;start bit&quot;, each bit is processed at intervals of 1 bit (interrupted 8 times).
+When the processing to &quot;stop bit&quot; is finished, the following &quot;PB1&quot; will be &quot;High&quot;.
+Infrared serial transmission
+The following figure is the transmission operation timing of infrared serial (2400bps, 38KHz modulation).
+Sends data columns stored in buffers (32bytes) (0x55,0xFF,0x00...).
+Serial (2400bps,38KHz modulation) transmission operation timing
+We process serial transmission using timer interrupt (about 13us).
+High andLow are repeatedly generated 38.4KHz conveyance waves alternately in the interrupt process.
+1bit is processed by interrupt 32 times (about 417us).
+Idle Mode
+If the buffer (32byte) is empty, and the buffer is not received serially
+Microcomputer migrates to Idle Mode and reduces power consumption.
+To trigger the serial signal from WonderSwan and migrate to Active.
+Back</div><footer><a href="../index.html#e2001-8">← Entry &amp; downloads</a></footer></main></body></html>

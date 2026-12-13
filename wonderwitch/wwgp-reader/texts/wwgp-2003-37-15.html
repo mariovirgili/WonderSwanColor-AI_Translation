@@ -1,0 +1,1098 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wonder Swan Total Sound Driver Version 1.06 Standard Edition · DEVELOP.DOC.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2003 / No. 37 / DEVELOP.DOC.txt</div><h1>Wonder Swan Total Sound Driver Version 1.06 Standard Edition</h1><nav class="nav"><a href="../index.html#e2003-37">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Wonder Swan Total Sound Driver Version 1.06 Standard Edition  /  DEVELOP.DOC.txt
+English reference translation  /  WWGP 2003-37
+
+Wonder Swan
+
+Total Sound Driver
+
+Version 1.06
+
+Developer’s Manual
+
+    Digitalis
+Introduction
+
+Thank you for purchasing WTD Professional Edition or Developer’s Edition.
+
+This is a edition for those who use WTD to develop applications. We also accept questions regarding the contents of this document, technical support, and support by users · support BBS. Please use it.
+
+Microsoft Macro Assembler (MASM) Version 5.10 MASM Ver,5.10 is available by subsending the Microsoft Developer’s Network ( msdn ) Professional Subscription or higher grade. For more information, please contact msdn.
+
+Technical information and technical information obtained by users · support BBS etc. are prohibited by public · distribution using any means. However, this is not the case of the act of the article of the instruction manual &quot;constraints&quot;.
+
+*Microsoft macro assembler is a registered trademark of Microsoft Corporation in the United States.
+Microsoft Developer’s Network is a registered trademark of Microsoft Corporation.
+* Microsoft 16bitD Windows is a registered trademark of Microsoft Corporation in the United States.
+1.Contents
+
+1. Contents --------------------------------------------------------------- p. 2
+2. Control work area structure ------------------------------------------ p. 3
+2-1.User work p. 4
+2-2.WS Built-in PCM sound color data p. 5
+2-3. Workpiece for Envelop Control p. 5
+2-4. Part-Common Structure p. 7
+2-5. Part-individual structure p. 9
+3. IL Function ---------------------------------------------------- p. 15
+4. Song · Sound Effect File Format ------------------------------- p. 26
+4-1. Header Format p. 26
+4-2.Extended Header p. 27
+4-3. Definition Data p. 27
+4-4. Performance data p. 28
+4-4-1. Format of Performance Data p. 28
+4-4-2. Performance data command p. 29
+5. PCM Voice file format ------------------------------- p. 36
+5-1.Header format p. 36
+5-2. Data Format p. 36
+6. Sound file format ------------------------------------------ p. 37
+6-1.Header format p. 37
+.Data format p. 37
+7. Support ---------------------------------------------------- p. 37
+
+2. Work area structure for control
+
+This product is used as a work area for controlling 4096[byte] from the top of the heap area of the user process SRAM area.
+The following table is a memory map of a control work.
+The address is preferable to use the constant defined in the header file included with this product because there is no possibility of change.
+
+|User Work |
+|Sound retractable buffer |
+|Envelop buffer |
+|Common Work Structure |
+|Individual work structure |
+|(, Pcm Voice ) |
+|Individual work structure |
+|( Playing ) |
+
+       0000h
+
+       0100h
+
+       0200h
+
+       0380h
+
+       0400h
+
+       0600h
+
+       0FFFh
+Figure 2-1 Control work area · Memory map
+2-1.User work
+
+This is the area that mainly defines flag management such as games.
+This area is capable of random access from user program and song data.
+The following functions are available from the song data.
+· Refers to the command argument from the work. At this time, the argument is specified as an 8-bit address, and the data is 8-bit. The argument is not possible to work reference in the 16-bit instruction.
+· Allows you to assign data to any address (mov,LD).
+· Add data of any address (add,ADD).
+· You can subtract data of any address (sub,SUB).
+· Logical data of any address can be logical (and,AND).
+· Logical data of any address can be (or,OR).
+· Logic can be used to write data of any address (xor,XOR).
+· You can set the data of any address.
+· You can bit reset (RST) data of any address.
+· Data of any address can be compared (cmp,CP).
+· You can test data of any address.
+· The condition loop jump by the above calculation result. The flag is considered as Cy (overflow), Ze (performing result 0).
+() The symbol in the lower case is 8086, the upper case is equivalent to the Z80 command code.
+
+2-2.WS Built-in PCM sound color data
+
+This is the area to remember PCM waveform data built-in WS.
+
+The WTD can be used to register 16 sound colors up to 0~15.
+Each sound color is a 16byte data, each containing 16 pieces in order from the beginning of the region. The total area is 256byte.
+
+By transferring the sound file to this area as it is, it can add 16 sound colors up to 0~15.
+Reference: &quot;6. Sound color file format&quot;
+
+2-3. Workpiece for Envelop Control
+
+This driver supports envelops at the software level, and has a function that both the pitch and volume.
+
+Envelops are available to register up to 0~23, pitch, volume, and also, using a common work area with playing and sound effects.
+
+Each sound color is a 16byte data, each containing 24 pieces in order from the beginning of the area. The total area is 384byte.
+
+Parameters (see table of the following page)
+· Tilt: Levels that change at once
+· Speed: Time required for changes in one time (unit [step]). The upper 1 bit is, the tilt direction.
+· Level: pitch · volume degree.
+Sound Range 0 (low)~128 (center)~255 (high)
+Volume 0(non-sound)~255(max)
+Below, show the structure of envelop data.
+
+Table 2-3 Envelop Parameters
+Arguments Name Contents Range Default
+no number Tone number 0~15 255
+fl First Level Key On output level 0(Small)~255(Large) -
+ar Attack Rate Key On 0 (later)~255 (early) -
+as Attack Speed Key On *1 1
+al Attack Level Key On Time Rise Level 0(Small)~255(Large) 255
+dr Decay Rate 1 Speed of standing down 0 (later)~255 (early) -
+ds Decay Speed 1 Speed of standing down *1 -1
+dl Decay Level 1 level of standing down 0(Small)~255(Large) -
+sr Sustain Rate 2 Speed of standing down 0 (later)~255 (early) -
+ss Sustain Speed 2 Speed of standing down *1 -1
+sl Sustain Level 2 Level of standing down 0(Small)~255(Large) 0
+rr Release Rate Key Off 0 (later)~255 (early) -
+rs Release Speed Key Off *1 -1
+rl Release Level Key Off 0(Small)~255(Large) 0
+*1 Speed Increased Direction 1(Early)~127(Delay)
+Direction -1(early)~-128(later)
+
+Below, show the envelop shape.
+
+Level
+
+	AR.AS 		DR DS
+
+       AL
+			DL			SR SS
+		 FL		RR RS
+
+						RL		SL
+	KeyOn				KeyOff
+								Time
+Figure 2-3 Envelop shape
+2-4. Part-Common Structure
+In WTD, the system has a &quot;part common structure&quot; as a whole control.
+The following is the description.
+
+• Structural definition
+typedef struct {
+	int	Flag;				/* 00	Flag */
+	int	ProgramOffset;		/* 02	Program Offset Address */
+	int	ProgramSegment;		/* 04	Program Segment Address */
+	int	MusicOffset;			/* 06	Music Offset Address*/
+	int	MusicSegment;		/* 08	Music Segment Address */
+	int	EffectOffset;			/* 0A	Effect Offset Address */
+	int	EffectSegment;			/* 0C	Effect Segment Address */
+	int	PcmOffset;			/* 0E	Pcm Offset Address */
+	int	PcmSegment;			/* 10	Pcm Segment Address */
+int StayOutMask; /* 12 RECENT POST
+int OldIntvector[2]; /* 14 Pre-interrupt vector */
+int OldIntvectorCom[2]; /* 18 Pre-interrupt vector */
+	int	ComFIFO_Offset;		/* 1C	FIFO Offset Address */
+	int	ComFIFO_Segment;		/* 1E	FIFO Segment Address */
+char Null_20; /* 20 Not Used */
+char VolumeMusic; /* 21 Software Volume Play */
+char VolumeEffect; /* 22 Software Sound Volume Sound Effect */
+char VolumePCM; /* 23 Software Volume PCM */
+int Tempo; /* 24 tn
+int TempoCounter; /* 26 TEMPO COUNTER */
+char MusicPart; /* 28 Part Number of Performances (Max. 20) */
+char EffectPart; /* 29 Part number of sound effects (max. 3) */
+	int	ComFIFO_Cnt;		/* 2A	FIFO Counter */
+	int	ComFIFO_Adr;		/* 2C	FIFO Address */
+	int	ComFIFO_Size;		/* 2E	FIFO Size */
+	char	RunningStatus			/* 30	MIDI Running Status */
+} Wtd_Sys;
+Table 2-4-1 Part Common Structure
+Type Name Contents
+int Flag bit 1 Playing music data
+bit 2 Sound effects
+bit 3 PCM Vocie
+bit 4 PCM Voice
+bit 5 MIDI mask (not available)
+bit 6 Unused
+bit 7 Unused
+bit 8 Unused
+bit 9 ch1 channel mode status
+bit 10 ch2 channel mode status
+bit 11 ch3 channel mode status
+bit 12 ch4 channel mode status
+bit 13 Using ch1 with sound effects
+bit 14 Using ch2 with sound effects
+bit 15 Using ch3 with sound effects
+bit 16 Using ch4 with sound effects
+int ProgramOffset Offset address with driver
+int ProgramSegment Segment address with driver
+int MusicOffset Offset address with song data
+int MusicSegment Segment address with song data
+int EffectOffset Offset address with sound effects data
+int EffectSegment Segment address with sound effects data
+int PcmOffset Offset address with PCM Voice data
+int PcmSegment Segment address with PCM Voice data
+int StayOutMask Resident status (0: resident status) (not available)
+int OldIntvector[2] Pre-resident interrupt vector Timer interrupt
+int OldIntvectorCom[2] Pre-resident interrupt vector Serial communication interrupt
+char ComFIFO_Offset FIFO region offset address
+char ComFIFO_Segment FIFO region segment address
+char NULL_20 Unused
+char VolumeMusic Volume of the performance (0 (non-sound) ~ 255 (max))
+char VolumeEffect Sound Effect Volume (0 (non-sound) ~ 255 (max))
+char VolumePCM PCM Voice volume (bit0,1: sampling volume/bit2,3: left volume)
+int Tempo Current interrupt cycle (as a result of tempo)
+int TempoCounter For Timer Emulating for PCM Voice
+
+char MusicPart The number of parts of the song playing.
+char EffectPart The number of sound effects that are generated.
+int ComFIFO_Cnt FIFO Writer Pointer
+int ComFIFO_Adr FIFO Import Pointer
+int ComFIFO_Size FIFO size
+char RunningStatus MIDI running · status memory
+
+2-5. Part-individual structure
+Each track of 20 [ch] for performing processing, 3 [ch] to effect sound processing, 1 [ch] of PCM Voice processing has a separate structure &quot;part individual structure&quot; separate from the part common structure.
+The following is the description.
+• Structural definition
+typedef struct {
+int FlagControl; /* 00-01 flag
+char FlagTai; /* 02 Thai flag */
+char FlagSharp; /* 03 # flags */
+char FlagFlat; /* 04 b flag */
+char Channel; /* 05 Channels/Tracks */
+int Address; /* 06-07 Address */
+char LoopCount[8]; /* 08-0F Number of Loops/PCM Adr */
+char LoopCountPointer; /* 10 Top Page
+char Program; /* 11 Tone */
+char SweepLevel; /* 12 SWEEP/NOISE MODE */
+char SweepTime; /* 13 Sweet Time */
+int Leng; /* 14-15 onchou */
+int LengCounter; /* 16-17 Sound Length Counter */
+int LengDefault; /* 18-19 Default Length */
+int KeyOffTime; /* 1A-1B Gate Time Control Value */
+int KeyOnDelay; /* 1C-1D Key On Delay */
+char KeyShift; /* 1E Default
+char Key; /* 1F interval */
+char KeySet[8]; /* 20-27 Output pitch */
+char KeySetPointer; /* 28 Top Page
+char AcsentVelocity; /* 29 Accent value */
+int BendSet; /* 2A-2B Output Frequency */
+int Bend; /* 2C-2D Specification Frequency */
+int BendDetune; /* 2E-2F dj
+char BendLfoDecayRate; /* 30 LFO Digit */
+char BendLfoSpeedRate; /* 31 LFO Speed */
+int BendLfoLevel; /* 32-33 LFO Displacement Level */
+char BendLfoCount; /* 34 LFO Changes */
+char BendLfoRateCounter; /* 35 LFO Rait Counter */
+int BendLfoLevelSet; /* 36-37 LFO Current Displacement Level */
+char BendLfoCountCounter; /* 38 LFO count counter */
+char BendEmbAddress; /* 39 EMB number (address) */
+char BendEmbRate; /* 3A EMB Rait */
+char BendEmbCounter; /* 3B EMB Counter */
+char BendEmbMaxMin; /* 3C Maximum/Min. EMB */
+char BendEmbLevelSet; /* 3D EMB Displacement Level */
+char Null_3E; /* 3E Not Used */
+char ExprPanSet; /* 3F Output / Velocity */
+char ExprSet; /* 40 Output Volume/Expression */
+char Expr; /* 41 Volume/Expression */
+int ExprDetune; /* 42-43 Volume increase/decrease */
+char ExprLfoDecayRate; /* 44 LFO Digit */
+char ExprLfoSpeedRate; /* 45 LFO Speed */
+int ExprLfoLevel; /* 46-47 LFO Displacement Level */
+char ExprLfoCount; /* 48 LFO Changes */
+char ExprLfoRateCounter; /* 49 LFO Rait Counter */
+int ExprLfoLevelSet; /* 4A-4B LFO Current Displacement Level */
+char ExprLfoCountCounter; /* 4C LFO count counter */
+char ExprEmbAddress; /* 4D EMB number (address) */
+char ExprEmbRate; /* 4E EMB Rait */
+char ExprEmbCounter; /* 4F EMB Counter */
+char ExprEmbMaxMin; /* 50 Maximum/Min. EMB */
+char ExprEmbLevelSet; /* 51 EMB Displacement Level */
+char WorkAddress; /* 52 Top 8BIT */
+char OctaveSet; /* 53 Output Octave */
+char Octave; /* 54 Specification Octave */
+char GateTime8; /* 55 Gate Time (Q,U) */
+int GateTimeStepLast; /* 56-57 Gate Time (q) */
+int GateTimeStepFirst; /* 58-59 Gate Time (u) */
+char VolumeUpDown /*5A Increase or decrease in relative volume */
+int WTD_ModDecay /*5B-5C MODULATION DEKATE*/
+char WTD_ModLevel /*5D Moderation Level */
+char WTD_ModLevelSet /*5E Current modulation level */
+char Null_5F /* 5F Not Used */
+char PanSet /* 60 Output Pan Pot */
+char Pan /* 61 Breadpot */
+int PanDetune /* 62-63 Volume increase/decrease */
+char PanLfoDecayRate /* 64 LFO Digit */
+char PanLfoSpeedRate /* 65 LFO Speed */
+int PanLfoLevel /* 66-67 LFO Displacement Level */
+char PanLfoCount /* 68 LFO Changes */
+char PanLfoRateCounter /* 69 LFO Rait Counter */
+int PanLfoLevelSet /* 6A-6B LFO Current Displacement Level */
+char PanLfoCountCounter /* 6C LFO count counter */
+char PanEmbAddress /* 6D EMB number (address) */
+char PanEmbRate /* 6E EMB Rait */
+char PanEmbCounter /* 6F EMB Counter */
+char PanEmbMaxMin /* 60 Maximum/Min. EMB */
+char PanEmbLevelSet /* 61 EMB Displacement Level */
+int ProgramRate /* 62-63 Change the sound color. */
+char Program1st /* 64 Initial value of the sound color */
+char Program2nd /* 65 Time Change */
+char Program3rd /* 66 KeyOff
+} Wtd;
+
+Table 2-4-2 Part Individual Structure
+Type Name Contents
+int FlagControl bit 1 Sound Range LFO Switch
+bit 2 Sound Level Envelop Switch
+bit 3 Volume LFO Switch
+bit 4 Volume Envelop Switch
+bit 5 Pan LFO Switch
+bit 6 Pan-envelop switch
+bit 7 Accent (MIDI) with the following keys
+bit 8 Top 1bit address of the sound envelop
+bit 9 Sound Level Envelop Top 1bit Address
+bit 10 Pan-envelop top 1bit address
+bit 11 Volume is 0 (not used)
+bit 12 Refer to the work with the following commands:
+bit 13 in previous work operations, overflowed
+bit 14 In previous work operations, 0
+bit 15 Is this part sound effective?
+bit 16 Playing · End of occurrence
+
+char FlagTai bit 0 Thai flag
+char FlagSharp bit 0,1,~6 and in order, to Le, Mi, to the sound up.
+char FlagFlat bit 0,1,~6 and seperately de, against Le, Mi, to lower the halftone.
+char Channel bit 0~3 Channels Track Numbers
+bit 7 0 : MIDI / 1 : WS Built-in PCM
+int Address Addresses currently playing
+char LoopCount[8] Sound : Number of remaining loops (nest is 8 times)
+long PcmAddress PCM Voice : Address incurred
+long PcmSize PCM Voice : Data Size
+char LoopCountPointer Stack pointer for loop nesting
+char Program MIDI : program number
+char Voice PCM : Tone number
+char SweepLevel PCM ch2 : Sweep Level Value
+char NoiseMode PCM ch3 : Noise mode
+char SweepTime PCM : Sweep Time Value
+int Leng Current Length
+int LengCounter Counter for Sound Length Control
+int LengDefalut Sound length when omitted
+int KeyOffTime Gate Time Control
+int KeyOnDelay Volume Keyon Delay Time
+char KeyShift Trans
+char Key KeyCode to be generated
+char KeySet[8] Now, the actual output KeyCode chord)
+char KeySetPointer Pointer for chord control
+char AcsentVelocity Strength of tapping the key at the time of accent
+int BendSet MIDI : Output pitch bend
+int FrectionSet PCM : Output frequency
+int Bend MIDI : Specified pitch bend
+int Frection PCM : Frequency to output
+int BendDetune Detune for the pitch (MIDI uses Bend. )
+char BendLfoDecayRate Sound Level LFO Control Delay time
+char BendLfoSpeedRate Sound Level LFO Control Speeds required for one change
+int BendLfoLevel Sound Level LFO Control 1 change amount
+char BendLfoCount Sound Level LFO Control Changes
+char BendLfoRateCounter Sound Level LFO Control Counter for speed control
+
+int BendLfoLevelSet Sound Level LFO Control Output change amount
+char BendLfoCountCounter Sound Level LFO Control Counter for sensitization control
+char BendEmbAddress Pitch envelope Pattern Address
+char BendEmbRate Pitch envelope Speeds required for one change
+char BendEmbCounter Pitch envelope Counter for speed control
+char BendEmbMaxMin Pitch envelope Maximum change · Minimum
+char BendEmbLevelSet Pitch envelope Output change amount
+char Mull_3E Unused
+char ExprPanSet PCM : Actually written to LSI
+char Velocity MIDI : Hardening of the key
+char ExprSet Output Explosion
+char Expr Specified Explosion
+int ExprDetune Changes to Exppression
+char ExprLfoDecayRate For volume LFO control Delay time
+char ExprLfoSpeedRate For volume LFO control Speeds required for one change
+int ExprLfoLevel For volume LFO control 1 change amount
+char ExprLfoCount For volume LFO control Changes
+char ExprLfoRateCounter For volume LFO control Counter for speed control
+int ExprLfoLevelSet For volume LFO control Output change amount
+char ExprLfoCountCounter For volume LFO control Counter for sensitization control
+char ExprEmbAddress Volume envelope Pattern Address
+char ExprEmbRate Volume envelope Speeds required for one change
+char ExprEmbCounter Volume envelope Counter for speed control
+char ExprEmbMaxMin Volume envelope Maximum change · Minimum
+char ExprEmbLevelSet Volume envelope Output change amount
+char WorkAddress Top 8bit for Work Commands
+char OctaveSet Output Octave
+char Octave Specified Octave
+char GateTime8 &#x27;Q&#x27;,&#x27;U&#x27; command
+int GateTimeStepLast Number specified by the &#x27;q&#x27; command
+int GateTimeStepFirst Number specified by the &#x27;u&#x27; command
+char VolumeUpDown Increase or decrease in relative volume
+int ModDecay MODULATION DEKEIATE
+char ModLevel Moderation Level
+
+char ModLevelSet Current modulation level
+char Null_5F Unused
+char PanSet Output Pan Pot */
+char Pan Breadpot */
+int PanDetune Volume increase/decrease */
+char PanLfoDecayRate LFO Digit */
+char PanLfoSpeedRate LFO Speed */
+int PanLfoLevel LFO Displacement Level */
+char PanLfoCount LFO Changes */
+char PanLfoRateCounter LFO Rait Counter */
+int PanLfoLevelSet LFO Current Displacement Level */
+char PanLfoCountCounter LFO count counter */
+char PanEmbAddress EMB number (address) */
+char PanEmbRate EMB Rait */
+char PanEmbCounter EMB Counter */
+char PanEmbMaxMin Maximum/Min. EMB */
+char PanEmbLevelSet EMB Displacement Level */
+3.IL Function
+
+wtdIL is written in a assembler assuming that it is called in C language. If you call it as a assembler, the argument should be called directly from the stack. Return value is returned by the C compiler specification attached to WonderWitch.
+
+Return register specification
+char type ax (ah=00h)
+Int type ax
+Long dxax
+
+	int	wtdIL.Stay();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Error code
+0x0000 Normal termination
+0x0001 heap area is not enough.
+
+&lt;Processing&gt;
+Drivers are resident.
+The calling program must have a 4096byte or more free space in the heap area. The driver will use 4096byte as a work area for controlling the heap region from the beginning.
+Also, always, you must use this IL in the user process, and you must not reside in the user shell RunnableIL.
+
+Caution: · After resident, the user must not access the following functions:
+1 Sound
+2 Contact Us
+3 YAMAHA LANK Timer interrupt control related
+
+	int	wtdIL.StayOut();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Error code
+0x0000 Normal termination
+0x0001 Not resident
+
+&lt;Processing&gt;
+Unsubscribe the driver.
+Currently, since it is unresidentified check, it is dangerous to call this function without resident.
+Process termination, child process start, and, before processing to stop the process such as sleep, you must resident the IL.
+If the child process or new process continues to be used, separately, must be resident in that process. This is because it is securing the SRAM of the process that is currently running the control work area.
+
+	void	wtdIL.Init();
+
+&lt;Args · Return value&gt;
+None
+
+&lt;Processing&gt;
+Initialize the driver.
+
+	char	wtdIL.MusicPlay(char far *Music);
+
+&lt;Arguments&gt;
+char far *Music Address with playing data
+
+&lt;Return value&gt;
+char Error code
+0x00 Normal termination
+0x01 WTD is not a performance data.
+0x02 The data version is higher than the driver.
+
+&lt;Processing&gt;
+Start playing.
+
+&lt;Operation&gt;
+Set of Playing Structures &amp; Key Off &amp; Set of Play Flags
+
+	void	wtdIL.MusicStop();
+
+&lt;Args · Return value&gt;
+None
+
+&lt;Processing&gt;
+End playing.
+
+&lt;Operation&gt;
+Resetting the playing flag &amp; make the volume to 0.
+
+	char	wtdIL.EffectPlay(char far *Effect)
+
+&lt;Arguments&gt;
+char far *Effect Addresses with data
+
+&lt;Return value&gt;
+char Error code (same as wtdIL.MusicPlay)
+
+&lt;Processing&gt;
+Causes sound effects.
+
+&lt;Operation&gt;
+Set of part mask for playing
+Set of generator structure &amp; key off &amp; set of sound effects flags
+
+	void	wtdIL.EffectStop();
+
+&lt;Args · Return value&gt;
+None
+
+&lt;Processing&gt;
+Stop occurrence.
+
+&lt;Operation&gt;
+Resetting and using the sound effects flag:
+1 Resetting part mask for playing
+2 Output the number to be output now
+
+	char	wtdIL.PcmPlay(char far *Pcm)
+
+&lt;Arguments&gt;
+char far *Pcm Addresses with data
+
+&lt;Return value&gt;
+char Error code (0: Normal end / Other: abnormal end)
+
+&lt;Processing&gt;
+Causes sound effects.
+
+&lt;Operation&gt;
+Set of part mask for playing
+Set of generator structure &amp; key off &amp; set of sound effects flags
+
+	void	wtdIL.PcmStop();
+
+&lt;Args · Return value&gt;
+None
+
+&lt;Processing&gt;
+Stop occurrence.
+
+&lt;Operation&gt;
+Reset and use PCM flags for the following processing
+1 Resetting part mask for playing
+2 Output the number to be output now
+
+	char	wtdIL.PcmVoiceSet(char no,char far *wave);
+
+&lt;Arguments&gt;
+int no Color number(0~15)
+char far *wave Sound data storage address (Freya : S)
+
+&lt;Return value&gt;
+char Error code
+
+&lt;Processing&gt;
+Store the sound color in the driver’s work. The error code is as follows.
+00h Normal termination
+11h Numbers are abnormal
+
+	char	wtdIL.SoftEmbSet(char no,char far *emb);
+
+&lt;Arguments&gt;
+int no Color number(0~23)
+char far *emb Envelop data storage address (WTD_Emb structure)
+
+&lt;Return value&gt;
+char Error code (same as wtdIL.PcmVoiceSet)
+
+&lt;Processing&gt;
+Store the envelop data in the driver&#x27;s work.
+
+	char far	*wtdIL.ChangeFar(void far *add);
+
+&lt;Arguments&gt;
+char far *add ferreto
+
+&lt;Return value&gt;
+far * ferreto
+
+&lt;Processing&gt;
+Convert the far-address offset to 0000h.
+
+	void	wtdIL.SoundSetChannel(int mode);
+
+&lt;Arguments&gt;
+int mode Sound song with ah=01h
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set the mode using the sound BIOS.
+
+	int	wtdIL.SoundGetChannel();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Sound song with ah=02h
+
+&lt;Processing&gt;
+Get mode using the sound BIOS.
+
+	void	wtdIL.SoundSetOutput(int mode);
+
+&lt;Arguments&gt;
+int mode Sound song with ah=03h
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set the mode using the sound BIOS.
+
+	int	wtdIL.SoundGetOutput(int mode);
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Sound song with ah=04h
+
+&lt;Processing&gt;
+Get mode using the sound BIOS.
+
+	int	wtdIL.SoundGetRandom();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Sound song with ah=0Eh
+
+&lt;Processing&gt;
+Get the suspicious random number of channels 4 using the sound BIOS.
+
+	void	wtdIL.SetPlayMode(int mode);
+
+&lt;Arguments&gt;
+int mode Playing Mode
+00h MIDI mode
+Other information No MIDI Mode
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set mode
+Currently, this number is not used inside the driver.
+
+	int	wtdIL.GetPlayMode();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+int Mode (same as wrdIL.SetPlayMode)
+
+&lt;Processing&gt;
+Income mode
+Currently, this number is not used inside the driver.
+
+	void	wtdIL.SetMusicVolume(char volume);
+
+&lt;Arguments&gt;
+char volume Volume (0 (small) to 255 (large))
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set the main software volume.
+User can manage the number specified by this function to handle feedback.
+
+	int	wtdIL.GetMusicVolume();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+char Volume (0 (small) to 255 (large))
+
+&lt;Processing&gt;
+Income the main software volume.
+
+	void	wtdIL.SetEffectVolume(char volume);
+
+&lt;Arguments&gt;
+char volume Volume (0 (small) to 255 (large))
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set the software volume of sound effects.
+
+	int	wtdIL.GetEffectVolume();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+char Volume (0 (small) to 255 (large))
+
+&lt;Processing&gt;
+Get the sound effects software volume.
+
+	void	wtdIL.SetPcmVolume(char volume);
+
+&lt;Arguments&gt;
+char volume bit 0,1 Volume of Ceramics(0~3)
+bit 2,3 Volume of left (0~3)
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set the Pcm hardware volume.
+
+	int	wtdIL.GetPcmVolume();
+
+&lt;Arguments&gt;
+None
+
+&lt;Return value&gt;
+char bit 0,1 Volume of Ceramics(0~3)
+bit 2,3 Volume of left (0~3)
+
+&lt;Processing&gt;
+Get Pcm hardware volume.
+
+       void	wtdIL.SetFIFO(int size,char far *FIFO);
+
+&lt;Arguments&gt;
+int size FIFO region size (unit:[Byte])
+char far *FIFO Head of FIFO address
+
+&lt;Return value&gt;
+None
+
+&lt;Processing&gt;
+Set FIFO area for transmission for serial communication with MIDI.
+Initial setting is 4096[Byte] to the left side of the work area for WTD control in the _heap area.
+
+4. Song · Sound Effect File Format
+4-1. Header Format
+The following shows the header format and structure definition.
+
+• Structural definition
+typedef struct{
+char Name[4]; /* 00-03h :Sorting child &quot;&#x27;WTD&#x27;,0&quot; */
+char VersionN; /* 04h :Synthetic Array */
+char VersionS; /* 05h :Square */
+int Extr; /* 06-07h :Extended header size */
+char Emb; /* 08h :Envelop Quantity */
+char Voice; /* 09h : Waveform data quantity */
+char Part; /* 0Ah :Parts */
+char TimeBase; /* 0Bh 4 minutes note split number */
+void *ExtrAdr; /* 0C-0Dh :Adding an extension header */
+char *DataAdr; /* 0E-0Fh :Data address */
+void *(*PartAdr); /* 10-11h : Address of the first address of the song data */
+} WTD_Mus;
+
+Table 4-1 Header Format
+address Type Contents
+0000h~0003h char &#x27;WTD&#x27;,0 ;Data identification
+0004h char Data Version Determination ;Depending on version differences
+0005h char Data Version ;Depending on version differences
+0006h int Extended header data quantity ;Number of data in extended headers (byte)
+0008h char Soft Envelop Volume ;Number of definitions of envelops (in 17bytes)
+0009h char WS Built-in PCM Sound Color Quantity ;Number of definitions of sound color (in 17byte)
+000Ah char Part Number ;Parts (currently 20)
+000Bh char Time base ;4-minute note split
+000Ch *void Extension Header ;Added header
+000Eh *void Sound color, the top of the envelop definition ;definition data storage address
+0010h *void Truck Address Track1 ; There are only a number of parts defined.
+0012h *void Truck Address Track2 ; There are only a number of parts defined.
+       ...
+????h~ ????h Data Area Pointer points to the address of the region.
+4-2.Extended Header
+is a region that is secure for future scalability.
+
+Address	Data
+0006h word Extension header size (unit: Byte)
+000Ch word The first address of the extension header
+
+Currently, not used.
+
+4-3. Definition Data
+The software envelop shape data to transfer to the driver body and the area to record the PCM waveform data built-in WS.
+
+Address	Data
+0008h byte The quantity of the envelops defined
+0009h byte WS-built PCM sound waveform quantity defined
+000Eh word Addresses that exist in the above definition data
+
+The sonic color and envelop are the 17Byte1 structure. The first 1Byte is the number of the sound or envelop, and the remaining 16Byte is a waveform data of the sound color, or, the envelop shape. The number must be the same as the number described in MML.
+The structure for each definition must be stored in the order of &quot;WS built-in PCM sound waveform data&quot;, &quot;envelop shape data&quot;.
+
+Notes:
+The format of data about the sound color refers to the 2-2 of this book.
+The format of data about envelops is referred to in paragraph 2-3 of this book.
+
+4-4. Performance data
+It is the area to store data to play.
+Address	Data
+000Ah byte Number of tracks to play
+000Bh byte 4 minutes
+0010h word Track 1
+0012h word Track 2
+...... Only the quantity of the track, write the address in order.
+
+The following commands are available.
+
+4-4-1.Sound Floor Data Format
+Below, show the format of the sound floor data.
+
+Table 4-4-1 About the sound floor data format
+bit		Data		Categoly
+bit0-2 0 r Rest
+1 c C
+2 d D
+3 e E
+4 f F
+5 g G
+6 a A
+7 b B
+bit3-4 0 No
+1 # Sharp
+2 b Flat
+3 Natural
+bit5 &amp; Next, don’t key off.
+bit6* l The next number is the length of the sound (byte or word)
+bit7 1Fixing (in place)
+* bit 6 = &#x27;H&#x27; (with a length)
+In the driver, only 1[byte] is acquired. In this case, if the data is between 00h (0x00) and 0Feh (0xFE), this value becomes the sound length. If the data obtained was 0FFh(0xFF), read the following 2[byte] data (Intel method), and note the number of this 16[bit].
+
+Example 080h Length=128
+0FFh,000h,001h Length=256
+This is equivalent to the &#x27;l&#x27;(0x6C,06Ch) command.
+4-4-2. Playing Commands
+Command	Version 	Information
+0x21 ! Ver,0,01 The following command argument is used as a work-reference. At this time, the command argument is the lower 8bit of the work-address.
+0x22 &quot; Ver,0.01 Specify the upper 8bit of the work address. At this time, the behavior when the value other than 0x00 is specified is not guaranteed.
+byte Work address upper 8bit
+0x27 &#x27; Ver,0.01 Specify the velocity only for the following notes.
+byte Velocity
+0x28 ( Ver,0.01 Slice the impression or volume. The difference is specified by the 0x78 command.
+0x29 ) Ver,0.01 Increase the impression or volume. The difference is specified by the 0x78 command.
+0x2A * Ver,0.04 Set the On/Off for LFO.
+byte 0 : Volume / 1: Volume / 2: Pan Pot
+       byte		0...Off / 1...On
+0x2F / Ver,0.05 Set the on/off of the envelop.
+byte 0 : Volume / 1: Volume / 2: Pan Pot
+       byte		0...Off / 1...On
+
+0x30 0 Ver,1.00 substitute a number to a workpiece.
+byte Working memory address
+byte Number to assign
+0x31 1 Ver,1.00 Add a number to the workpiece.
+byte Working memory address
+byte Number to be added
+0x32 2 Ver,1.00 Reduce the number to the workpiece.
+byte Working memory address
+byte Number to be subtracted
+0x33 3 Ver,1.00 Logicate numbers into workpieces.
+byte Working memory address
+byte Logical Numerical
+0x34 4 Ver,1.00 Logicalize numbers into workpieces.
+byte Working memory address
+byte Logical values
+0x35 5 Ver,1.00 Logicalize numbers to workpieces.
+byte Working memory address
+byte Numbers to make the world logical
+0x36 6 Ver,1.00 Bit-set workpiece.
+byte Working memory address
+byte Bit Set
+0x37 7 Ver,1.00 Reset the bit to the workpiece.
+byte Working memory address
+byte Bit reset bit
+0x38 8 Ver,1.00 Compare workpieces and numbers.
+byte Working memory address
+byte Comparison
+0x39 9 Ver,1.00 Bit-testing to workpieces.
+byte Working memory address
+byte Number to Bit Test
+
+0x3A : Ver,0.03 Finally loop out.
+word 0x5D command address.
+0x3B ; Ver,1.00 If the condition is matched with the lower 8bit of WTD_Ctrl_Flag, loop out.
+byte Condition
+word 0x5D command address.
+0x3C &lt; Ver,0.01 Lowering Octave
+0x3E &gt; Ver,0.01 Increases the Octave.
+0x40 @ Ver,0.01 Specify the sound color.
+byte onshokusuu (PCM 0~15 / MIDI 0~127) or Voice Switch(bit8 = 1)
+( byte ) onshokusuu (PCM 0~15 / MIDI 0~127) and Disable / Enable.
+       ( word )		Decay Rate (Voice Switch = 081h)	↑(Voice Switch = 08xh)
+0x42 B Ver,0.08 Set bend and bend range.
+word bit 15 0:Ompoint the Bend Range. /1:Set.
+bit 0-13 Bend (0 (Low)~8192 (Central)~16383 (High))
+( byte ) Bend Range (only when bit15=&#x27;1&#x27;)
+0x43 C Ver,0.01 Set up channels and tracks.
+byte bit 0-3 Channels/Tracks
+bit 4-7 0000&lt;b&gt; : External MIDI Sound Source Port 1
+~ ~ ~ (Not supported)
+0111&lt;b&gt; : External MIDI sound source Port 8 (Not supported)
+1000&lt;b&gt; : Built-in PCM sound source
+0x44 D Ver,0.01 Specify the amount of change to the frequency.
+word Change Volume(-16384~16383)
+0x45 E Ver,0.05 Specify the envelop.
+byte 0 : Volume / 1: Volume / 2: Pan Pot
+byte Envelop number(0~23)
+0x46 F Ver,0.08 Set the volume.
+byte Volume(0~127)
+0x47 G Ver,0.08 Set the channel pressure.
+byte Pressure(0~127)
+0x48 H Ver,0.08 Make Bank Select.
+       byte		Bank MSB
+       byte		Bank LSB
+0x4B K Ver,0.01 Set the delay time of the key-on.
+word Delay time (0~65535)
+
+0x4C L Ver,0.01 End of the performance, or endless loops.
+word 0000&lt;h&gt; : End of play
+Other : Address of the loop destination
+0x4D M Ver,1.00 Specify modulation.
+byte Mojulation
+word Decay Rait
+0x4E N Ver,0.08 Non-resisted parameter settings
+       byte		NRPN LSB
+       byte		NPRN MSB
+       byte		NPRN Data
+0x4F O Ver,0.08 Specify the sonoute.
+       byte		0 : Off  /  1 : On
+0x50 P Ver,0.03 MIDI : DAMPER SWITCH / PCM : Channel Mode
+byte bit 1 Switch
+0x51 Q Ver,0.01 Gate Time / 8 Split
+byte Gate Time(1~9)
+0x52 R Ver,0.08 Brest Controller
+byte Bless Controller
+0x53 S Ver,0.08 Specify the software.
+       byte		0 : Off  /  1 : On
+0x54 T Ver,0.08 Foot controller
+byte Foot controller
+0x55 U Ver,0.01 Gate Time / 100 Split
+byte Gate Time(1~100)
+0x56 V Ver,0.01 Specify the amount of change to the volume.
+word Change Volume(-16384~16383)
+0x58 X Ver,0.05 Sending inclusives
+byte[size] Extend Data (size) (0xF7 last)
+0x59 W Ver,0.08 Balance
+byte Balance
+0x5A Z Ver,0.05 Sending binary data
+byte Data size
+byte[size] Data to send (size)
+
+0x5B [ Ver,0.03 Loop start position
+byte Loops
+0x5D ] Ver,0.03 End position of loop
+word 0x5B command address
+0x5F _ Ver,0.01 Set the shift amount of the pitch.
+byte shift amount
+0x6B k Ver,0.01 Specify the velocity at KeyOn.
+byte Velocity
+0x6C l Ver,0.01 Specify the length of the sound when the sound length is omitted.
+byte 0x00 Length = 0[step] Used when chord is generated.
+0x01~0xFE
+0xFF 2Byte
+( word ) Length (only when the previous argument is 0xFF)
+0x6D m Ver,0.04 Set the swaying of the pitch.
+byte 0 : Volume / 1: Volume / 2: Pan Pot
+       byte		Decay Rate
+       byte		Speed
+       word		Level
+       byte		Count
+0x6E n Ver,0.01 Specify the noise mode.
+byte Noise mode (0~7)
+0x6F o Ver,0.01 Specify the Octave.
+byte Octave(-2~9)
+0x70 p Ver,0.01 Specify the pan pot.
+byte Panpot(0(Right)~64(Center)~127(Left))
+0x71 q Ver,0.01 Gate time &quot;Sound length - Specified number&quot;[step] pronuncun.
+word Gate Time(0~65535)
+0x73 s Ver,0.05 Set the Sweep Mode.
+       byte		Level
+       byte		Rate
+0x74 t Ver,0.01 Set the tempo.
+word Interrupt cycle (H-BLANK 12[kHz])
+0x75 u Ver,0.01 Gate time &quot;Specific number&quot;[step] pronuncun.
+word Gate Time(0(half-permanent),1~65535)
+
+0x76 v Ver,0.01 Specify the impression/PCM volume.
+byte Explosion/Volume (0~127)
+0x78 x Ver,0.05 Specify the difference value of the relative volume.
+byte Default
+0x79 y Ver,0.05 Make control changes.
+byte Register
+byte Data
+0x7B { Ver,0.08 Set the initial value of the temp symbol (half-sonic).
+byte bit 0 C
+bit 1 D
+	~	~		~		~
+bit 6 B
+		bit 7	0 : Sharp set / 1 : Flat set
+5.PCM Voice file format
+
+Microsoft’s &#x27;wav&#x27; format file is adopted. Note that the supported format is only the following specification files.
+· Quantization number 8 [bit]
+· Number of channels 1 [ch] ( )
+Thorough rays play as 12 [kHz].
+
+In this driver, ‘fmt ‘Chang and’data’ chunks must exist within 64 [kByte] from the beginning of the file. The size of the data chunk is logically supported up to 4 [Gbyte] but the 80186CPU and the FreyaOS and the BIOS do not allow it. The file size is 64[kByte].
+
+PCM Voice controls are 12 [kHz] sintering rays by interrupting H-BLANK (timer) with 12 [kHz). At this time, music performance and sound processing, to perform tempo processing by emulating the timer inside the interrupt processing, the interrupt processing becomes very heavy. The main routine, which should be noted that you must develop the application.
+
+6. Sound file format
+6-1.Header format
+None.
+
+.Data format
+0000h~000Fh Sound color data of No. 0
+0010h~001Fh Sound color data of the number 1
+0020h~002Fh Sound color data of the number 2
+
+00F0h~00FFh Sound color data of No.15
+
+7. Support
+
+We provide support for users and technical support for this product. Please use this product for your interaction with other users.
+
+• FSPNET
+Closed.
+
+•Contact
+URL http://homepage1.nifty.com/~sha_w/WTD/ (tentative)
+E-mail:	sha_w@nifty.com
+	sha_w@pol.com
+
+memo
+memo
+Author biography
+
+watanabe toshifumi
+
+194854 February 4th
+Heisei 11 Graduated from Mechanical Engineering, Tokyo Metropolitan College of Technology
+Semiconductor Makers
+Heisei 12 Join Digitalis
+
+Main works
+&quot;Octopus Project&quot; (Tachiko Kosen Electronics Research Department)
+&quot;Fm Sound Player (FSP)&quot; (individual)
+
+  Wonder Swan Total Sound Driver
+
+       Developer’s Manual
+
+May 4, 2001 Version 0.01β
+May 30, 2003 Version 1.05
+line (of text) Digitalis
+Publisher : Daikushi Public
+Author watanabe toshifumi
+Iori WATANABE
+Nagoya Grand Printing Co., Ltd. TUM Division
+Standard Edition Free (of charge)
+Pro.Edition No Book Price (Main unit) \700 / Special Price \500)
+Professional Edition Price (Main unit \1,600 / Special Price ¥1,200)
+Developer’s Edition Price (¥20,000)
+Book binding manual Price (Main unit \1,200 / ¥1,000( excluding tax (of a price) )
+*In case of swelling, we will replace it.
+
+Copying and copying of the contents of this product without permission may infringe the rights of the author and the issuer. In such a case, please ask for permission to the circle in advance.</div><footer><a href="../index.html#e2003-37">← Entry &amp; downloads</a></footer></main></body></html>

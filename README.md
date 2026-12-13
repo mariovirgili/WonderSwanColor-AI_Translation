@@ -220,6 +220,10 @@ The translation in this repository ([v0.9](https://github.com/mariovirgili/Wonde
 | Versions | Normal and ALL CAPS | One version |
 | Line length | Similar on average | Similar on average |
 
+## WonderWitch
+
+**[WonderWitch section](wonderwitch/README.md):** the WonderWitch Grand Prix 2001-2003 English reader (a catalogue of the 278 contest entries with English reading copies of their manuals, to open offline) and one section per No-Intro WonderWitch title (WonderSwan and WonderSwan Color), where the English translation patches will be listed as they are released.
+
 ## Play the translations in your browser
 
 **WonderSwan AI/MTL Tester:** https://mariovirgili.github.io/wonderswan-web/

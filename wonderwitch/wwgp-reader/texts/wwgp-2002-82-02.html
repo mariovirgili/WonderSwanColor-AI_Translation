@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WWEmu · top.html</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 82 / top.html</div><h1>WWEmu</h1><nav class="nav"><a href="../index.html#e2002-82">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">WWEmu Library
+How to develop game program on WonderWitch in C language
+This library is designed to facilitate the production of sampling and/or computer graphics.
+You can simulate WonderWitch behavior on Windows to a certain extent.
+This is not a Z80 emulator that acts directly on fx files.
+Create Windows application by compiling wwemu library and WonderWitch source
+It is possible to do business model which is the development environment of C++ on the market.
+In this stage, there are limited sources that can be compile, and there are quite a few limitations.
+You need an environment to compile WinAPI to use this library.
+BorlandC++Bilder Ver6 confirms that you can compile.
+By using the WWEmu library
+Even if there is any problem on PC etc.
+No responsibility for the creator.
+The following functions can be used:
+Screen Control : 2S
+display_control
+display_status
+font_set_monodata
+font_set_colordata
+font_get_data
+font_set_color
+font_get_color
+screen_set_char
+screen_get_char
+screen_fill_char
+screen_fill_attr
+sprite_set_range
+sprite_set_char
+sprite_get_char
+sprite_set_location
+sprite_get_location
+sprite_set_char_location
+sprite_get_char_location
+sprite_set_data
+screen_set_scroll
+screen_get_scroll
+screen2_set_window
+screen2_get_window
+sprite_set_window
+sprite_get_window
+palette_set_color
+palette_get_color
+lcd_set_color
+lcd_get_color
+lcd_set_segments
+lcd_get_segments
+lcd_set_sleep
+lcd_get_sleep
+Key Programmer S
+key_press_check
+key_hit_check
+key_wait
+key_set_repeat
+key_get_repeat
+key_hit_check_with_repeat
+System control: No interruption in the current version of the ASS
+sys_interrupt_set_hook
+sys_interrupt_reset_hook
+sys_wait
+sys_get_tick_count
+sys_get_ownerinfo
+Color Library
+wwc_set_color_mode
+wwc_get_color_mode
+wwc_palette_set_color
+wwc_palette_get_color
+wwc_font_set_colordata
+wwc_font_get_colordata
+wwc_clear_font
+wwc_get_hardarch
+wwc_sys_get_ownerinfo
+Text Songs
+text_screen_init
+text_window_init
+text_set_mode
+text_get_mode
+text_put_char
+text_put_string
+text_put_substring
+text_put_numeric
+text_store_numeric
+text_fill_char
+text_set_palette
+text_get_palette
+text_get_fontdata
+text_set_screen
+text_get_screen
+Sample
+This is a sample image that contains the folder &quot;Win&quot;.
+Press F1 to take a screen shot in WWEmu.
+If you compile the source (wwmain.cpp, wwemu.lib, wweMU.rc) in the folder &quot;Win&quot;, &quot;sample.exe&quot; will be generated.
+wwemu.lib is compile in BorlandC++Builder6, so it cannot be compile in VisualC++.
+To use VisualC++, compile the source in the folder &quot;lib&quot; and generate the library.
+Sample for WonderWitch is in the folder &quot;WW&quot;.
+System requirements
+Windows95/98/2000</div><footer><a href="../index.html#e2002-82">← Entry &amp; downloads</a></footer></main></body></html>

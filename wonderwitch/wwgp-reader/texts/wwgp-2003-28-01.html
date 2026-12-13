@@ -1,0 +1,251 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ritual · README.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2003 / No. 28 / README.htm</div><h1>Ritual</h1><nav class="nav"><a href="../index.html#e2003-28">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Ritual (Remote Shell Indirect Library)
+Ritual (Remote Shell Indirect Library)
+ver 0.9.0
+FancyRaRa
+fancyrara@hotmail.com
+http://home4.highway.ne.jp/RaRa/
+Contents
+Overview
+Operation Environment &amp; Creation Environment
+How to create
+How to use
+Structure
+Command
+Bugs
+Files
+Overview
+R-Sal is a remote shell function indirect library, and it is possible to disable serial receiving data sampling (SYS_INT_RECEIVEREADY) interrupt, Receive commands entered from serial port, and process them according to the received command, and output the result to serial port.
+This R-Sal has two functions: Start and Stop functions, which provide remote shell functions between where Start functions are called in user program and where Stop functions are called.
+In the Start function, prepare to receive commands by registering interrupt functions, and make remote shell available, and in the Stop function, reset interrupt function, stop remote shell.
+The most characteristic of R-Sal is that it is implemented to perform all processing in the trigger to generate serial receiving data sampling (SYS_INT_RECEIVEREADY) interrupts. The user program is not obstructed.
+Also, there is a Command function that executes the command line command of the user program, and it is also available on WonderWitch alone.
+Operation Environment &amp; Creation Environment
+Supported hardware
+Wonder-Rock, Wonder-Row, Wonder-Like, Wonder-Root, Wonder-Square, Wonder-Responsive, Wonder-Edge, Wonder-Hide, Wonder-Own, Wonder-Zoo, Wonder-Level, Wonder-Loot, Wonder, Wonder-It-Row
+System requirements
+Wonder Witch OS ver. 1.2.0
+Compile environment
+Windows2000
+Compiler
+Digital Mars C and C++ ver. 8.28n
+Terminal Software
+Tera Term Pro version 2.3
+The operation check is done only with Wonder-Run Color, but it should work because it is not using the color function.
+*It may work other than the above environment.
+How to create
+Digital Mars C and C++
+Edit remote\makefile to match the environment
+Run make with remote\, create an indirect library
+Changes to makefile (remote\makefile)
+###############################################################################
+# makefile for WonderWitch
+#
+# make compile &amp; link
+# make install
+# make clean initialization
+###############################################################################
+###############################################################################
+# User preferences
+###############################################################################
+WWITCH = c:\WWitch WonderWitch path
+WWITCH_INCLUDE = $(WWITCH)\include WonderWitch
+WWITCH_LIB = $(WWITCH)\lib WonderWitch library path
+COMPORT = /com2 Transfer serial port
+COMSPEED = /38400 Transmission speed
+###############################################################################
+# Source Settings
+###############################################################################
+·
+·
+·
+* As a way to create indirect libraries, the instructions and methods of using Turbo C are described in the manual, but the manual is the digital Mars C and C++ only (Click here for details)
+How to use
+Create a user program using R-Sal
+include the header (remote.h) that describes the structure of R-Sal
+Load Indirect Library (@Remote) using ilibIL
+Call the Start function of the indirect library
+Waiting (Other Processing)
+Call Stop Functions in Direct Library
+Transfer R-Sal body (remote.il) to /rom0
+Transfer user program to /rom0
+Run the user program
+Send commands to WonderWitch using Terminal software during standby (other processing)
+End user program
+Sample program
+Structure
+remote\remote.h
+typedef void (far *OUTPUT)( char far *str );
+struct RemoteIL {
+IL super;
+// Remote shell start / stop
+void (far *Start )( void );
+void (far *Stop )( void );
+// execute command
+int (far *Command)( char far *buf , OUTPUT output );
+};// struct RemoteIL
+void far Start ( void );
+Launch remote shell.
+void far Stop ( void );
+Stop remote shell.
+int far Command( char far *buf , OUTPUT output );
+buf
+Command String
+output
+Function pointer receiving execution result(*1)
+Return value
+Error code
+Run commands locally.
+void far OUTPUT( char far *str );
+str
+Output String(*2)
+Function that receives the execution result defined by the user. (*3)
+*1 Normalization is required for CS (Code Segment) value of program. (See sample\sample.c)
+*2 Escape sequence &quot;\r&quot;\n&quot;\b&quot;\f(screen clear)&quot; may be output.
+*3 Defining as far function.
+Command
+cat &lt;file&gt;
+Displays the contents of the text file
+cd [&lt;directory&gt;]
+Change current directory
+chmod &lt;file&gt; &lt;mode(xrwi)&gt;
+Change the attribute of the file
+clear
+Clear screen
+cls
+Clear screen
+copy &lt;copy source file&gt; &lt;copy destination file&gt;
+Copy the file
+date [&lt;year-month-day&gt;] [&lt;time: min: seconds&gt;]
+Display Dates · Changes
+de-file system
+tidy the file system (there is a bug)
+del &lt;file&gt;
+Delete files
+delete &lt;file&gt;
+Delete files
+df
+Displays the status of the file system
+dir [&lt;directory&gt;]
+Displays the directory file list
+exec &lt;executable file&gt;
+Run the program
+fg
+Returns the program to be stopped (not implemented)
+get &lt;file&gt;
+Receive files
+help [&lt;command&gt;]
+Displays command description
+ls [-ld] [&lt;directory&gt;]
+Displays the directory file list
+newfs &lt;file system&gt;
+Initialize the file system (there is a bug)
+ps
+Displays the state of the process
+put [&lt;directory&gt;]
+Receive files
+pwd
+Display current directory
+reboot [&lt;reboot seconds]
+Restart the system
+rename &lt;file&gt; &lt;filename&gt;
+Change the file name
+rm &lt;file&gt;
+Delete files
+send [&lt;directory&gt;]
+Receive files
+setinfo &lt;file&gt; &lt;file information&gt;
+Change file information
+speed [&lt;communication speed&gt;]
+Change the speed of communication
+stty [echo | -echo]
+Change the interactive mode (Japanese display when interactive mode)
+HELO
+Displays information about the system
+Bugs
+defrag
+Freeze if you operate /rom0
+fg
+Nothing
+newfs
+Freeze if you operate /rom0
+HELO
+Shell information display is incorrect
+(If /rom0/@shell is present, /rom 0/@shell will be displayed)
+(/rom0/@shell, Meg(/kern/@shell)) information is not displayed.
+Files
+remote.h
+Header with the structure of the indirect library
+remote.il
+Indirect Library
+sample.fx
+Sample program
+README\
+Documentation
+┣ df1.png
+┣ df2.png
+┣ error.png
+┣ HELO.png
+┣ HELO1.png
+┣ HELO2.png
+┣ il.htm
+┣ ls1.png
+┣ ls2.png
+┣ ps1.png
+┣ ps2.png
+┣ README.htm
+┗ sample.htm
+How to create an indirect library
+R-Sal documentation
+Sample program documentation
+remote\
+source file of indirect libraries
+┣ cat.c
+┣ cd.c
+┣ chmod.c
+┣ clear.c
+┣ copy.c
+┣ date.c
+┣ defrag.c
+┣ delete.c
+┣ df.c
+┣ exec.c
+┣ fg.c
+┣ get.c
+┣ HELO.c
+┣ help.c
+┣ lib.c
+┣ lib.h
+┣ list.c
+┣ list.h
+┣ ls.c
+┣ makefile
+┣ newfs.c
+┣ ps.c
+┣ put.c
+┣ reboot.c
+┣ remote.c
+┣ remote.cf
+┣ remote.h
+┣ remote2.c
+┣ remote2.h
+┣ remote_il.c
+┣ rename.c
+┣ setinfo.c
+┣ speed.c
+┗ stty.c
+List of commands &amp; responses
+List structure of commands &amp; responses
+Make-up File
+RemoteIL Membrane Function
+makefnt file
+RemoteIL Structure
+RemoteIL Header
+sample\
+Sample program
+┣ makefile
+┣ remote.h
+┣ sample.c
+┗ sample.cf
+Make-up File
+IL structure definition file
+makefnt file</div><footer><a href="../index.html#e2003-28">← Entry &amp; downloads</a></footer></main></body></html>

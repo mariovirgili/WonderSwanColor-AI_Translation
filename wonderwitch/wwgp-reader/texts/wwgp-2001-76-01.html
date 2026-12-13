@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portable Line Monitor · readme.html</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 76 / readme.html</div><h1>Portable Line Monitor</h1><nav class="nav"><a href="../index.html#e2001-76">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00076/LineMon/readme.html" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Line Monitor
+akizuki dentsuu shou sei
+RS232C Line Monitor Kit
+Mobile Monitor System
+Concept
+The RS232C line monitor kit sold from Akizuki Electronics Co., Ltd. is now running a monitor as a host.
+This kit can be changed to the firmware to connect to WonderSwan, and the very small mobile line monitor system was configured by making a monitor application.
+Change of Line Monitor Kit Firmware
+RS232C line monitor kit is 115200/57600bps and is not able to communicate with WonderSwan.
+Then, we changed the firmware to be sent to the source file and the communication at 38400bps is returned.
+The following are the corrected parts.
+Rs232def.asm: Line 325
+ldi Tp_main,0x09 ; ; 57600bps=9
+↓
+ldi Tp_main,0x0E ; ; 38400bps=14
+The speed of communication can be changed to 115200/38400bps with the above modification.
+Software
+When you start the line monitor application, first communicate with the RS232C line monitor kit. If you can communicate normally, it will start in line monitor mode, but if the communication fails (not connected), it will be launched in test mode.
+Test mode receives signals from the serial device connected to WonderSwan, but monitors it, you can’t monitor the static communication. It is basic to connect and use RS232C line monitor kit.
+The screen of the line monitor application is the menu with the left half of the two lines above, and the right half is fixed to the line status display, and the other part is the display screen of the monitored log.
+The menu scrolls up and down the cursor key, and then confirms with the A button.
+Menu
+Monitor Speed Setting
+Switch the monitor speed to 4800/9600/19200bps.
+In test mode, it becomes 9600/36800bps
+Start Monitor
+Start the monitor. Exit with B.
+Line status acquisition
+Get and display line status.
+Monitor Log Display
+Displays the data you monitored.
+Save
+Save the monitored data to the file.
+Exit
+End your application.
+The monitor data is displayed in the monitor log display of the menu.
+The key input in the monitor log display is as follows.
+Keys in log display
+X1
+1-line scroll down
+X3
+1-line scroll up
+Y1
+10 Lines Scroll Down
+Y3
+10 Lines Scroll Up
+Y2
+Jump to the end of the log
+Y4
+Jump to the top of the log
+A
+susumu /ASCII
+B/START
+Log display end
+source file (rsmon_src.zip)
+wrapper.ss.com/ssmon_bin.zip [rsmon_bin.zip]
+About the author
+Katsutoshi Takahashi (Takahashi)
+MAIL:tokoya@mars.dti.ne.jp
+Website: www.mars.dti.ne.jp/tokoya</div><footer><a href="../index.html#e2001-76">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00076/LineMon/readme.html" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></footer></main></body></html>

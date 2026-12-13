@@ -1,0 +1,186 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PDA Mini · README.TXT</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 116 / README.TXT</div><h1>PDA Mini</h1><nav class="nav"><a href="../index.html#e2001-116">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00116/pdaminic58r/README.TXT" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">PDA Mini  /  README.TXT
+English reference translation  /  WWGP 2001-116
+
+===============================================================================
+Application Name
+: PDA Mini for WonderWitch C58+
+
+WonderSwan + WonderWitch
+: Free space to /rom0 25KB /ram0 5KB
+archive : Uncompressed
+WonderSwan(Color) + WonderWitch
+: Transfer software, Cable
+Reprint : This version is not available
+===============================================================================
+
+PDA Mini for WonderWitch
+This is on WonderSwan, a portable game machine released by BAN
+WonderScan Hobby Programming Tool Released from BAN-Scan/Qute
+WonderWitch is a software to make WonderScan PDA.
+
+WonderScan Color is also working, but it is mono-striking.
+
+[Main Function]
+
+· Notepad (current file name is fixed)
+Save to /ram0
+You can enter up to 28 digits x 16 lines.
+(One page)
+· Calendar
+Displays the current month calendar.
+· Clock
+Displays digital clocks.
+· Image display function
+224x144 images can be viewed. (Other sizes are not supported)
+Please prepare the image converted by bmp.
+This feature is also combined with calendars and watches.
+· Text file display function
+
+[How to start]
+
+Follow WonderWitch manual, pdamini.fx to WonderWitch
+Transfer to cartridge.
+Next, execute pdamini.fx from launcher on shell.
+
+[How to use]
+
+PDA Mini for WW is activated and the file selection screen is displayed.
+The current cartridge will display the files saved.
+The main operation method in this state is as follows.
+
+X 1/3 : Up and down files that are selected.
+A : Display the contents of the file that is being selected (text display)
+B : Display pop-up menu.
+Y 2/4 : Switch /rom0 and /ram0
+Y 3 : Start Notepad
+START : End of PDA Mini
+
+The following actions are taken in the pop-up menu.
+
+X 1/3 : Move cursor
+A — Select
+B — Cancel
+
+[Description of each function]
+
+· Text display
+
+Select the file and select the &quot;A&quot; or pop-up menu
+Select &quot;Text Display&quot; from start.
+
+You can view files up to 16KB. (more than that will be ignored)
+
+· Memo book
+
+Select the file and start with &quot;Y3&quot;.
+
+Operation in Normal Mode
+
+X : Move cursor
+A : Character input mode
+B : Fill one letter in space
+START :Save End
+
+Operation in character input mode
+
+X 2/4 : Select character
+X 1/3 : Select character type
+&lt;-&gt;Sign&lt;-&gt;Eduration&lt;-&gt;Huragatakana&lt;-&gt;Kanji&lt;-&gt;
+and move.
+A : Input characters
+B : End of character input mode (return to normal mode)
+Y : Move cursor
+
+The file name yyymmdd.txt is [yyyymmdd.txt]
+always saved to /ram0.
+yyyy = dynamo (4 digits) mm = dd = day
+
+· Image display, Calendar, Clock
+
+Selected in &quot;Image display&quot; from the pop-up menu
+Display the file (because the file is not known,
+Displays non-resource files.)
+
+After displaying, a pop-up menu will appear when you press something.
+
+· Calendar
+
+Display calendar of this month
+
+Horizontal English letter :In the calendar for the horizontal screen, display with the white letter of the black edge
+Vertical : Display with white letter of black edge in calendar for vertical screen
+Horizontal : Display with black character of the white edge in the calendar for the horizontal screen
+Vertical : Display with black-white characters in the calendar for the vertical screen
+
+Press START to NEXT
+
+· Clock
+
+View the date and time in real time at the top, or at the bottom.
+X 1/3. Press START to go back to the original.
+
+· Spend time setting
+
+You can set the suspended time.
+X 1/3 selected time (0~99 minutes) A is the end of decision.
+
+* 0 minutes will not be sspended.
+
+· Sleep
+
+Enter sleep mode.
+Recover and return anything.
+
+Currently, calendars, clocks are not available if you do not show images.
+If you do not have an image, please forward the attached &quot;bla&quot;.fx. [blank.fx]
+
+[Auxiliary program]
+
+The file created in the Notepad does not include a new line,
+It is difficult to display it as it is.
+You can convert the file containing a newline with the included wwtxt.exe.
+(If.fx is attached, header information is also included)
+This program works on Windows95/98.
+
+[Adding future features]
+
+The latest version will be posted on the URL below.
+Click the download button from there.
+
+yotei toshiteha
+· Editing of Notepad files, Editing file size
+· Calendar, watch single use
+· Schedule
+· 1 line memo
+· Calendar not this month
+
+Also, the bugs that are currently solved are as follows.
+
+· There is a time when the kanji input is not working well.
+
+[Display]
+
+The trademarks are the property of their respective owners.
+This program is a &quot;HICHIHINJUN&quot; which holds the copyright.
+This version of the site is not reprinted or posted.
+
+All the things that happened in this program
+Authors are not guaranteed. Please note.
+
+[References]
+
+This program was created, the following literature · source file
+Thank you for your understanding. Thank you for all the authors.
+
+WonderWitch manual BAN-S/Qute
+Character direct drawing experiment moji.c Kazuto Mandai
+imager.c c.mos
+pager.c c.mos
+ged.c c.mos
+
+[Contact]
+
+Hichisato Jun
+
+ Winter&#x27;s BlueSky   http://www.maid.st/hichisato/
+                     hichisato@maid.st</div><footer><a href="../index.html#e2001-116">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00116/pdaminic58r/README.TXT" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></footer></main></body></html>

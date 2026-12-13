@@ -1,0 +1,502 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Text Input Library · README.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2003 / No. 64 / README.htm</div><h1>Text Input Library</h1><nav class="nav"><a href="../index.html#e2003-64">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Character input library Instruction manual
+Character input library Instruction manual
+Title
+Text Input Library
+Genre
+Library
+System requirements
+WonderSwan, WonderSwan Color (FreyaOS V1.2.0)
+Overview
+This is a library for character input on WonderSwan.
+Installation
+Copy txtinput.h to include folder in the WWitch folder, and txtin put.lib to lib folder.
+How to use
+To use the library, write #include&lt;txtinput.h&gt; at the top of the program source.
+When compiling, add options like -ltxtinput, link the library.
+Function Specifications
+text_input_ank() (one-byte character input function)
+Format
+unsigned char text_input_ank(unsigned char text);
+Features
+text defines a single byte character.
+Wait for the key input when the function is called, from the key inputted as text value, it returns a 1byte character according to the table below.
+X4 X2
+← →
+X1↑
+X3↓
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+&quot;
+#
+$
+%
+&amp;
+&#x27;
+(
+)
+*
++
+,
+-
+.
+/
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+:
+;
+&lt;
+=
+&gt;
+?
+@
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+[
+\
+]
+^
+_
+`
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+{
+|
+}
+~
+·
+Note
+If you press the key other than X1~4, return the given character as it is.
+If a character is not present in the table, it is not defined.
+The top and bottom of the table, the right and left are connected respectively. (Looping)
+The model dependent characters of WonderWitch are displayed for the upper and lower right of the table. See P.169 in WonderWitch manual.
+Example
+Press X3 to return &#x27;a&#x27; when &#x27;A&#x27; is specified in text
+When you specify &#x27;@&#x27; in text, press X4 and return &#x27;_&#x27;
+text_input_sjis() (2-byte character input function)
+Format
+unsigned int text_input_sjis(unsigned int text);
+Features
+text defines two bytes.
+Wait for the key input when the function is called, from the key inputted as text value, follow the table below, return two bytes.
+X4 X2
+← →
+X1↑
+X3↓
+Ah
+i
+Indicates speculation
+Eh?
+Oh! (expression of slight surprise)
+Indicates a question
+Did
+ku
+Remind me
+Doing
+-ness
+And
+Be
+So
+so
+Did
+chi
+Indicates two contrasting actions
+You said
+If
+Don&#x27;t
+At
+Not
+Right?
+no
+Indicates sentence topic
+hi
+fu
+To
+ho
+Come now
+mi
+Unh
+No!
+Too
+Such things as ...
+yu
+Hey
+Probably
+Understood
+Verb-forming suffix
+re
+Six
+Indicates emphasis
+Hiragana &quot;wi&quot; (historical kana)
+Hiragana &quot;we&quot; (historical kana)
+Indicates direct object of action
+Yes
+Long-vowel mark
+×
+×
+×
+×
+×
+Indicates the subject of a sentence
+gi
+gu
+Ugh
+go
+If it is not ...
+Will not
+S (pluralizing suffix)
+ze
+Indicates command
+Be
+ji
+zu
+At
+But
+×
+×
+×
+×
+×
+If ... then
+bi
+bu
+be
+bo
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+·
+,
+a
+i
+u
+e
+o
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+tsu
+×
+×
+×
+×
+×
+×
+×
+Apiece
+pi
+pu
+pe
+po
+×
+×
+×
+×
+×
+ya
+yu
+yo
+×
+×
+×
+×
+×
+wa
+×
+×
+×
+×
+...
+.
+Ah
+A
+u
+e
+o
+ka
+ki
+ku
+Indicates the subject of a sentence
+ko
+sa
+B
+su
+CL
+G
+ta
+chi
+tsu
+te
+G
+na
+D
+nu
+ne
+no
+C
+hi
+fu
+F
+E
+For real
+E
+mu
+me
+mo
+ya
+yu
+I
+A
+Re-
+ru
+D
+B
+wa
+Katakana &quot;wi&quot; (historical kana)
+Katakana &quot;we&quot; (historical kana)
+wo
+Some
+-
+¥
+×
+×
+dj
+×
+×
+(but) what about (the) ...
+gi
+gu
+Ugh
+go
+The
+The
+S (pluralizing suffix)
+ze
+zo
+da
+ji
+zu
+de
+C
+×
+×
+×
+×
+×
+ba
+bi
+bu
+be
+bo
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+×
+~
+&quot;
+a
+i
+u
+To
+o
+ka
+×
+×
+Indicates the subject of a sentence
+×
+×
+×
+×
+×
+×
+×
+×
+tsu
+×
+×
+×
+×
+×
+×
+×
+Pas (ballet step)
+pi
+pu
+pe
+Point (unit of type measurement)
+×
+×
+×
+×
+×
+ya
+yu
+yo
+×
+×
+×
+×
+×
+wa
+×
+×
+×
+×
+=
+&quot;
+Note
+If you press the key other than X1~4, return the given character as it is.
+If a character is not present in the table, it is not defined.
+The top and bottom of the table, the right and left are connected respectively. (Looping)
+The sections that are x in the table are skipped. See the example below.
+Example
+When you tap &#x27;A&#x27; in text, press X2 and return &#x27;I&#x27;
+Press X3 to return &#x27;na&#x27; when you specify &#x27;&#x27; in text
+Sample Program
+WonderSwan is a software to type characters on the screen.
+Operation method (cursor moving state)
+START
+program End
+X1~4
+Move Cursor
+A
+Enter the character selection state
+B
+Erase the character at the cursor position
+Y4
+Change the input mode and the temporary name (two-byte characters) input mode
+Operation method (character input state)
+START,B
+Getting out of the character selection state, enter the cursor moving state
+X1~4
+Select character (see table in the above function specification for key operation)
+A
+Set the character and exit the character selection state, and then set the cursor one
+maker fujiwara
+ichiroh@ichiroh.com
+http://ichiroh.com/soft/
+(C) 2003 ICHIROH SOFT</div><footer><a href="../index.html#e2003-64">← Entry &amp; downloads</a></footer></main></body></html>

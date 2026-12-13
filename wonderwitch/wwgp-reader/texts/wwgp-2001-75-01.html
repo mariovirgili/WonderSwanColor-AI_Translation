@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HandyKey &amp; Mini Memo · readme.html</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 75 / readme.html</div><h1>HandyKey &amp; Mini Memo</h1><nav class="nav"><a href="../index.html#e2001-75">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00075/HandyKey/readme.html" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">HandyKey &amp; Mini Memo
+WonderSwan
+Small key input device &quot;HandyKey&quot;
+&amp;
+Special application &quot;Minamemo&quot;
+Concept
+The small key input device directly connected to WonderSwan made to enable text input.
+Key input device &quot;HandyKey&quot; uses one-chip microcomputer (ATMEL AVR), sends the corresponding code to the pressed key to the swan via serial communication.
+The dedicated application &quot;Minimo&quot; is sent to the key code alphanumeric, hiragana, katakana, and symbols to be converted and saved. Although the current version does not support kanji input, it is useful even if it is the purpose of taking a little note on the go.
+How to use
+&quot;HandyKey&quot; starts only by plugging into the WonderSwan communication connector. If you start &quot;Special application&quot; in this state, you can input text.
+The text you entered is saved in the file and you can read the contents even if &quot;HandyKey&quot; is not connected.
+Hardware
+HandyKey is composed of a circuit that connects 4x4 key matrix to the port of AVR One-Chip Microcontroller, and sends the corresponding code to WonderSwan with serial communication. Don’t send anything unless the key is pressed.
+Because the power is taken from the swan communication connector, external power is not required.
+Circuit diagram
+The key code that is sent to the pressed key is as follows.
+Key code
+B0
+B1
+B2
+B3
+B4
+B5
+B6
+B7
+B8
+B9
+BA
+BB
+BC
+BD
+BE
+BF
+firmware
+source file (handykey_src.zip)
+binary file (handykey_bin.zip)
+Software
+&quot;HandyKey&quot; dedicated application &quot;Minamemo&quot; is a 14-key character with a few keys, except &quot;confirmation&quot; and &quot;cancel&quot; from 16 keys of HandyKey, to enter the symbol, Uses shifting methods by multiple inputs of the same key.
+Hiragana, when katakana input, by specifying a separate key of romaji vowel and vowel in addition to the shift method, it is considered to be easier to enter.
+The key placement of alpha/hiragana/katakana mode, numeral mode, symbol mode is as follows.
+English/Hurakana/Katakana mode
+U
+I
+A
+Decision
+SP
+E
+KGC
+SZF
+TDJ
+O
+NLQ
+HPB
+MV~
+Cancel
+BS
+YX-
+R?!
+W.,
+Number mode
+7
+8
+9
+SP
+4
+5
+6
+\
+1
+2
+3
+$
+BS
+0
+@
+#
+Symbol mode
+=|
+^~
+&quot;!
+SP
+Decision
++-
+*/
+\$
+@#
+()
+[]
+{}
+&lt;&gt;
+BS
+Cancel
+;:
+.,
+!?
+If you type &quot; WonderSwan&quot;, first press the Y3 button of the swan to switch the input mode to katakana.
+Next press the &quot;W&quot; key, and then press the &quot;A&quot; key to convert it to &quot;W&quot;.
+Next, press the &quot;N&quot; key, and then press the &quot;T&quot; key twice, and the display will be [ND]. Then press the &quot;A&quot; key and it will be converted to &quot;NDA&quot;.
+Next, press the &quot;Y&quot; key three times, and the display will be [-]. Press the &quot;Fixed&quot; key in this state and it will be converted to &quot;-&quot;.
+Now you can enter the &quot;Wonder&quot;. If you mistake the input, you can cancel the &quot;Revoke&quot; key.
+Similarly, press &quot;S&quot;&quot;&quot;&quot;W&quot;&quot;&quot;A and then press &quot;N&quot;&quot;&quot;Fixed&quot;N&quot;Fix&quot; and &quot;Switch&quot; will be converted.
+If the undetermined character is not specified, the &quot;defined&quot; key is entered as a space, and the &quot;revocation&quot; key is input as a backspace.
+In &quot;Minimemo&quot; the following functions are assigned to the key of the swan.
+Key Features
+Y1
+Switching/overwrite mode
+Y2
+Edit menu display
+Y3
+Input mode switch
+Y4
+Deleting One Character (DELETE)
+X1
+cursor ↑
+X2
+Cursor→
+X3
+Cursor
+X4
+Cursor
+A
+Next page
+B
+Previous page
+START
+End menu display
+Press Y2 to Edit menu will appear, and you can edit it by line.
+Editing capability
+gyou fukusha
+Copy the current cursor line to the copy buffer
+Attached Line
+Copy buffer content is attached to the current cursor line
+Line Erase
+Clear current cursor lines
+gyousounyuu
+Insert an empty line into the current cursor line.
+The line below the cursor line is shifted one line.
+Deleting Lines
+Remove the current cursor line.
+The line below the cursor line is shifted one line.
+Page Erase
+Clear current page
+Press the START key to see the end menu, save the edit result to the file, or you can choose whether the exit nests to be destroyed.
+The file is made only one ram0.
+source file (mm, 4_src.zip) [mmemo_src.zip]
+binary file (mm: 2_bin.zip) [mmemo_bin.zip]
+About the author
+Katsutoshi Takahashi (Takahashi)
+MAIL:tokoya@mars.dti.ne.jp
+Website: www.mars.dti.ne.jp/tokoya</div><footer><a href="../index.html#e2001-75">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00075/HandyKey/readme.html" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></footer></main></body></html>

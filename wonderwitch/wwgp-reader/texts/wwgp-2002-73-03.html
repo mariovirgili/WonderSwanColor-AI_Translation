@@ -1,0 +1,205 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Humming Cat Sound Driver for WonderWitch · hcmmlj.htm</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 73 / hcmmlj.htm</div><h1>Humming Cat Sound Driver for WonderWitch</h1><nav class="nav"><a href="../index.html#e2002-73">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">hcmmlj manual
+Humming Cat Sound Driver for WonderWitch
+Java version MML compiler hcmmlj
+Requirements
+How to use
+MML Format
+•Requirements
+Java Runtime Environment Required. Java interpreter for console version
+Keep checking moving.
+The author&#x27;s environment is j2sdk1.4.0, but it may move even in previous versions
+j2sdk1.4.0 (or j2re1.4.0)
+Try it in the environment.
+•How to use
+Run from DOS prompts and more.
+java hcmmlj [&lt;options&gt;] &lt;target.fr&gt; &lt;input.mml&gt;
+&lt;target.fr&gt; returns the resource file name to be output,
+&lt;input.mml&gt; specify the MML file name to be entered.
+Specify the extension without omitting.
+&lt;options&gt; can specify the following:
+-In : Specify resource ID
+-Fn : Specify the expected interrupt frequency
+-En : Specify the expected envelop interval
+-Sn : Specify the scaling value of the built-in speaker
+-Fn and -En are specified as &quot;assuming&quot; playing environment.
+It is not possible to actually play in the environment of the street. (In the present situation)
+ignore. )
+** Caution **
+Specify the output file name first. This is, with the previous hcmml
+Please note that it is reversed.
+In the future, hcmml.exe (C version) will also be changed in this order.
+java hcmmlj pack.fr input.mml
+compile input.mml and output to pack.fr
+• MML format
+In the MML of Humming Cat, processing is performed for each line.
+No limits.
+Upper case · lower case is not distinguished.
+Spaces and tabs are ignored.
+Types of Lines
+Comment
+Score Data
+Waveform Definition
+Envelop definition
+=== Type of line ===
+Find the type of line by looking at the beginning of the line.
+The following are:
+#n
+Track specification (n=0,1,2,3)
+This line shows that the track-n score data (play data) is returned.
+Track N is played on WonderSwan PCM channel N.
+#pack ...
+Comments on Resource Pack
+Comment on the resource pack.
+#score n ...
+Score number [Comments of score]
+Tap the score number to start writing a new score. Comments are also
+Attached.
+If this line is omitted and started from the track specified line, score number 0
+The score is considered to be the starting.
+@n ...
+Waveform Definition
+Prepare the waveform.
+@An ...
+Volume Envelop Definition
+Tap the volume envelop.
+@Pn ...
+Sound Envelop Definition
+Tap the sonic envelop.
+=== comment ===
+;(semi-colon) or later, the end of the line is considered as a comment.
+== = Score data ==
+CDEFGAB[+|-][n|%n][.*]
+Musical note
+Sounds. CDEFGAB corresponds to Dremi Fasolaci.
++ sampling and samping, - sampking and stalking.
+The value of the number is specified as the length. For example, C4 is a 4 minute note.
+If you write a number following %, it will be absolute length.
+This is the percentage192 of all notes, which represents the duration of the notes.
+2 minutes note is %96, 4 minutes note is 100%48...
+.(Attachment) Add 1/2 of the volume and the length to the original length. Below,
+We will add 1/4,1/8,1/16... of the original sound length every time the point is increased.
+R[n|%n][.*]
+Rest
+Leave the specified length only.
+The sound of the previous note is over.
+You can also squeak immediately without having to.
+W[n|%n][.*]
+Wait (state)
+Wait without just the specified length. The release sound of the previous note
+It will continue to ring as it is if it is not finished.
+Tn
+Tempo (per N=6..1494) (Do not make too much tea)
+Specify the tempo of the song. You can also change it in the song.
+Ln[.*]|L%n[.*]
+Default Sound Length
+Set the length of the sound when the length specified by the note/rest.
+The default length is 4 (=%48).
+Qn
+onchou hi (n=1...)
+For the duration of the note, specify the ratio of the actual pronuncising time.
+Pronuncising time, will be the continuous time of the N/8.
+On
+Octave(n=1...)
+Specifies the Octave. The default is O4.
+&lt;&gt;
+Counter
+Move the Octave. &lt;In one drop, &gt;In one raise.
+Vn
+Volume(n=0..15)
+Specifies the volume. The default is V13.
+V~n
+Relative volume (n=-15..15)
+Change volume relatively.
+()
+Relative Volume
+Change the volume relatively. (In one lower, ) rises one.
+Pn
+Panpot(n=-15..0..15)
+Specify the pan pot.
+P~n
+Relative Panpot(n=-30..30)
+Change the pan pot relatively.
+\n
+Detune(n=-2399..2399)
+Specify the amount of the detune. You can specify it in 1/25 units of the halftone.
+default is 0.
+* From the limit of the accuracy of the sound source itself, with the specified amount of detune
+Sounds that are actually pronounced may be quite different. (In particular, the treble)
+\~n
+Relative Detune(n=-4798..4798)
+Relatively change the amount of detune.
+Sn
+Pitch shift(n=-2047..2047)
+Specify the pitch shift amount. Sound BIOS SOUND_SET_PITCH
+Give the pitch only this value. What is the amount of \n detune
+is handled independently.
+S~n
+Relative pitch shift(n=-4094..4094)
+The pitch shift volume is relatively changed.
+@Nn
+Channel 3 noise setting (0..7, no noise with other values)
+Set the noise mode of PCM channel 3.
+@n
+Waveform Switching(n=0..31)
+Switch the waveform.
+@An
+Volume Envelop Switching (n=0..31)
+Switch the volume envelop.
+@Pn
+Switching the tuning envelop (n=0..31)
+Switch the tuning envelop.
+[n ...]
+Loop (0 (=infinity)..255 loops, omitted value 2, nested is up to triple)
+Repeat the inside surrounded by [and].
+The number of repeated loops will be infinity loop if you specify [. 0].
+omit the number of times and is considered twice.
+Loop nesting can be tripled.
+Please put notes (or rest/weight) in the loop.
+Make empty loops and hang drivers.
+/
+Loop Escape
+At the last repeat of the loop, go out of the loop.
+*When the loop count is one time (I think it is less to use), / command is
+Do not use. Run.
+*In the above command, the name &quot;relative&quot; is in the loop
+works correctly (relatively).
+The vector move command of &lt;&gt; is the sonication when compiling
+It will be fixed. Please be careful if you use it in the loop.
+(So, it is not named &quot;relative Octave&quot;. )
+=== Waveform definition ==
+followed by @n at the beginning, representing sample values of the waveform in the thratile
+(0~9,a~f)32 pieces, orderly.
+=== Envelop definition ==
+Envelop, over time after the note was pronounced
+This is a function that changes the volume/sound.
+In Humming Cat, the envelop time unit (step) is the tempo of the song or
+It is a certain speed (75 sec) regardless of the performance speed.
+Volume Envelopment is the part within the pronuncising time specified in Qn (main part)
+and, the part between it and the next note (Release)
+ni waka remasu  . 
+The difference between the main and release parts is the processing itself.
+No. Pronuncising time ends (key off) and release section
+just migrate to.
+Also, even if the volume is 0, then the envelop that raises the volume
+Please note that the sound will sound again if you tap it.
+The commands used are the same as the score data except for some.
+**Commands that can be used for volume envelops**
+Vn, V~n, (, ), Pn, P~n, Wn, [n ...], |
+Vn, V~n will automatically take one step weight.
+P~n relative pan pot will be -15~15. It will move more
+Please specify two times (though I think that is not much).
+Wn is a processing step unit (1~1023) of the envelop.
+[n...] is 0 (infinity) or 2-1023 times.
+| is a main section/release section.
+*In the loop, always wait for the time (Vn/V~n/Wn)
+Please put. If not, the driver will hang.
+**Commands that can be used for the pitch envelop **
+\n, \~n, Sn, S~n, Wn, [n ...]
+\n, \~n automatically takes one step weight.
+Wn is a processing step unit (1~1023) of the envelop.
+[n...] is 0 (infinity) or 2-1023 times.
+*In the loop, always wait for the time (\n/\~n/Wn)
+Please put. If not, the driver will hang.
+*Please write the envelop definition in one line.
+The definition across multiple lines is not available now.
+Back</div><footer><a href="../index.html#e2002-73">← Entry &amp; downloads</a></footer></main></body></html>

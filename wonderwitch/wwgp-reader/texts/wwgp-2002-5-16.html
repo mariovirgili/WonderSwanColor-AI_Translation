@@ -1,0 +1,256 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wonder Swan Total Sound Driver Version 1.04 Standard Edition · WSP.DOC.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2002 / No. 5 / WSP.DOC.txt</div><h1>Wonder Swan Total Sound Driver Version 1.04 Standard Edition</h1><nav class="nav"><a href="../index.html#e2002-5">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Wonder Swan Total Sound Driver Version 1.04 Standard Edition  /  WSP.DOC.txt
+English reference translation  /  WWGP 2002-5
+
+WSP version 1.50 ; small difference creation · update program
+
+                                                          1993/06/03
+amapro wakichi (Hiroichi Wada)
+
+I. Introduction
+
+WSP.COM uses the latest updates and common files in small cases. For example, if you use it in the update, first compare the old and new files and extract the differences. And, this difference will update. It is to create a new file from the old file and the difference file. Also, if you want to combine some common files, you can also realize compression based on one file.
+In this way, by circulating large files as small differential files, you can reduce the time spent. Also, you can store large amounts of information efficiently during limited capacity such as floppy disk.
+This program is a general purpose MS-DOS environment. Therefore, it works with many models. I think you can use it for many people.
+This program is freeware. Free copying and using it is fine. You can also re-send. It is also good for commercial use. Please note that this WSP. Please distribute with this site. Note that you can distribute the difference files of the self-extraction format alone, but please specify the contents created by WSP and the user who uses the method of update by this.
+The author will not be held responsible for any damage caused by using this program. Please use it under the user&#x27;s responsibility.
+
+II. Main Features
+
+(1) Support any file, create a small difference.
+If you have a common part comparing two files, you can create a small difference for the game. Data insection, delete, rewrite, and create differentials for the move, so if you are using the same routine, you can create a differential even between different programs.
+
+(2) You can also create a different file of self-extraction format.
+You can disable self-extraction format execution by adding only 1KB deployment program to different files. With this, you can easily update it simply by doing it.
+
+(3) Add user messages to different files.
+If you specify the file that you wrote a message when creating a different file, the contents are imported. There are two types of messages, and some are displayed when the update is started, and some may be displayed if it is not possible to update normally. These messages can be viewed in the different content display. You may use it to tell the contents and methods of the update.
+
+(4) Create differences · Update · Create self-update files, small one program.
+While some people judge performance in the program size, this program has created as small as possible, considering the function and ease of use, which is faster to execute.
+
+(5) Multiple differential data can be combined into one file.
+By binding different files, you can update multiple files at once, or update from different versions. Of course, you can do multiple differential updates in self-extraction format as well.
+
+(6) Display the progress state in the graph when creating a differential.
+Compare two files, display the bar graphs distinguishing the common and differences. You can know which part of the file is different.
+
+(7) There is a self-check function to prevent virus invasion.
+The program is automatically rewritten when the program is started. If you find a foreign object, you will see a warning message. and, you will not be able to use it. If the computer virus enters this program, it will be found immediately.
+
+III. Usage
+
+This section explains how to use the update only from the differential file. Please read the [1] update method.
+
+This program can be executed by inputting optional switches and file names in the command line of MS-DOS. Because it requires enough memory space to run, it may not work due to lack of memory in child processes.
+
+If you run without specifying the option switch or file name, the following simple usage will be displayed on the screen.
+
+A&gt;WSP
+WSP version 1.50 ; small difference creation · update program
+amapro wakichi 1992-93
+==============================================================================
+[1]Display of update and difference file
+  WSP [-D | -T,B] diffile[.WUP] [outdir\]
+-D: Display contents of differential files
+-T: Fix oldfile timestamp comparison and update
+-B: Don&#x27;t disable backup
+[2]Create differential files
+  WSP [-A,M,!,Pn,Qn,Rn,W,N,O,L] oldfile newfile [diffile[.WUP] | selffile.COM]
+-A: Binding differential data
+-M: Error message import -M=msgfile
+-!: Get messages when you start -!=msgfile
+-P: Min bytes of pointer movement (n=1-255)
+-Q: Minimum bytes for data replacement during matching (n=1-255)
+-R: Matching Min. Bytes (n=1-255)
+The P,Q,R option changes the size of the difference. The default is P21 Q7 R18.
+-W: Create differences by thorough comparison
+-N: Unified to newfile if the new old and new file name is different
+-O: Unified to oldfile if the new old and new file name is different
+-L: Create differences in old format before ver1.20
+[3] Create self-extraction executable file from differential file (.COM)
+  WSP -S diffile[.WUP] [selffile[.COM]]
+
+&#x27;-&#x27; or &#x27;/&#x27; can be used for optional switch identifiers. Also, there is no case difference between upper and lower characters for the English characters used in the optional switch. It is possible to describe both the position and the front and rear. The optional switch can be continuously described by prefixing one identifier. However, the message file must be separated.
+
+[1]How to update
+
+Syntax:
+WSP [-D | -T,B] Differential File [Output Drive]
+
+The file created by WSP is usually &#x27;.WUP&#x27; as the extension. For example, if you want to update UFO.COM, enter the difference file UFO.WUP and the old file in the current directory as follows:
+
+    A&gt;WSP UFO
+
+You can easily execute by specifying the difference file like this. In this case, the old file must be in the current directory. You can specify the path name for the differential file.
+If the old file name and the file name after the update are the same, the first character of the old file is &#x27;$&#x27; or &#x27;! Back up with &#x27;Replace. If the original character is not &#x27;$&#x27;, &#x27;$`! &#x27; tonarimasu  .  There is a confirmation that the file with the same name is already present when the file is rewritten.
+You can also specify not to create backup files with the optional switch &#x27;-B&#x27;.
+
+Example: A&gt;WSP -B C:\SOFT\UFO
+
+If you want to create a file after updating to another location, you can execute it by writing the name of the drive after the different file name. This feature is useful for updating large files that can not be written to one drive. You can also specify the directory name instead of the drive name.
+
+Example: A&gt;WSP B:UFO C:\
+
+If you want to show the contents of the differential file, specify the option switch &#x27;-D&#x27;. This will output all the update information stored in the differential file to the screen. The contents are the file name and timestamp and message for the update.
+
+Example : A&gt;WSP -D UFO
+
+In principle, when updating the old file, the timestamp and the file size are matched before the execution. If you want to update the files with the timestamp, please specify the &#x27;-T&#x27; option switch.
+
+Example : A&gt;WSP -T UFO
+
+If you use a different file in self-extraction format, you can simply put the old file in the current directory and simply execute it. Create a backup if the same file name is also in this case. However, the same name file as the backup file is already existed and it is executed without confirmation.
+
+Even if you are a different file in self-extraction format, you can update it using WSP.COM as well as the usual differential file, or display the contents. So you can update to compare timestamps.
+
+Example: A&gt;WSP -T UFO_SUP.COM
+
+[2]How to create a differential file
+
+Syntax:
+WSP [-A,M,!,Pn,Qn,Rn,W,N,O,L] Old File New File [Display File]
+
+For example, the former UFO.COM exists in Drive B:, and the way to create differences if the new UFO.com exists in drive C: is as follows:
+
+    A&gt;WSP B:UFO.COM C:UFO.COM
+
+This creates a different file called UFO.WUP in the current directory. In this case, the difference file name is omitted. If this is omitted, the new file name extension is rewritten to WUP and the difference is specified.
+
+Also, if you specify a different file name, write as follows.
+
+Example: A&gt;WSP B: UFO.COM C: UFO
+
+Even if the old file name and new file name are the same, it may be changed, but it will be updated with the file name specified when creating.
+
+When creating differentials, display the progress in a bar graph. The common part is the symbol of &#x27;=&#x27;, and the difference is the symbol &#x27;*&#x27;. Therefore, you can make a difference. However, this program compares 64KB as one block, so it cannot accurately represent comparison maps for large files with 64KB or more.
+
+Next, we will explain the option switch that can be used in differential creation.
+
+-A: Binding the differential data into the differential file already created.
+Now you can combine multiple differential data into one differential file.
+The difference file size to be created is not much, but the difference data to be combined must be within 60KB. However, the difference data that is combined last is also good.
+
+-M: Import messages to be displayed when an error occurs.
+Example: A&gt;WSP -M=B:MSG.TXT B:UFO.COM C:UFO
+In this way, if you specify MSG.TXT in the difference creation, the error message is imported into the difference file.
+The size of the message file is within 510 bytes.
+The message content is output when an error occurs or when the content is displayed when an update is made.
+
+-!: Import messages to be displayed when starting.
+Example: A&gt;WSP -!=B:MSG.TXT B:UFO.COM C:UFO
+In this way, if MSG.TXT is specified, the message is imported into the differential file.
+When you update the difference file that incorporates this message, the message will appear before starting the process and wait for the key input. &#x27;Y&#x27; will start processing, &#x27;N&#x27; will end the program.
+There is no limit in the size of this message file, but scrolling over one screen will occur.
+
+-P: Min bytes of pointer movement (n=1-255)
+-Q: Minimum bytes for data replacement during matching (n=1-255)
+-R: Matching Min. Bytes (n=1-255)
+The difference size changes with this P,Q,R option.
+P21 Q7 R18
+The value depends on the type of file, but it may be valid if the text file with a relatively common part is large.
+
+Example: A&gt;WSP -P50Q10R200 B:UFO. : UFO.,,..,
+
+-W: Create differences by thorough comparison
+It takes time, but if you want to make a little difference. This is effective in creating differences between complex differences such as moving back and forth of data. It may be a relatively common situation. If this option is disabled, the graph display of the common part is &#x27;&gt;&#x27;.
+
+-N: Matches the new file name if the new and old file name is different.
+-O: Match the old file name if the new old and new file name is different.
+These two options are specified when the new and old file name is different when creating a differential, and when the file name is unified to the left side.
+
+-L: Create a difference in the old format before ver1.20.
+ver1.50 has changed the differential format. Therefore, WSP.COM before ver1.20 cannot update from the difference created in this version. So, I left this option. ver1.50 can be updated to all differences.
+
+If you want to reduce the size of the difference even a little, you should use the parameter as follows.
+
+(1) The most sized value is the -Q option, which determines the value that changes the value in the range of Q4~Q20 and the difference size is the smallest.
+
+(2) If you do the-W option, it will take time but it will be a small difference. However, if you are a relatively common file, it may be a large difference.
+
+(3) The -P option is P21 as the default value, but it is better to search for a small difference with a distance of 10 or so in the range of P10 to P200.
+
+(4) The size of the difference is not much different if the-R option is large enough. If the common part is large like text files, it is better to keep it large.
+
+Please create a small difference by specifying the above contents. If you want to create a small difference with ease, firstly, you should decide the value of the -P and -R option and specify the -W option, and then decide to increase the value of -Q option from 4.
+
+[3] How to create a differential file in self-extraction format
+
+There are two ways to do this:
+(a) Create a different file in a self-extraction format directly by comparing files
+This method is similar to the format shown in the method of creating a differential file, and the difference is the difference of the differential file name in the self-extraction format instead of the differentiated file name. Please specify the.COM extension.
+In addition, the option switch can be used except -A, while the [2] difference file is created.
+
+Example: A&gt;WSP -W B:UFO.COM C:UFO
+
+This creates a different file of UFO_SUP.COM self-extraction format.
+
+(b) Create a different file from the differential file already created
+
+Syntax:
+WSP -S Default File [Self-Expanded Difference File]
+
+If you specify only the difference file, create the file extension of the difference file instead of.COM.
+.WUP.COM extension can be omitted.
+The difference file of the self-extraction format can be created only if the difference file size is within 64KB. Even the difference file which summarizes multiple difference data is within 64 KB.
+
+Example : A&gt;WSP -S UFO UFO_SUP
+
+This creates UFO_SUP.COM which is a difference file of self-extraction format from UFO.WUP.
+
+IV.
+
+We would like to thank everyone who is developing the program, and those who upload it with PC communication, and to help us distribute electronic information. We will continue to improve our services to make it widely available as a computer communication tool. Thank you for your support.
+
+This is the last, but I will thank you for the English version of this program, the English translation of the manual, and Kenjiro Okubo who was the contact point for overseas.
+We would like to express our sincere thanks to many people who have received valuable feedback using this program.
+
+Contact (Subscription Net and ID Number)
+PC-VAN       EAJ18280
+NIFTY-Serve  GGB03657
+amapro wakichi (Hiroichi Wada)
+
+program history
+
+version 1.00 92.05 First edition
+
+version 1.01  92/09/13
+(1) Fixed a bug that the model did not work with the difference in memory management
+(2) Fixed a bug when the uppercase letter is mixed in the file name
+(3) Even in the execution of the differential file of the self-extraction format, the time stamp is not only as the check of the old file, and the matching of the file size is also done. Also, change to create backup files and check memory at startup
+(4) Changed to replace the first character of the file with &#x27;$&#x27; or &#x27;!&#x27;, though the file extension was used as &#x27;.BAK&#x27; in the creation of a backup file.
+(5) Added parameter &#x27;-Q&#x27; to make the backup not specified in the option switch even smaller between &#x27;-B&#x27; and &#x27;-C&#x27;
+
+version 1.11  92/09/26
+(1) Change to display the progress of processing in graph in the creation of differential files
+(2) Changes to the message when the update starts, so that the user can use the created
+(3) Added (2) message display function and error message when memory shortage even in self-extraction format execution program
+(4) Added &#x27;-N&#x27; and &#x27;-O&#x27; to the option switch
+If the new and old file name is different when creating a difference, the file name at the time of update is unified to the new file or the old file.
+
+version 1.12  92/09/28
+(1) Fixed a bug that the size of the old file was not 64KB or less, and the size of new file was not created between 64KB or more.
+(2) Fixed a bug that the graph displays several lines when the new file size is 64KB or higher when creating a differential
+
+version 1.20  92/12/23
+(1) Stop using the PC98 series-specific escape sequence code in the screen display, and fully compatible with MS-DOS
+(2) Fixed a bug that the graph display is finished in the middle of the graph while creating a differential when the file size is small
+(3) Fixed a bug that was still processing even if disk is full
+
+version 1.50  93/06/01
+(1) Change the format of the differential file to reduce the size of the difference
+(2) English version WSP completed
+(3) Change graph display when creating differences
+(4) Added program self-check function to prevent computer virus invasion
+(5) Fix the following bug
+· Hang up during differential creation in some files
+· Create a defective difference when the difference of the size of 60KB or more is combined
+· Create executable files with 64KB or more regardless of COM format in creating self-extraction differences
+(6) Changes to the following for description of parameters
+· Expands a description of a file name to 47 bytes
+· Changes to allow the option switch to be continuously described
+· Changes so that you can specify the directory without &#x27;\&#x27; at the end
+(7) Other changes
+· Changed to create new files if the -A option does not have a binding file
+· Change to prevent the file from being deleted even if the file name is incorrect in the middle of the binding
+· Change the display of messages when running a differential file in self-extraction format
+· Adding an optional switch-L to create a difference in the old format before ver.1.20</div><footer><a href="../index.html#e2002-5">← Entry &amp; downloads</a></footer></main></body></html>

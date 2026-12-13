@@ -1,0 +1,1178 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wonder Swan Total Sound Driver Version 1.06 Standard Edition · USER.DOC.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2003 / No. 37 / USER.DOC.txt</div><h1>Wonder Swan Total Sound Driver Version 1.06 Standard Edition</h1><nav class="nav"><a href="../index.html#e2003-37">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">Wonder Swan Total Sound Driver Version 1.06 Standard Edition  /  USER.DOC.txt
+English reference translation  /  WWGP 2003-37
+
+Wonder Swan
+
+Total Sound Driver
+
+Version 1.06
+
+User’s Manual
+
+Digitalis
+
+Introduction
+
+We are pleased to announce that we have purchased Wonder Total Sound Driver (hereafter, WTD).
+
+This product was developed to build an integrated sound source environment in WonderWitch. WS built-in PCM sound source, but external MIDI sound source control is possible, and it has future scalability.
+
+The driver of this product is designed to improve processing speed and lightly interrupt processing as much as possible by writing all by assembly language. 20 tracks playing, 3 tracks of sound effects also do not feel the weight of the driver. (But, only when PCM Voice occurs, it is necessary to perform interrupt processing frequently, but the processing speed will be reduced, please be careful. )
+
+I was very happy to many people who made this driver.
+· Bandai Co., Ltd., Qute
+WonderWitch
+· Toritsu Kosen Electronics Research Department
+We provided a proposal for measuring instruments, measurement and experimental methods.
+I would like to say thank you.
+
+2001.05.29  Digitalis
+Atsushi Tobe (S.W.)
+Iori WATANABE (FUN-X)
+
+1.Contents
+
+1.Contents ---------------------------------------------------- p. 2
+2.Accessory ---------------------------------------------------- p. 3
+3.Specifications ---------------------------------------------------- p. 4
+3-1. Driver control p. 4
+3-2. Sound Control p. 5
+3-3.PCM Voice Control p. 6
+4. About the attached tool ------------------------------- p. 7
+4-1.Player p. 7
+4-1-1.Setup p. 7
+4-1-2.Controls p. 7
+4-1-3. View Mode p. 7
+4-1-4.Caution p. 7
+4-1-5.Nonsense p. 7
+4-2.MML compiler ------------------------------- p. 8
+4-2-1. command line format p. 8
+4-2-2.MML Grammar p. 9
+4-2-3.WonderWitch Transfer · How to Play p. 42
+5.References ---------------------------------------------------- p. 43
+
+2.Accessory
+
+This product has three editions.
+· Standard Edition ... (SE)
+Create and play songs. Not available for development.
+· Professional Edition ... (PE)
+Mainly, it is used for the preparation and development of applications using this product.
+· Developer’s Edition ... (DE)
+This is a set of materials at the time of development of this driver.
+* Only documents that are electronic data.
+
+surface 2-1 Wonder Total Sound Driver
+| |SE |PE |DE |Re-Distribution |
+|Driver (PCM only) |• |• |• |• |
+|Driver (Inbuilt PCM + External MIDI) |• |• |• |• |
+|MML Compiler                                                     |○             |○             |○             |○             |
+|Music Selector &amp; Viewer for WTD                                  |○             |○             |○             |○             |
+|User’s Manual                                                    |○             |○             |○             |○             |
+|Developer’s Manual                                               |              |○             |○             |              |
+|WTD Software Development Kit                                     |              |○             |○             |              |
+|WTD Source list                                                  |              |              |○             |              |
+|HCP Chart | | |• | |
+
+(Please refer to the last page for each price. )
+
+3.Specifications
+
+3-1.Driver (of a vehicle)
+
+This driver was made as an indirect library (after that, &#x27;IL&#x27;). The user can control this driver by using the IL function.
+
+This driver is made in the assembled language to improve processing speed and efficiency.
+
+This driver is made based on the user&#x27;s use of FreyaOS and Freya BIOS. Therefore, the program using this driver must be in compliance with FreyaOS and Freya BIOS standards.
+
+The driver uses the following devices internally, and the user must not access these devices when the driver is resident.
+· Sound related
+· Serial communication (wtd_h.fx is available. )
+· YAMAHA LANK timer interrupt related
+
+This driver requires SRAM for user process. The work area for control uses 4096byte area from the beginning of the heap area.
+
+The driver has the following features:
+· Has driver resident/resident resident function.
+· Simultaneous control of external MIDI (38.4kbps) with WS built-in PCM
+· Music, Sound Effect, PCM Voice control
+· Music, Sound Effect, About PCM Voice, Start and Stop the game, and also have software volume.
+3-2. Sound Control
+
+This driver performs using sampling LANK timer interrupt, and performs sound effects control.
+· 4 tracks WS built-in PCM control
+· Controlling 16 track external MIDI sound source (38.4Kbps)
+· The track specified in the MIDI sound source can be up to 8 chords.
+· 16 WS built-in PCM sound colors can be stored in the driver.
+· MIDI sound source, Bank Select and program change support.
+· WS built-in PCM realizes a 128-stage volume and pan pot by multi-counter operation using a table, and combines the range to MIDI sound source.
+· The WS built-in PCM has a sound level table, and the control routine is the same as the MIDI sound source.
+· Volume, pitch, each LFO and envelop to control the panpot, have a detune. MIDI’s pitch control is performed by bend, volume control is performed through the impression. Processing of the tuning of the sonic controls such as the tun to the range of MIDI sound sources is not done because it requires complex calculations.
+· Tempo control using the sampling LANK timer interrupt cycle. The sound effect tempo is identical to the tempo of the song currently playing.
+· You can directly describe data that you send to MIDI. At this time, the user shall calculate the checksum of the executable, etc. The MML compiler level supports checksum calculation.
+
+&lt;Caution&gt;
+“wtd_h.fx” is a driver that removes MIDI function and enables users to use serial communication at any time. When using &quot;wtd_h.fx&quot;, MIDI function cannot be used.
+
+* 1 In case of sound effects, the following functions are not available.
+· MIDI Control
+· Tempo control
+3-3.PCM Voice Control
+
+This driver also uses the sintering LANK timer interrupt to process PCM Voice. PCM Voice has the following functions:
+· Fastest timer interrupt cycle with WS, PCM Voice with the largest sinterrait (12[kHz) possible with WS. At this time, the timer interrupt process is very heavy, so it is important to note that the effect on the main processing speed is large to create a program.
+· While PCM Voice is generated, the performance and sound effects can be performed because the pseudo timer is activated, and it can be independent. However, the tempo of the sound effects processing occurs.
+· Supports Microsoft’wave’ files (12 [kHz], Mono, 8 [bit]).
+
+4. About the attached tool
+4-1.Player
+This software is a music player and viewer compatible with sound driver &quot;WTD&quot; for WonderWitch.
+4-1-1.Setup
+Transfer the WMSVWTD.FX to WonderWitch to /ROM0/directory. [WTD.IL]
+4-1-2.Controls
+X1~X4 :Select playing files
+Y2,Y4 :View mode change
+Y1,Y3 :Scrolling Tracks
+A :Restoration to life
+B :Stoppage
+START :Exit
+4-1-3. View Mode
+a. Keyboard mode
+Displays the sound floor with a keyboard.
+b. Status mode
+Displays the memory state of the playing data.
+If you only use playing music, it is a mode that is not necessary.
+4-1-4.Caution
+I think that it is not possible, but I will not take responsibility even if FreyaOS, FreyaCS and others are broken using this software. Keep your important files back up properly.
+4-1-5.Joke
+Want to make song data with WonderWitch?
+4-2.MML compiler
+4-2-1. command line format
+In the command prompt of MS-DOS, write the following.
+WTC [filename(.mml)]
+Then, convert the specified MML file to a format that can be played with wtd.
+
+Once you have compile and created the song data, you need to convert it to WonderWitch transfer format (the “FX” file). You can output WonderWitch transfer format by specifying 1 with &quot;FX&quot; command in MML. Otherwise, you must convert to WonderWitch transfer format using “mkfent.exe” included with WonderWitch.
+If you don&#x27;t own WonderWitch, please use the &quot;FX&quot; command in MML to specify 1.
+
+Because it is possible to convert to WonderWitch transfer format at MML compiler level, the composition team in team development and, the sound team does not need to purchase WonderWitch, There is also a merit that the development cost is cheaper.
+
+Supports WTV-formatted sound color files. In addition, you can edit the sound file by using FUN-X&#x27;s &quot;wswa.exe&quot; ( Win32 application ).
+
+Important notes
+MML, edit text editors, etc. The product does not include text editors.
+This MML compiler does not check grammar other than loop instruction.
+The price is 4 parts, and the standard version can be controlled up to 20 parts.
+The price version is not available for MIDI sound sources.
+4-2-2.MML Grammar
+Header (on a document, email, etc.)
+
+&lt;Syntax&gt; Please write at the beginning of the line.
+TI Title Description (maximum 24 characters)
+FI Filename File name (maximum : 16 characters)
+TB Time Base (Number of splits of 4 minutes) ver,0.01
+PA Part (Number of tracks to use) ver,0.01
+FX Switch How to create WonderWitch transfer file?
+
+&lt;Output&gt;
+The number is output to the header of the song data.
+Developer&#x27;s Manual
+
+&lt;Default and range&gt;
+Title No initial value (if switch is set to 1), always specify it. )
+Filename No initial value (if switch is set to 1), always specify it. )
+Time Base Default 48 Range 1~255
+Part Default 0 Range 1~20 (Low price version 4, sound effect 3)
+Switch Default 0 Range 0 (not generated) / 1 (generate)
+
+&lt;Explanation&gt;
+Defining the header of the data.
+These arguments are also debug when compiling.
+The other headers are automatically calculated and output by the compiler.
+
+Extension Header
+
+Currently, not used.
+
+File Infusion
+
+&lt;Syntax&gt; Please write at the beginning of the line.
+IN Filename(+return) ver,0.01
+
+&lt;Output&gt;
+Compile suspicious instruction.
+
+&lt;Explanation&gt;
+Insert files when compile.
+Specify the file name of MS-DOS format (file name: 8/extension: 9 characters).
+Please make sure to change the file name.
+
+WS Built-in Sound Color Definition PCM
+&lt;Syntax&gt; Please write at the beginning of the line.
+@	no , d0 , d1 , d2 , ... , d31				ver,0.01
+@F	no , no2 , Filename					ver,0.01
+
+&lt;Output&gt;
+Developer&#x27;s Manual
+
+&lt;Syntax&gt;
+Embed sound data during song data.
+Drivers, transfer sound data inside the driver at the start of the performance.
+Drivers will be disseminated, or, until they are defined again.
+no 0~15 Tone number
+d0~d31 0~15 Waveform Data
+no2 0~255 Sound color number in the sound color data
+Filename Sound File Name (WTV format)
+
+&lt;Figure PCM sound waveform&gt;
+Level 1 cycle T[sec]
+15
+
+8
+									time
+
+0
+	d0	d1	d2	...	d31	d0	d1	...
+
+&lt;Caution&gt;
+Because you use the common work area with sound effects, please be careful not to interfere with each other.
+
+Envelop definition PCM MIDI
+
+&lt;Syntax&gt; Please write at the beginning of the line.
+E	no , fl , ar , dr , dl , sr , rr				ver,0.01
+Ex	no , fl , ar , as , al , dr , ds , dl , sr , ss , sl , rr , rs , rl	ver,0.01
+
+&lt;Output&gt;
+Developer&#x27;s Manual
+
+&lt;Syntax&gt;
+Embed the envelop data during song data.
+Drivers, transfer sound data inside the driver at the start of the performance.
+Drivers will be disseminated, or, until they are defined again.
+
+Arguments Name Contents Range Default
+no number Tone number 0~15 255
+fl First Level Key On output level 0(Small)~255(Large) -
+ar Attack Rate Key On 0 (later)~255 (early) -
+as Attack Speed Key On *1 1
+al Attack Level Key On Time Rise Level 0(Small)~255(Large) 255
+dr Decay Rate 1 Static downward speed 0 (later)~255 (early) -
+ds Decay Speed 1 Static downward speed *1 -1
+dl Decay Level 1 degree down level 0(Small)~255(Large) -
+sr Sustain Rate 2 Speed of vertical downward 0 (later)~255 (early) -
+ss Sustain Speed 2 Speed of vertical downward *1 -1
+sl Sustain Level 2 degree of downward 0(Small)~255(Large) 0
+rr Release Rate Key Off 0 (later)~255 (early) -
+rs Release Speed Key Off *1 -1
+rl Release Level Key Off 0(Small)~255(Large) 0
+
+*1 Speed Increased Direction 1(Early)~127(Delay)
+Direction -1(early)~-128(later)
+&lt;Figure Envelop Shape&gt;
+Level
+
+	AR.AS 		DR DS
+
+       AL
+			DL			SR SS
+		 FL		RR RS
+
+						RL		SL
+	KeyOn				KeyOff
+								Time
+&lt;Caution&gt;
+Because you use the common work area with sound effects, please be careful not to interfere with each other.
+
+MML Truck Specification
+
+&lt;Syntax&gt; Please write at the beginning of the line.
+Cn(,n,...)							ver,0.01
+
+&lt;Output&gt;
+Developer&#x27;s Manual
+
+&lt;Explanation&gt;
+MML after this is compiled to the track of the number specified in this instruction.
+All the numbers that have been specified before will be reset.
+The number can be multiple specified by separated by &#x27;,&#x27;(comma).
+The track number can only be used for the number specified by the &#x27;PA&#x27; command from 0.
+
+Macro
+
+&lt;Syntax&gt;
+$Sn MML String · · Macro definition (write to the head. )
+$Sn · · Macro Call
+
+&lt;Output&gt;
+Compile pseudo instruction.
+
+&lt;Default and range&gt;
+S · · · Range ,, t, z, d, y, s, u, }, o
+n · · · Range 0~255 Default 0
+MML String Write MML string. Enables to line break.
+
+&lt;Explanation&gt;
+If you write to the head of the line, define the macro.
+If you write in MML string, call the defined macro.
+The nests of the macro are up to eight times.
+
+Work Switch PCM MIDI
+
+&lt;Syntax&gt;
+	!							ver,0.01
+
+&lt;Output&gt;
+0x21
+
+&lt;Explanation&gt;
+The following command arguments refer to the work. The top address of the work is specified by the command, and the lower address is the command argument.
+
+Specifying the top 8bit of the work address PCM MIDI
+
+&lt;Syntax&gt;
+	&quot;address						ver,0.01
+
+&lt;Output&gt;
+0x22	address
+
+&lt;Default and range&gt;
+address Default 0 Range 0~255
+
+&lt;Explanation&gt;
+Specify the upper address of the work.
+Not guaranteed when non-zero values are specified.
+
+Stress MIDI
+
+&lt;Syntax&gt;
+	&#x27;velocity						ver,0.01
+
+&lt;Output&gt;
+0x27	velocity
+
+&lt;Default and range&gt;
+velocity Default 127 Range 0~127
+
+&lt;Explanation&gt;
+For the next key only, use the Velocity value specified here.
+
+Relative Volume PCM MIDI
+
+&lt;Syntax&gt;
+( · · · Volume down ver,0.01
+) · · · Volume up ver,0.01
+
+&lt;Output&gt;
+0x28 · · · Volume down
+0x29 · · · Volume up
+
+&lt;Explanation&gt;
+Change volume relatively.
+The change amount is specified by the &#x27;x&#x27; command.
+
+LFO Switch PCM MIDI
+
+&lt;Syntax&gt;
+	*type , n						ver,0.04
+
+&lt;Output&gt;
+0x2a	type	n
+
+&lt;Default and range&gt;
+n Default 0 Range 0 (Disable) or 1 (Enable)
+
+&lt;Explanation&gt;
+The software LFO switch. type is as follows.
+(type, not work reference. )
+0 Sound Level LFO
+1 Volume LFO
+2 Breadpot LFO
+
+Envelop Switch PCM MIDI
+
+&lt;Syntax&gt;
+	/type , n						ver,0.05
+
+&lt;Output&gt;
+0x2f	type	n
+
+&lt;Default and range&gt;
+n Default 0 Range 0 (Disable) or 1 (Enable)
+
+&lt;Explanation&gt;
+The software envelop switch. type is as follows.
+(type, not work reference. )
+0 Sound Envelop
+1 Volume Envelop
+2 Panpot Envelop
+
+Work Operation PCM MIDI
+
+&lt;Syntax&gt;
+	command , address , no				ver,1.00
+
+&lt;Output&gt;
+command + 0x30	address	no
+
+&lt;Range&gt;
+command 0~9 Command
+address 0~255 Address
+no 0~255 Number
+
+&lt;Explanation&gt;
+Perform work operations.
+command, as follows:
+0 Substitution
+1 Addition
+2 Subtraction
+3 Logical product
+4 Disjunction
+5 logical volume of fish
+6 Bit Set
+7 Bit Reset
+8 Comparison
+9 Bit Test
+
+Loop PCM MIDI
+
+&lt;Syntax&gt;
+[ · · · Loop start position ver,0.03
+: · · · Get out of the last loop. ver,0.03
+;flag · · · Getting out of condition matching. ver,1.00
+]count · · · Loop End Position ver,0.03
+
+&lt;Output&gt;
+0x5B	count(byte)
+0x3A	address(word)
+0x3B	flag(byte)	,address(word)
+0x5D	address(word)
+
+&lt;Range&gt;
+count	1~255
+flag bit 0:Carry bit 1:Zero (Work-action results)
+
+&lt;Explanation&gt;
+Repeat the value of MML enclosed by &#x27;[]&#x27;.
+If you have &#x27;:&#x27;, exit the loop at the last loop.
+&#x27;;&#x27;, loops according to the results of the previous loop calculation.
+The loop nests are up to 8 times.
+The number of loops is not allowed to see the workpiece.
+
+Relative Octave PCM MIDI
+
+&lt;Syntax&gt;
+	&lt;	Octave Down					ver,0.01
+	&gt;	Octave Up					ver,0.01
+
+&lt;Output&gt;
+0x3C		Octave Down
+0x3D		Octave Up
+
+&lt;Explanation&gt;
+Relatively increase or decrease the vector.
+
+Sound · Specifying program. PCM MIDI
+
+&lt;Syntax&gt;
+@voice KeyOn ver,0.01
+@F voice KeyOn ver,1.05
+@S voice , decay KeyOn to decay ver,1.05
+@R voice KeyOff ver,1.05
+
+&lt;Output&gt;
+0x40	voice (bit8 = 0)
+0x40 switch (bit8 = 1), voice (, decay (when switch = &quot;81h&quot;) )
+
+&lt;Default and range&gt;
+voice (byte) Range PCM: 0~15 @S, @R initial value 255
+			MIDI:	0~127
+decay (word) Range 0~65535
+&lt;Explanation&gt;
+Specify the color (PCM) and program (MIDI) number.
+The ‘@S’, ‘@R’ command will be in the other hand if you specify the number of 128 or later.
+
+Bend MIDI
+
+&lt;Syntax&gt;
+	B bend (, range)					Ver,0.08
+
+&lt;Output&gt;
+0x42	bend※1		(range)
+*1 bit15 will be &#x27;1&#x27; if you write &#x27;range&#x27;.
+
+&lt;Default and range&gt;
+bend (word) Default 8192 Range 0(Low)~8192(M)~16383(High)
+range(byte) Default 2 Range 1~127
+
+&lt;Explanation&gt;
+Bend and, specify the bend range.
+
+sound source, truck specification PCM MIDI
+
+&lt;Syntax&gt;
+	C track							ver,0.01
+
+&lt;Output&gt;
+0x43	track
+
+&lt;Default and range&gt;
+track Default The track number Range MIDI 0~15
+						PCM	128~131
+&lt;Explanation&gt;
+With the sound source, specify the channell or track number.
+
+Detune (sound) PCM MIDI
+
+&lt;Syntax&gt;
+	D detune						ver,0.01
+
+&lt;Output&gt;
+0x44	detune
+
+&lt;Default and range&gt;
+detune(word) Default 0 Range -32768~32767
+
+&lt;Explanation&gt;
+Specify the direction of the pitch (the degree of the zine).
+
+Envelope PCM MIDI
+
+&lt;Syntax&gt;
+	E type , no						ver,0.05
+
+&lt;Output&gt;
+0x45	type	no
+
+&lt;Default and range&gt;
+no Default 0 Range 0~23
+
+&lt;Explanation&gt;
+Specify the envelop shape. The envelop specified by the header &#x27;E&#x27;, &#x27;Ex&#x27; instruction is used. The &#x27;&#x27;ty&#x27; is as follows:
+(type, not work reference. )
+0 Interval
+1 Volume
+2 Pan
+
+Volume (sound level) MIDI
+
+&lt;Syntax&gt;
+	F volume						Ver,0.08
+
+&lt;Output&gt;
+0x46	volume
+
+&lt;Default and range&gt;
+volume Default 100 Range 0~127
+
+&lt;Explanation&gt;
+Specify the volume.
+
+Chanel Pressure MIDI
+
+&lt;Syntax&gt;
+	G press							Ver,0.08
+
+&lt;Output&gt;
+0x47	press
+
+&lt;Default and range&gt;
+press Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Specify the channel pressure.
+
+BANK QUARTERS MIDI
+
+&lt;Syntax&gt;
+	H lsb , msb						Ver,0.08
+
+&lt;Output&gt;
+0x48	lsb	msb
+
+&lt;Default and range&gt;
+lsb Default MIDI Manual Reference Range 0~127
+msb Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Make the right bank select.
+
+Keyon Delay PCM MIDI
+
+&lt;Syntax&gt;
+	K delay							ver,0.01
+
+&lt;Output&gt;
+0x4B	delay
+
+&lt;Default and range&gt;
+delay (word) Default 0 Range 0~65535(Unit:Step)
+
+&lt;Explanation&gt;
+Specify the delay time from the key-on.
+Note: Only valid for software LFO and envelop.
+
+Infinite loop positioning. PCM MIDI
+
+&lt;Syntax&gt;
+	L							ver,0.01
+
+&lt;Output&gt;
+· remember the address that was in this command.
+· Write commands when detecting [EOF] of MML files, and finish compilation.
+0x4C address(If no &#x27;L&#x27; command is specified, output 0x0000. )
+
+&lt;Explanation&gt;
+Specify the return position at the time of infinite loop.
+
+Mojulation MIDI
+
+&lt;Syntax&gt;
+	M decay , mod						Ver,0.0a
+
+&lt;Output&gt;
+0x4D	decay	mod
+
+&lt;Default and range&gt;
+decay Default 0 Range 0~65535
+mod Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Specify modulation.
+
+Non-resisted parameters MIDI
+
+&lt;Syntax&gt;
+	N lsb , msb , data					Ver,0.08
+
+&lt;Output&gt;
+0x4E	lsb	msb	data
+
+&lt;Default and range&gt;
+lsb Range 0~127
+msb Range 0~127
+data Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Set non-resisted parameters.
+
+Snoutate MIDI
+
+&lt;Syntax&gt;
+	O s							Ver,0.08
+
+&lt;Output&gt;
+0x4F	s
+
+&lt;Default&gt;
+s Default 0 Range 0 (Disable) or 1 (Enable)
+
+&lt;Explanation&gt;
+Specify the sonoute pedal.
+
+Mode Switches / Damper Switches PCM MIDI
+
+&lt;Syntax&gt;
+	P switch						ver,0.03
+
+&lt;Output&gt;
+0x50	switch
+
+&lt;Default and range&gt;
+switch Default 0 Range 0 (Disable) or 1 (Enable)
+
+&lt;Explanation&gt;
+Set mode and damper switch.
+PCM ch0 0 fixed things PCM ch1 0 fixed things
+PCM	ch2	Sweep Mode		PCM	ch3	Noise Mode
+MIDI		Dumper Switch
+
+Gate Time 8 min PCM MIDI
+
+&lt;Syntax&gt;
+	Q gate time						ver,0.01
+
+&lt;Output&gt;
+0x51	gate time
+
+&lt;Default and range&gt;
+gate time Default 8 Range 1~8
+
+&lt;Explanation&gt;
+Specify the value of the length of the sound. The effect of the stacker can be obtained by specifying &#x27;4&#x27;. The internal parameter is common to the &#x27;U&#x27; command. (It is used ex-usal with the &#x27; U&#x27; command. )
+
+Brest Controller MIDI
+
+&lt;Syntax&gt;
+	R bless							ver,0.08
+
+&lt;Output&gt;
+0x52	bless
+
+&lt;Default and range&gt;
+bless Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Specify a brest controller.
+
+Soft Pedal MIDI
+
+&lt;Syntax&gt;
+	S soft							ver,0.08
+
+&lt;Output&gt;
+0x53	soft
+
+&lt;Default and range&gt;
+soft Default 0 Range 0 (Disable) or 1 (Enable)
+
+&lt;Explanation&gt;
+Specify the soft pedal.
+
+Foot controller MIDI
+
+&lt;Syntax&gt;
+	T foot							Ver,0.08
+
+&lt;Output&gt;
+0x54	foot
+
+&lt;Default and range&gt;
+foot Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Set foot controller.
+
+Gate Time 100 min PCM MIDI
+
+&lt;Syntax&gt;
+	U gate time						ver,0.01
+
+&lt;Output&gt;
+0x55	gate time
+
+&lt;Default and range&gt;
+gate time Default 100 Range 1~100
+
+&lt;Explanation&gt;
+Specify the amount of the length that the sound will be. &#x27;50&#x27; and other functions can be used to achieve the Stackert effect. The internal parameters are common to the &#x27;U&#x27; command. (&#x27;U&#x27; command and omission. )
+
+Detune (Volume) PCM MIDI
+
+&lt;Syntax&gt;
+	V detune						ver,0.01
+
+&lt;Output&gt;
+0x56	detune
+
+&lt;Default and range&gt;
+detune(word) Default 0 Range -32768~32767
+
+&lt;Explanation&gt;
+Specifies the volume of the instrument (the degree of the zine).
+
+EXCLUSIVE MIDI
+
+&lt;Syntax&gt;
+	X{data(1),data(2),....,data(n)}				ver,0.05
+	X{data(1),data(2),....,(data(3),...,data(4)),...,data(n)}	ver,0.05
+
+&lt;Output&gt;
+0x58	0xF0	data(1) data(2)....	data(n)	0xF7
+0x58	0xF0	data(1) data(2)...	data(3)... data(4) CRC data(n) 0xF7
+
+&lt;Range&gt;
+data()	0~127
+
+&lt;Explanation&gt;
+Send an executable to MIDI. The number columns should be enclosed with &#x27;{}&#x27;.
+If you enclose a few columns with &#x27;()&#x27;, it will automatically calculate and output &#x27;CRC&#x27; on the compiler side.
+This instruction is not work reference.
+
+binary data · send MIDI
+
+&lt;Syntax&gt;
+	Z{data(1),data(2),....,data(co)}				ver,0.05
+
+&lt;Output&gt;
+0x5A	co	data(1)	data(2)	...	data(co)
+
+&lt;Range&gt;
+data()	0~127
+
+&lt;Explanation&gt;
+Send binary data to MIDI. The number columns should be enclosed with &#x27;{}&#x27;.
+This instruction is not work reference.
+
+Transposition PCM MIDI
+
+&lt;Syntax&gt;
+	_ trance						ver,0.01
+
+&lt;Output&gt;
+0x5F	trance
+
+&lt;Default and range&gt;
+trance Default 0 Range -128~127
+
+&lt;Explanation&gt;
+Specify the transition degree.
+
+Sound Notes · Closed PCM MIDI
+
+&lt;Syntax&gt;
+1st floor code 2nd half sound 3rd length 4 points 5 thai ver,0.01
+
+1About the sound floor code
+c C g G
+d D a A
+e E b B
+f F r Rest
+2About halftone
+# Sharp - Flat
++ Sharp = Natural
+3rd chord
+%n Step specification(1~65535)
+n tel. +81(0)75-65535
+0, play the next chord and chord. (MIDI only)
+4Dot (on a note or rest)
+. Attachment (any number of items)
+5Tie
+&amp; Thailand (Do not handle KeyOff. )
+
+&lt;Output&gt;
+com (lengs) For more information, see Developer&#x27;s Manual*1.
+
+&lt;Default and range&gt;
+· Sound length The value specified by the &#x27;l&#x27; command.
+· Semitone Automatically adds a halftone flag to the level specified by the &#x27;{}&#x27; command.
+
+&lt;Explanation&gt;
+Specify notes · closures.
+
+Khion Velocity MIDI
+
+&lt;Syntax&gt;
+	k velocity						ver,0.01
+
+&lt;Output&gt;
+0x6B	velocity
+
+&lt;Default and range&gt;
+velocity Default 0 Range 0(Small)~127(Large)
+
+&lt;Explanation&gt;
+Set the Velocity.
+
+Sound length when omitted PCM MIDI
+
+&lt;Syntax&gt;
+	l length						ver,0.01
+	l% step
+
+&lt;Output&gt;
+0x6C	( time base * 4 ) / length
+0x6C	step
+
+&lt;Default and range&gt;
+length Default 4 ( time base = 48 times ) Range 1~65535
+step Default 48 Range 1~65535
+
+&lt;Explanation&gt;
+Specify the length of the sound when the sound length is omitted by the note · rest.
+This instruction is not work reference.
+
+		LFO						PCM	MIDI
+
+&lt;Syntax&gt;
+	m type , decay , speed , level , count			ver,0.04
+
+&lt;Output&gt;
+0x6D	type	decay	speed	level	count
+
+&lt;Range&gt;
+type 0 : Interval 1 : Interval 2 : Pan
+decay 0~255(Unit:Step)
+speed 1~255 (Unit:Step)
+level (word)	-32768~32767
+count		1(One Shot LFO),2~255(Triangle LFO)
+
+&lt;Explanation&gt;
+Specify the shape of the software LFO.
+(type, not work reference. )
+
+&lt;Figure LFO shape&gt;
+Level
+sq
+Left
+	    lv×co
+0
+									Time
+	   dr [step]	  sp * co [step]
+Low
+Right
+
+Noise PCM
+
+&lt;Syntax&gt;
+	n noise							ver,0.01
+
+&lt;Output&gt;
+0x6E	noise
+
+&lt;Default and range&gt;
+noise Default 0 Range 0~7
+
+&lt;Explanation&gt;
+Specify the noise mode of PCM ch4.
+
+Octave PCM MIDI
+
+&lt;Syntax&gt;
+	o octave						ver,0.01
+
+&lt;Output&gt;
+0x6F	octave
+
+&lt;Default and range&gt;
+octave Default 4 Range -2(Low)~4(Central)~10(High)
+
+&lt;Explanation&gt;
+Specify the Octave.
+
+Pan PCM MIDI
+
+&lt;Syntax&gt;
+	p pan							ver,0.01
+
+&lt;Output&gt;
+0x70	pan
+
+&lt;Default and range&gt;
+pan Default 64 Range 0 (left)~64 (center)~12 (right)
+
+&lt;Explanation&gt;
+Specify the pan pot.
+
+Gate time PCM MIDI
+
+&lt;Syntax&gt;
+	q gate time						ver,0.01
+
+&lt;Output&gt;
+0x71	gate time
+
+&lt;Default and range&gt;
+gate time (word) Default 0 Range 0~65535(Unit:Step)
+
+&lt;Explanation&gt;
+Keys Off to the specified number.
+
+Sweep PCM
+
+&lt;Syntax&gt;
+	s level , rate						ver,0.05
+
+&lt;Output&gt;
+0x73	level	rate
+
+&lt;Default and range&gt;
+level Range 0(Small)~255(Large)
+rate Range 0 (early)~31 (later)
+
+&lt;Explanation&gt;
+Set the sweet mode.
+
+Tempo PCM MIDI
+
+&lt;Syntax&gt;
+	t tempo							ver,0.01
+
+&lt;Output&gt;
+0x74	720000 / (tempo × timebase)
+
+&lt;Default and range&gt;
+tempo (word) Default 120 (timebase = 48 times ) Range 1~65535
+
+&lt;Explanation&gt;
+Specify tempo.
+
+Gate time PCM MIDI
+
+&lt;Syntax&gt;
+	u gate time						ver,0.01
+
+&lt;Output&gt;
+0x75	gate time
+
+&lt;Default and range&gt;
+gate time (word) Default 0 Range 0:Invalid
+1~65535 ( Unit: Step )
+
+&lt;Explanation&gt;
+Specify the time to sound from the key-on.
+
+EXPLORATION PCM MIDI
+
+&lt;Syntax&gt;
+	v expression						ver,0.01
+
+&lt;Output&gt;
+0x76	expression
+
+&lt;Default and range&gt;
+expression Default 0 Range 0(Small)~127(Large)
+
+&lt;Explanation&gt;
+Specifies the volume. For MIDI, it is treated as an impression.
+
+Increase or decrease in relative volume PCM MIDI
+
+&lt;Syntax&gt;
+	x dev							ver,0.05
+
+&lt;Output&gt;
+0x78	dev
+
+&lt;Default and range&gt;
+dev Default 1 Range 0(Small)~127(Large)
+
+&lt;Explanation&gt;
+Specifies the difference value of relative volume command&#x27;(&#x27;,&#x27;)&#x27;.
+
+Control Change MIDI
+
+&lt;Syntax&gt;
+	y reg , data						ver,0.05
+
+&lt;Output&gt;
+0x79	reg	data
+
+&lt;Default and range&gt;
+reg Range 0~127
+data Default MIDI Manual Reference Range 0~127
+
+&lt;Explanation&gt;
+Send Control Change.
+
+Half-sound PCM MIDI
+
+&lt;Syntax&gt;
+{1 sampling 2 samplifier} Ver,0.08
+1About halftone
+# Sharp - Flat
++ Sharp = Natural
+2About the sound floor code
+c C g G
+d D a A
+e E b B
+f F r Rest
+
+&lt;Output&gt;
+0x7B data For more information, see Developer&#x27;s Manual.
+
+&lt;Default and range&gt;
+All notes, are not semi-sound specifications.
+
+&lt;Explanation&gt;
+For the specified notes, the semitone will be added automatically unless the natural &#x27;=&#x27; is specified. When you beat the non-hydemic song, it will be helpful.
+This instruction is not work reference.
+
+4-2-3.WonderWitch Transfer · How to Play
+How to transfer to WonderWitch without using WonderWitch equipment is required separately.
+· Wonder-Runner (or, higher compatible)
+· WonderWitch Cartridge
+· Wonder Wave
+· Computer with infrared serial communication function, MS-DOS available
+· MS-DOS Ver,3.30c ~ Windows XP Professional (NT Server is not available)
+*This is not available in 64bit version of Windows.
+· Serial communication software compatible with X-modem. (e.g., KTX, WTERM, etc.)
+
+The WonderWitch cartridge contains a kernel called FreyaOS, which can be used with the same command (some are not available) as FTP. To transfer files to WonderWitch cartridge,
+1. Connect Wonder Wave and turn on the power.
+(WonderWitch&#x27;s communication speed is set to 9600bps mode. )
+2. Launch the communication software and set it as follows.
+· Communication speed 9600 bps
+· Data bit 8bit
+· Stop bit 1bit
+· Parity None
+· Flow control None
+3. “send” and press “enter”.
+4. “A” of Wonder-Run.
+5. Enable files in X-modem.
+
+to play music data,
+1. Transfer “WTSSV.FX” and “WTD.FX” to WonderWitch. (see Section 4-1)
+2. Press the “B” button on Wonder Maps and make it in launcher mode.
+3. Select “wtdsv” and click “A” button.
+(WTD standard player &amp; selector will start. )
+4. Select the file you want to play with the “X” key and press the “A” button.
+
+* When developing a program, please obtain a full license of WonderWitch.
+5.References
+
+Wonder criticism BAN : BAN, Inc.
+WonderWitch manual Issue: (with) QUTE
+LSI-C86 manual Publish: LSI Japan Inc.
+Roland SC88~8850 manual Published by Roland Co., Ltd.
+YAMAHA Mu80,128 manual YAMAHA
+JIS X 6054-1 Japan Industrial Standards Association
+JIS X 6054-2 Japan Industrial Standards Association
+MIDI standard ver. 1.0 Publication: Electronic Music Business Unit
+Oh! X 88 August issue issue :Soft Bank, Ltd.
+Oh! X December, 2019 issue :Soft Bank, Ltd.
+X1 for testing (written) work :Celebrity issue :Soft Bank, Ltd.
+PC9800-86 Manual issue :NEC Corporation
+PC9800 Series Technical Data Book ASC Corporation
+Z80 (written) work :Yoshikazu Yokota Publication: Ohm Corporation
+How to use Z80 (written) work :Yoshikazu Yokota Publication: Ohm Corporation
+First Time MASM (written) work :Sumitomo ASCII
+First Time486 (written) work :Sumitomo ASCII
+C Language Introduction (written) work :Song-gu issue :Nishito
+C Language Dictionary (written) work :Manager Hirabayashi Publish:Technical Review
+MML2MID manual (written) work :Kenji Kadota, Hideki Fujii, Hisashi Kuroda, Naoyuki Shinde
+PMD manual (written) work :Kiji Issued: Green Water Software (Like)
+
+We are sorry, but we are omitted.
+
+Author biography
+
+watanabe toshifumi
+
+194854 February 4th
+Heisei 11 Graduated from Mechanical Engineering, Tokyo Metropolitan College of Technology
+Semiconductor Makers
+Heisei 12 Join Digitalis
+
+Main works
+&quot;Octopus Project&quot; (Tachiko Kosen Electronics Research Department)
+&quot;Fm Sound Player (FSP)&quot; (individual)
+
+  Wonder Swan Total Sound Driver
+
+       User’s Manual
+
+May 4, 2001 Version 0.01β
+May 30, 2003 Version 1.06
+line (of text) Digitalis
+Publisher : Daikushi Public
+Author watanabe toshifumi
+Iori WATANABE
+Nagoya Grand Printing Co., Ltd. TUM Division
+Standard Edition Free (of charge)
+Pro.Edition No Book Price (Main unit) \700 / Special Price \500)
+Professional Edition Price (Main unit \1,600 / Special Price ¥1,200)
+Developer’s Edition Price (¥20,000)
+Book binding manual Price (Main unit \1,200 / ¥1,000( excluding tax (of a price) )
+*In case of swelling, we will replace it.
+
+Copying and copying of the contents of this product without permission may infringe the rights of the author and the issuer. In such a case, please ask for permission to the circle in advance.
+-----------------------
+Wonder is a registered trademark of Bandai Inc.
+WonderWitch is a registered trademark of Bandai Inc.
+Freya BIOS, FreyaOS, Trans Magic, Qute, Inc.
+MS-DOS, MS-Windows are registered trademarks of Microsoft Corporation and other trademarks of MS-Windows.
+Macro Assembler is a registered trademark of Microsoft Corporation and other countries.
+LSI-C86 is a registered trademark of El-S.I. Japan Ltd.
+Turbo C is a registered trademark of Inp</div><footer><a href="../index.html#e2003-37">← Entry &amp; downloads</a></footer></main></body></html>

@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WonX · MANUAL.txt</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 23 / MANUAL.txt</div><h1>WonX</h1><nav class="nav"><a href="../index.html#e2001-23">← Entry &amp; downloads</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">WonX  /  MANUAL.txt
+English reference translation  /  WWGP 2001-23
+
+WonX&#x27;s program structure is explained.
+Please refer to the remodeling method. (The license is GPL, so you can change it freely.)
+
+• Files
+
+WonX is written in the object value, and it is divided by class.
+The file itself has three separate classes. For example, a window of X
+For the XDisplay class to manage, there are three files:
+
+XDisplay.h... want to use external header files.XDisplay class
+include this file.
+XDisplayP.h... private header files that do not appear externally.
+not include. Directly include the member when printing
+include when you want to see what you want.
+XDisplay.c... Body such as member function.
+
+class member variables are defined in XDisplayP.h, so refer to members directly
+Not available. See through the member function for access. The value of the value is set.
+
+There are other files such as disk.c and text.c. These are
+WonderWitch
+
+• Tree of objects
+
+The object is a tree structure as follows.
+
+                                             ┌─  WWColorMap
+                                             ├─  WWPalette[16]
+                                             ├─  WWCharacter[512]
+                             ┌─WWDisplay ─┼─  WWSprite[128]
+       ┌─ WonXDisplay  ──┤              ├─  WWScreen[2]
+       │                    └─XDisplay    ├─  WWLCDPanel
+       │                                    ├─  WWText
+       │                                    └─  WWCursor
+       │                    ┌─  WWInterrupt
+WonX ─┼─ WonXSystem ───┼─  WWTimer[3]
+       │                    └─  UNIXTimer
+       │
+       │
+       │                    ┌─ WWSerialPort
+       └─ WonXSerialPort ─┤
+                             └─ UNIXSerialPort
+
+The class with the word WW is dependent on WonderWitch.
+Store WonderSwan status information.
+The class with X is X dependent, and UNIX is a class with a prefix.
+UNIX dependency.
+The class that is made by the word WonX is the supervisor of them.
+
+If you want to understand the tree structure, you can define the *P.h file members of each class,
+See the *_Create() function in the *.c file.
+
+• Object generation
+
+Each class is called [Class Name]_Create() for the creation of an object.
+Find a function.
+
+WonX_Create() is called, WonXDisplay_Create (), WonxSystem_Create
+WonXSerialPort_Create() is called, child WonXDisplay, WonXSystem,
+The WonXSerialPort object is generated.
+WonXDisplay_Create() is called, inside WWDisplay_create(),
+XDisplay_Create() is called,... and then all tree or
+generate.
+It is important to release an object, but WonX_De
+I don&#x27;t write too much to determine the timing of the call.
+
+In the compatible function for WonderWitch, always at the top,
+if (!WonX_IsCreated()) WonX_Create();
+that is done. In other words, when one of the compatible functions is called first,
+The tree of the WonX object is created.
+
+• Memba Function
+
+The class member function is named [Class name]_xxx().
+
+• This file is</div><footer><a href="../index.html#e2001-23">← Entry &amp; downloads</a></footer></main></body></html>

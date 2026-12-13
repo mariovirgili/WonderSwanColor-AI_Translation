@@ -1,0 +1,182 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>dos2ww/98 · README.HTM</title><link rel="stylesheet" href="reader.css"><body class="reader"><header><div class="wrap"><div class="eyebrow">WWGP 2001 / No. 55 / README.HTM</div><h1>dos2ww/98</h1><nav class="nav"><a href="../index.html#e2001-55">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00055/Dos2ww/README.HTM" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></nav></div></header><main class="wrap"><p class="notice">Unofficial English reading copy. Some wording was machine-translated. The original author retains the rights to this text.</p><div class="sheet">■ dos2ww/98 ver. 1.3
+• 2001.01.29 Sasao
+■ http://ha6.seikyou.ne.jp/home/sasao/junkhard/
+■
+• The concept and features of this software
+■
+WonderWitch also assumes that most of them are on the MS-DOS environment
+Regardless, only for file transfers must be resorted to Windows environment
+dos2ww/98 is not depending on the Windows environment.
+The main features are as follows.
+----------------------
+16 bit application
+----------------------
+16bit application, so only DOS environment of WonderWitch is developed.
+Allows. Also supports both Meg/Ged shells (Note 1).
+--------------
+WonderWave
+--------------
+WonderWave is supported, even if it does not have serial port
+File transfer via IrDA (Note 2).
+------------
+Wide range of PCs
+------------
+DOS/V standard is a PC that is somewhat different (Note 3).
+------------------
+Various support functions
+------------------
+Automatic after file transfer, Simple terminal function, WonderWitch
+Automatic format conversion &amp; transfer function of files not in transfer format, minimal nego
+Fast transfer by Siete, multiple file specifications or wildcards
+Changes to default options by setting environment variables, etc.
+More efficient development.
+(Note 1) The shell of c.mos is the following page.
+http://www.zob.ne.jp/~c.mos/wonderwitch/
+(Note 2) The transfer rate in WonderWave should be 9600 bps.
+Also, IrDA-mounted laptops require PC-side configuration
+Yes. Please refer to wwave.htm or the URL below for details.
+Please refer to
+http://ha6.seikyou.ne.jp/home/sasao/junkhard/ww/wave.htm
+(Note 3) Operation confirmation model
+PC9801 Series (with dos2ww98.exe)
+HP-200LX (/L option required)
+MobileGear (/E option required)
+Libretto 70, ThinkPad701Cs, VAIO(PCG-C1XF),
+VAIO Notes, Panasonic CF-A1R, HiNote Ultra
+■
+• Files included in this archive
+■
+readme.htm This file.
+dos2ww.exe This is a file transfer software that works on DOS/V-based PC.
+dos2w98.exe PC9801 series is dos2WW.exe [dos2ww98.exe]
+wwave.htm IrDA+WonderWave
+dos2ww.c is the source code of dos2WW.exe/dos2W98.exe [dos2ww98.exe]
+■
+• Installation · Default
+■
+dos2ww.exe for DOS/V system, dos2W98.exe for PC9801 series [dos2ww98.exe]
+copy the file name to dos2ww.exe
+please (give me)  . 
+&#x27;dos2ww.exe&#x27; is just removed.
+■
+• Basic usage
+■
+WonderWitch is a communication, and it is OK. Please do not receive XM.
+If you are Ged, check File-&gt;Remote.
+pc indicates sentence topic, command line from,
+dos2ww /com2 /w1000 /k /r hogehoge.fx
+Specify as. If the file is not WonderWitch transfer format, it will automatically
+Convert and transfer formats. Files can be specified multiple. Also, wiel
+It supports file names using the docard (*,?).
+Options are described below.
+dos2ww /?
+But you can see the options.
+■
+• Default Changes
+■
+autoexec.bat,
+SET DOS2WW=Option
+You can change the default by adding it (rebooting is required after changing).
+(e.g.) COM2, when the transfer is executed by default,
+SET DOS2WW=/COM2 /R
+■
+• Optional (default *)
+■
+The option is case-sensitive.
+dos2ww98.exe does not have some hardware configuration options.
+* /9600 9600 bps
+/38400 38400 bps
+* Use /COM1 COM1
+/COM2 COM2
+/COM3 COM3
+/COM4 COM4
+/IRQ=nn Set interrupt request.
+(Normally, you don’t have to specify it. )
+/A: Set the first address of nnnnnn I/O.
+(Normally, you don’t have to specify it. )
+(Please set /COM /IRQ /A:ESS as appropriate if communication error occurs)
+Run immediately after /R file transfer
+* /RX file transfer only
+/K Sending a file and send the key
+* Ends /KX key transmission without a line
+* /H We will conduct a semi-double communication.
+/HX Double-layered communication. When connecting to the cable, it will be slightly faster.
+* Transfer /ROM0 files to /ROM0
+Transfer /RAM0 files to /RAM0
+/L Cancel local echo. HP-200LX is required.
+Normally, not specified.
+If there is no problem, this option will be severe.
+/B Normally, for speeding transfer speed, XMODEM transmission is 128 bytes
+Inject the weight, this option is for each bytes transfer
+Add weight.
+/E Identify error check when sending XMODEM. Required for MobileGear.
+/Wn (n is 2^31 integer) Set weight. Transfer error occurs
+If this value is larger. Default is /W500
+default in dos2ww98.exe is /W50.
+■
+• Revision history
+■
+ver 0.5 First release
+ver 0.6 Send weight from int to long
+Enhanced weight of the part that the character seems to return
+/COMn Optional Bug Fix
+/CHn option abolished
+Enhanced display of the game
+ver 0.65 Add format check processing of transfer files
+Keys are strengthened when sending
+Added ver 0.7 /L option (local echo cancellation)
+ver 0.8 Change the communication library
+| rs-232c Control Library V1.00 (1996/10/21)
+| Junichi Sato (available in vector)
+Allowed to read environment variable DOS2WWW
+ver 1.0 /ROM0 /RAM0 Add options
+Ged support
+Set the wait for the file to 2 seconds after sending it
+Stop the display of the game
+Display the number of files sent bytes
+ver 1.1 /B Option Add weight every 1 byte when sending XMODEM
+/E option Do not check error when sending XMODEM
+Added. Support MobileGear.
+By increasing weight when the delete command is issued,
+Stability improvement.
+ver 1.2 98 version and source
+/H,/HX option added to increase the transfer speed when connecting to the cable
+Automatic format conversion and transfer of files not in WonderWitch transfer format
+Add Function
+ver 1.3 dos2ww, dos2W98 attached to the same archive.
+Add error handling
+Multiple files, wildcards
+Minimal Negotization to Reduce Transfer Time
+■
+• Terms and Conditions
+■
+· This software is freeware. Please reprint or distribute it freely.
+· You can freely use the source code attached.
+· The author is not responsible for any damages caused by using this software.
+You can get the latest version at the following URL.
+http://ha6.seikyou.ne.jp/home/sasao/junkhard/ww/
+If you have any opinions or questions or requests, please feel free to contact us.
+sasao@dais.is.tohoku.ac.jp
+http://bbs1.otd.co.jp/junk/bbs_plain
+http://ha6.seikyou.ne.jp/home/sasao/junkhard/
+■
+• Acknowledgments
+■
+Junichi Sato (available in vector) live ra for rs-232c control
+Re V1.00 (1996/10/21)
+Please get comfun.lib included separately.
+We were very excited to see the operation of HP-200LX etc.
+MS&#x27;s infrared monitors have been very useful information.
+How to force the MS Infrared Monitor &amp; Report the operation with the LIbretto
+Thank you for your understanding.
+Tomo, and suppose that the initial version was not the supple of Mr. Sato.
+I didn&#x27;t know.
+Catroll has been reported on ThinkPad (DOS).
+MobileGear (DOS)
+TaTTyu reported the operation report of VAIO Note (WIN98).
+POPER reported the operation of Panasonic CF-A1R (Win98SE).
+98 version of transplantation and transfer format automatic change is the comment of Mr. Erina Yokoya
+s s o o s u
+djgpp source and Kuma ( ani )&#x27;s comments to determine PC9801 and DOS/V
+References are included.
+Thank you very much for everyone who came to BBS.</div><footer><a href="../index.html#e2001-55">← Entry &amp; downloads</a><a href="http://wwgp.qute.co.jp/2001/entry/00055/Dos2ww/README.HTM" target="_blank" rel="noopener noreferrer">Original on Qute ↗</a></footer></main></body></html>
