@@ -4,20 +4,16 @@ WonderWitch was Qute's development kit for the WonderSwan: a cartridge with the 
 
 This section holds:
 
-- the **WWGP English reader**: an English catalogue of the 278 WWGP 2001-2003 entries, with English reading copies of their manuals and the event pages;
+- the **WWGP English catalogue**: a card for each of the 278 WWGP 2001-2003 entries, with the English reading copies of its manuals and the links to Qute's original archive;
 - a place for each No-Intro WonderWitch title, where its English translation patch (`.bps`) will go once it is released.
 
-## WWGP English reader
+## WWGP English catalogue
 
-Folder: [`wwgp-reader`](wwgp-reader) (also as one file: [`WWGP_Qute_EN_Reader.zip`](WWGP_Qute_EN_Reader.zip)).
+**[WonderWitch Grand Prix 2001-2003](wwgp/README.md)**: the 278 contest entries by year, each with its own card: credits, the original short description, the links to its files and catalogue on Qute's original site, the SHA-256 of the downloads, and the English reading copies of its manuals (unofficial, machine-assisted translations). Also the contest's event pages (rules, entry forms, results) in English.
 
-Download the zip (or the folder), unpack it and open `index.html` in a browser: it works offline and can be searched. Its `README.txt` explains what it contains and how it was made.
+The same catalogue as an offline page, searchable: [`WWGP_Qute_EN_Reader.zip`](WWGP_Qute_EN_Reader.zip) (unpack it and open `index.html`).
 
-- `index.html`: the catalogue, 278 entries: English titles, credits and the original short descriptions, with the direct download links of Qute's own site (wwgp.qute.co.jp).
-- `Entries.csv`, `Downloads.csv`, `Collections.csv`: the same catalogue as tables (1,127 direct file links with their size and SHA-256, and the seven official bulk ZIPs).
-- `texts`: English reading copies of the entries' manuals, technical notes and event pages, linked from the catalogue. Keep the folder next to `index.html`.
-
-The titles are unofficial English renderings and some name readings are inferred. The texts are unofficial machine-assisted translations with manual editing: they can contain mistakes, above all in technical instructions and conditions of use. Qute and the individual authors keep all their rights; the reader contains no programs, source code, artwork or copies of Qute's archives: downloads go to Qute's site, whose availability is not guaranteed. Not affiliated with Qute, Bandai or any entrant.
+Qute and the individual authors keep all their rights. No programs or copies of Qute's archives are here: the downloads go to Qute's site, whose availability is not guaranteed. Not affiliated with Qute, Bandai or any entrant.
 
 ## Running WonderWitch programs
 
@@ -25,7 +21,7 @@ The No-Intro dumps below are WonderWitch cartridge images: they run in WonderSwa
 
 ## Translation patches
 
-One section per title of the No-Intro WonderWitch dumps (games and demos; the tools and FreyaOS itself are left out). Each patch will be made for the No-Intro dump named in its section; the releases will be listed here as they come out.
+One section per title of the No-Intro WonderWitch dumps (games and demos; the tools and FreyaOS itself are left out), with a link to its WWGP card when the contest entry has the same title. Each patch will be made for the No-Intro dump named in its section; the releases will be listed here as they come out.
 
 
 | Title | System | Dumps | Patch |
@@ -246,6 +242,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `15 Game (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 131](wwgp/entries/2001-131-15-game.md)
 - English patch: not released yet
 
 ### 15 Puzzle (WS)
@@ -253,6 +250,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `15 Puzzle (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 39](wwgp/entries/2001-039-15-puzzle-for-ww.md), [WWGP 2001 No. 108](wwgp/entries/2001-108-15-puzzle.md)
 - English patch: not released yet
 
 ### 15 Puzzle for WW (WS)
@@ -260,6 +258,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `15 Puzzle for WW (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 39](wwgp/entries/2001-039-15-puzzle-for-ww.md), [WWGP 2001 No. 108](wwgp/entries/2001-108-15-puzzle.md)
 - English patch: not released yet
 
 ### 3D Othello (WSC)
@@ -267,6 +266,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `3D Othello (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 51](wwgp/entries/2001-051-3d-othello.md)
 - English patch: not released yet
 
 ### 4 Koma TV (WSC)
@@ -289,6 +289,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) (Unl)`
   - `7 Days Left (World) (Ja) (v1.01) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 7](wwgp/entries/2002-007-7-days-left.md)
 - English patch: not released yet
 
 ### Arial (WSC)
@@ -303,6 +304,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Artisan (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 26](wwgp/entries/2003-026-artisan.md)
 - English patch: not released yet
 
 ### Arubi (WSC)
@@ -338,6 +340,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `B.A.F. (World) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 58](wwgp/entries/2003-058-b-a-f.md)
 - English patch: not released yet
 
 ### Ball and Block (WS)
@@ -345,6 +348,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Ball and Block (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 70](wwgp/entries/2002-070-ball-and-block.md)
 - English patch: not released yet
 
 ### Balloon (WS)
@@ -352,6 +356,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Balloon (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 83](wwgp/entries/2001-083-balloon.md)
 - English patch: not released yet
 
 ### Battle Mosquito (WS)
@@ -359,6 +364,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Battle Mosquito (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 83](wwgp/entries/2002-083-battle-mosquito.md)
 - English patch: not released yet
 
 ### Beem (WS)
@@ -366,6 +372,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Beem (World) (Demo) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 87](wwgp/entries/2001-087-beem.md)
 - English patch: not released yet
 
 ### Bio Worms (WSC)
@@ -373,6 +380,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Bio Worms (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 149](wwgp/entries/2001-149-bio-worms.md)
 - English patch: not released yet
 
 ### BloodStorm (WSC)
@@ -380,6 +388,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `BloodStorm (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 143](wwgp/entries/2001-143-bloodstorm.md)
 - English patch: not released yet
 
 ### BNU (WS)
@@ -401,6 +410,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Buro (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 24](wwgp/entries/2001-024-buro.md)
 - English patch: not released yet
 
 ### Bury (WSC)
@@ -408,6 +418,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Bury (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 45](wwgp/entries/2001-045-bury.md)
 - English patch: not released yet
 
 ### C-Man (WS)
@@ -415,6 +426,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `C-Man (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 48](wwgp/entries/2001-048-c-man.md)
 - English patch: not released yet
 
 ### Canon Hockey (WSC)
@@ -422,6 +434,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Canon Hockey (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 65](wwgp/entries/2002-065-canon-hockey.md)
 - English patch: not released yet
 
 ### Castle (WS)
@@ -429,6 +442,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Castle (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 119](wwgp/entries/2001-119-castle.md)
 - English patch: not released yet
 
 ### Cave Flyer (WS)
@@ -472,6 +486,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `CNLink (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 118](wwgp/entries/2001-118-cnlink.md)
 - English patch: not released yet
 
 ### Coar Crashers (WSC)
@@ -486,6 +501,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `collo (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 109](wwgp/entries/2001-109-collo.md)
 - English patch: not released yet
 
 ### Course Out (WSC)
@@ -493,6 +509,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 101](wwgp/entries/2001-101-course-out.md)
 - English patch: not released yet
 
 ### Course Out 2 (WSC)
@@ -500,6 +517,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 77](wwgp/entries/2002-077-course-out-2.md)
 - English patch: not released yet
 
 ### Course Out 3 (WSC)
@@ -507,6 +525,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 57](wwgp/entries/2003-057-course-out-3.md)
 - English patch: not released yet
 
 ### Dai Meikyuu (WSC)
@@ -535,6 +554,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 43](wwgp/entries/2002-043-darkhero-figment2.md)
 - English patch: not released yet
 
 ### Dash Straight (WS)
@@ -542,6 +562,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Dash Straight (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 25](wwgp/entries/2001-025-dash-straight.md)
 - English patch: not released yet
 
 ### Datchuchu (WS)
@@ -549,6 +570,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Datchuchu (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 69](wwgp/entries/2002-069-datchuchu.md)
 - English patch: not released yet
 
 ### Denkou Keijiki (WS)
@@ -563,6 +585,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Dexten (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 41](wwgp/entries/2001-041-dexten.md)
 - English patch: not released yet
 
 ### Dicing Knight (WSC)
@@ -570,6 +593,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Dicing Knight (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 67](wwgp/entries/2002-067-dicing-knight.md)
 - English patch: not released yet
 
 ### DicingKnight Legion (WSC)
@@ -584,6 +608,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Disc Upper (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 67](wwgp/entries/2001-067-disc-upper.md)
 - English patch: not released yet
 
 ### Dolls (WS)
@@ -591,6 +616,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Dolls (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 27](wwgp/entries/2002-027-dolls.md)
 - English patch: not released yet
 
 ### Doukutsu Tantei Oke (WS)
@@ -619,6 +645,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 41](wwgp/entries/2003-041-es-loss-zero-side.md)
 - English patch: not released yet
 
 ### Evil Dragon (WSC)
@@ -626,6 +653,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Evil Dragon (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 115](wwgp/entries/2001-115-evil-dragon.md)
 - English patch: not released yet
 
 ### Features (WS)
@@ -633,6 +661,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Features (World) (v2.001) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 19](wwgp/entries/2001-019-features.md)
 - English patch: not released yet
 
 ### Features (WSC)
@@ -640,6 +669,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Features (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 19](wwgp/entries/2001-019-features.md)
 - English patch: not released yet
 
 ### Flip (WSC)
@@ -647,6 +677,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Flip (World) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 60](wwgp/entries/2002-060-flip-for-wonderwitch.md)
 - English patch: not released yet
 
 ### Frontier (WS)
@@ -654,6 +685,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Frontier (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 111](wwgp/entries/2001-111-frontier.md)
 - English patch: not released yet
 
 ### Gachagacha Nyouryoku (WS)
@@ -682,6 +714,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 54](wwgp/entries/2001-054-gps-tool-for-wonderswan.md)
 - English patch: not released yet
 
 ### Guruguru Ringuru (WSC)
@@ -745,6 +778,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Hito (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 53](wwgp/entries/2002-053-hito.md)
 - English patch: not released yet
 
 ### Hoippuru for WonderSwan (WSC)
@@ -760,6 +794,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `House Keeper (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 49](wwgp/entries/2002-049-house-keeper.md)
 - English patch: not released yet
 
 ### House Keeper - 1.5 Generation (WSC)
@@ -767,6 +802,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 56](wwgp/entries/2003-056-house-keeper-1-5-generation.md)
 - English patch: not released yet
 
 ### Hurry Up! (WSC)
@@ -774,6 +810,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Hurry Up! (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 49](wwgp/entries/2003-049-hurryup.md)
 - English patch: not released yet
 
 ### Ice Cream Shop (WSC)
@@ -788,6 +825,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Illusion Garden (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 9](wwgp/entries/2003-009-illusion-garden.md)
 - English patch: not released yet
 
 ### Inu Renda (WS)
@@ -816,6 +854,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Ishikari (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 14](wwgp/entries/2001-014-ishikari.md)
 - English patch: not released yet
 
 ### Isomon - Get Oh No!! (WSC)
@@ -837,6 +876,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Judgement Silversword (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 72](wwgp/entries/2001-072-judgement-silversword.md)
 - English patch: not released yet
 
 ### Juicy Crew (WSC)
@@ -844,6 +884,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Juicy Crew (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 33](wwgp/entries/2003-033-juicy-crew.md)
 - English patch: not released yet
 
 ### Jump on Step (WS)
@@ -851,6 +892,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Jump on Step (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 155](wwgp/entries/2001-155-jump-on-step.md)
 - English patch: not released yet
 
 ### Kaihi Tantei Oke (WS)
@@ -879,6 +921,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Kanain (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 18](wwgp/entries/2003-018-kana-in.md)
 - English patch: not released yet
 
 ### Kasanegasane (WSC)
@@ -893,6 +936,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 21](wwgp/entries/2003-021-kirin-editor-kuropad.md)
 - English patch: not released yet
 
 ### Kiss Communication (WS)
@@ -900,6 +944,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Kiss Communication (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 43](wwgp/entries/2003-043-kiss-communication.md)
 - English patch: not released yet
 
 ### Kuttsuke Su (WSC)
@@ -914,6 +959,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `LifeGame for WonderWitch (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 37](wwgp/entries/2001-037-lifegame-for-wonderwitch.md)
 - English patch: not released yet
 
 ### LNPUT (WS)
@@ -921,6 +967,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `LNPUT (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 54](wwgp/entries/2003-054-lnput.md)
 - English patch: not released yet
 
 ### Lolita Queen (WSC)
@@ -928,6 +975,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Lolita Queen (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 60](wwgp/entries/2003-060-lolitaqueen.md)
 - English patch: not released yet
 
 ### Long Vowel, The (WS)
@@ -950,6 +998,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Magical Harvest (World) (v0.99) (WonderWitch) (Unl)`
   - `Magical Harvest (World) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
+- WWGP card: [WWGP 2001 No. 110](wwgp/entries/2001-110-magicalharvest.md)
 - English patch: not released yet
 
 ### Mahha de Tsuugaku!! (WSC)
@@ -985,6 +1034,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Mini Tennis (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 137](wwgp/entries/2001-137-mini-tennis.md)
 - English patch: not released yet
 
 ### Mogura Tatake (WS)
@@ -999,6 +1049,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Monmon Gunner (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 40](wwgp/entries/2003-040-mon-mon-gunner.md)
 - English patch: not released yet
 
 ### Moverang (WSC)
@@ -1006,6 +1057,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Moverang (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 59](wwgp/entries/2003-059-moverang.md)
 - English patch: not released yet
 
 ### Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WS)
@@ -1028,6 +1080,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Nametry (World) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
   - `Nametry (World) (v1.01) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 43](wwgp/entries/2001-043-nametry.md)
 - English patch: not released yet
 
 ### Neko no Kurubushi (WSC)
@@ -1070,6 +1123,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Not Found (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 106](wwgp/entries/2001-106-not-found.md)
 - English patch: not released yet
 
 ### Octopus Mahjong, The (WSC)
@@ -1119,6 +1173,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `otto (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 112](wwgp/entries/2001-112-otto.md)
 - English patch: not released yet
 
 ### Ougon (WSC)
@@ -1126,6 +1181,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Ougon (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 10](wwgp/entries/2001-010-ougon.md)
 - English patch: not released yet
 
 ### Oyogu Kamo (WS)
@@ -1140,6 +1196,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Panic Wonder (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 57](wwgp/entries/2002-057-panic-wonder.md)
 - English patch: not released yet
 
 ### Panzer Battle 3 (WS)
@@ -1147,6 +1204,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 76](wwgp/entries/2002-076-panzer-battle-3.md)
 - English patch: not released yet
 
 ### Pastel Fantasy Deluxe (WSC)
@@ -1154,6 +1212,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Pastel Fantasy Deluxe (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 138](wwgp/entries/2001-138-pastel-fantasy-deluxe.md)
 - English patch: not released yet
 
 ### Patto Golf (WSC)
@@ -1168,6 +1227,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 116](wwgp/entries/2001-116-pda-mini.md)
 - English patch: not released yet
 
 ### Pepperas! (WS)
@@ -1189,6 +1249,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Petit Balls (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 34](wwgp/entries/2002-034-petit-balls.md)
 - English patch: not released yet
 
 ### Petit PazzLe (WSC)
@@ -1203,6 +1264,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Petit Shooo (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 37](wwgp/entries/2002-037-petit-shooo.md)
 - English patch: not released yet
 
 ### Ping Pong Spy (WS)
@@ -1210,6 +1272,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Ping Pong Spy (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 59](wwgp/entries/2001-059-ping-pong-spy.md)
 - English patch: not released yet
 
 ### Pink Passer (WSC)
@@ -1217,6 +1280,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 41](wwgp/entries/2002-041-pink-passer.md)
 - English patch: not released yet
 
 ### Pittari! (WSC)
@@ -1231,6 +1295,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Pladel (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 30](wwgp/entries/2001-030-pladel.md)
 - English patch: not released yet
 
 ### Pladel 2 (WSC)
@@ -1238,6 +1303,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Pladel 2 (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 50](wwgp/entries/2002-050-pladel2.md)
 - English patch: not released yet
 
 ### Poker (WSC)
@@ -1245,6 +1311,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Poker (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 14](wwgp/entries/2002-014-poker.md)
 - English patch: not released yet
 
 ### Potential Taper - Rewoke World 03 (WS)
@@ -1275,6 +1342,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Pudding Maker (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 136](wwgp/entries/2001-136-pudding-maker.md)
 - English patch: not released yet
 
 ### Putipati (WSC)
@@ -1283,6 +1351,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl)`
   - `Putipati (World) (v1.12) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 21](wwgp/entries/2002-021-putipati.md)
 - English patch: not released yet
 
 ### Radius Theta (WS)
@@ -1290,6 +1359,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Radius Theta (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 7](wwgp/entries/2003-007-radius-theta.md)
 - English patch: not released yet
 
 ### Rave Hunter (WSC)
@@ -1297,6 +1367,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Rave Hunter (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 58](wwgp/entries/2002-058-rave-hunter.md)
 - English patch: not released yet
 
 ### Real Cheese (WSC)
@@ -1311,6 +1382,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Rect for WonderSwan (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 71](wwgp/entries/2001-071-rect-for-wonderswan.md)
 - English patch: not released yet
 
 ### Renda Machine (WS)
@@ -1325,6 +1397,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 26](wwgp/entries/2001-026-resia-system.md)
 - English patch: not released yet
 
 ### Reversi (WSC)
@@ -1332,6 +1405,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Reversi (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 56](wwgp/entries/2001-056-reversi.md)
 - English patch: not released yet
 
 ### Rhythmin (WSC)
@@ -1339,6 +1413,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Rhythmin (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 58](wwgp/entries/2001-058-rhythmin.md)
 - English patch: not released yet
 
 ### Saint Dagrat Monogatari (WS)
@@ -1353,6 +1428,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Samegame for WSC (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 19](wwgp/entries/2002-019-samegame-for-wsc.md)
 - English patch: not released yet
 
 ### Samoner (WSC)
@@ -1367,6 +1443,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Saorin Puzzle (World) (Demo) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 78](wwgp/entries/2002-078-saorinpuzzle.md)
 - English patch: not released yet
 
 ### Satori - WonderSwan Remix (WSC)
@@ -1374,6 +1451,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Satori - WonderSwan Remix (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 45](wwgp/entries/2002-045-satori-wonderswanremix.md)
 - English patch: not released yet
 
 ### Self Produce (WSC)
@@ -1444,6 +1522,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Snake for WonderWitch (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 71](wwgp/entries/2002-071-snake.md)
 - English patch: not released yet
 
 ### Solfege (WSC)
@@ -1451,6 +1530,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Solfege (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 27](wwgp/entries/2003-027-solfege.md)
 - English patch: not released yet
 
 ### Star Ochi (WSC)
@@ -1465,6 +1545,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Starlight Waltz (World) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 56](wwgp/entries/2002-056-starlight-waltz.md)
 - English patch: not released yet
 
 ### Surround (WSC)
@@ -1472,6 +1553,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Surround (World) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 59](wwgp/entries/2002-059-surround.md)
 - English patch: not released yet
 
 ### Taisen Othello Game (WS)
@@ -1493,6 +1575,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Tank Island (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 69](wwgp/entries/2001-069-tank-island.md)
 - English patch: not released yet
 
 ### Tank Move Color (WSC)
@@ -1500,6 +1583,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Tank Move Color (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 23](wwgp/entries/2002-023-tank-move-color.md)
 - English patch: not released yet
 
 ### TankQ! (WSC)
@@ -1507,6 +1591,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `TankQ! (World) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 135](wwgp/entries/2001-135-tankq.md)
 - English patch: not released yet
 
 ### Teroteroropa (WS)
@@ -1521,6 +1606,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Testarossa (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 140](wwgp/entries/2001-140-testarossa.md)
 - English patch: not released yet
 
 ### Tokei (WS)
@@ -1542,6 +1628,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Trap Trap (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 105](wwgp/entries/2001-105-trap-trap.md)
 - English patch: not released yet
 
 ### Triangle (WS)
@@ -1549,6 +1636,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Triangle (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 22](wwgp/entries/2001-022-triangle.md)
 - English patch: not released yet
 
 ### Truchet (WS)
@@ -1592,6 +1680,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl)`
   - `UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 23](wwgp/entries/2003-023-underbabel.md)
 - English patch: not released yet
 
 ### V-Attacker (WS)
@@ -1599,6 +1688,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `V-Attacker (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 151](wwgp/entries/2001-151-v-attacker.md)
 - English patch: not released yet
 
 ### Virus (WS)
@@ -1606,6 +1696,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Virus (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 93](wwgp/entries/2001-093-virus.md)
 - English patch: not released yet
 
 ### vs-shooting (WS)
@@ -1620,6 +1711,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Wago (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 19](wwgp/entries/2003-019-wago.md)
 - English patch: not released yet
 
 ### War Cup (WSC)
@@ -1634,6 +1726,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Wave Q (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 80](wwgp/entries/2002-080-wave-q.md)
 - English patch: not released yet
 
 ### Wave R (WS)
@@ -1642,6 +1735,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Wave R (World) (v1.0) (WonderWitch) (WWGP2003) (Unl)`
   - `Wave R (World) (v1.1) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 63](wwgp/entries/2003-063-wave-r.md)
 - English patch: not released yet
 
 ### Well-being (WSC)
@@ -1649,6 +1743,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Well-being (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 22](wwgp/entries/2003-022-well-being.md)
 - English patch: not released yet
 
 ### Witch Typing (WSC)
@@ -1656,6 +1751,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Witch Typing (World) (Ja) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2003 No. 65](wwgp/entries/2003-065-witch-typing.md)
 - English patch: not released yet
 
 ### Witches! (WSC)
@@ -1663,6 +1759,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Witches! (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 63](wwgp/entries/2002-063-witches.md)
 - English patch: not released yet
 
 ### With a Dory (WS)
@@ -1670,6 +1767,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 132](wwgp/entries/2001-132-with-a-dory.md)
 - English patch: not released yet
 
 ### Wonder Racer (WSC)
@@ -1677,6 +1775,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Wonder Racer (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 31](wwgp/entries/2001-031-wonder-racer.md)
 - English patch: not released yet
 
 ### Wonder Recorder (WS)
@@ -1685,6 +1784,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Wonder Recorder (World) (Ja) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
   - `Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 114](wwgp/entries/2001-114-wonder-recorder.md)
 - English patch: not released yet
 
 ### Wonder Su-Zi- (WS)
@@ -1692,6 +1792,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Wonder Su-Zi- (World) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 86](wwgp/entries/2001-086-wonder-su-zi.md)
 - English patch: not released yet
 
 ### Yoke Bin (WS)
@@ -1699,6 +1800,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Yoke Bin (World) (Demo) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2002 No. 11](wwgp/entries/2002-011-yokebin.md)
 - English patch: not released yet
 
 ### Yokeru Kamo (WSC)
@@ -1722,4 +1824,5 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) (Unl)`
   - `Yuuki Paint (World) (v1.20) (WonderWitch) (Unl)`
+- WWGP card: [WWGP 2001 No. 98](wwgp/entries/2001-098-yuuki-paint.md)
 - English patch: not released yet

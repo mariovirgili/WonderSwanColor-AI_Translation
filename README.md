@@ -222,7 +222,7 @@ The translation in this repository ([v0.9](https://github.com/mariovirgili/Wonde
 
 ## WonderWitch
 
-**[WonderWitch section](wonderwitch/README.md):** the WonderWitch Grand Prix 2001-2003 English reader (a catalogue of the 278 contest entries with English reading copies of their manuals, to open offline) and one section per No-Intro WonderWitch title (WonderSwan and WonderSwan Color), where the English translation patches will be listed as they are released.
+**[WonderWitch section](wonderwitch/README.md):** the [WonderWitch Grand Prix 2001-2003 English catalogue](wonderwitch/wwgp/README.md) (a card for each of the 278 contest entries, with the English reading copies of its manuals and the links to Qute's original archive) and one section per No-Intro WonderWitch title (WonderSwan and WonderSwan Color), where the English translation patches will be listed as they are released.
 
 ## Play the translations in your browser
 
