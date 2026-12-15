@@ -6,10 +6,11 @@ Translations made by Claude - Opus 5.5
 <!-- patch-list:start -->
 ## WonderSwan translation patches — newest first
 
-Every `.bps` / `.ips` WonderSwan translation patch found by [WonderSwan_bps_repo](https://github.com/mariovirgili/WonderSwan_bps_repo) (mariovirgili, Cloogr, Gand46), catalog of 2026-12-15: the newest version of each translation, 190 releases. A game translated by more than one author appears once for each. Gand46 publishes his patches as files in his repositories: one row per repository, with its latest files. This list is updated automatically after each catalog update.
+Every `.bps` / `.ips` WonderSwan translation patch found by [WonderSwan_bps_repo](https://github.com/mariovirgili/WonderSwan_bps_repo) (mariovirgili, Cloogr, Gand46), catalog of 2026-12-15: the newest version of each translation, 191 releases. A game translated by more than one author appears once for each. Gand46 publishes his patches as files in his repositories: one row per repository, with its latest files. This list is updated automatically after each catalog update.
 
 | Date | Author | Game | Release | Patch files | Language |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Turntablist | [Turntablist - DJ Battle (WS/WSC) EN v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Turntablist_0.9) | Turntablist.EN.v0.9 | English |
 | 2026-12-15 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Tetsuman (WS/WSC) EN | [Tetsuman (WS/WSC) EN v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsuman_0.9) | Tetsuman.EN.v0.9 | English |
 | 2026-12-15 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Morita Shougi (WS/WSC) EN | [Morita Shougi (WS/WSC) EN v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoritaShougi_0.9) | MoritaShougi.EN.v0.9 | English |
 | 2026-12-15 | [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation) | Moero!! Pro Yakyuu Rookies (WS/WSC) EN | [Moero!! Pro Yakyuu Rookies (WS/WSC) EN v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoeroProYakyuuRookies_0.9) | MoeroProYakyuuRookies.EN.v0.9 | English |
