@@ -248,6 +248,36 @@ You can also try the patched games in the browser with the web emulator: https:/
 - **Wave R**, an action game: the title, the help and the miss messages.
 - **Datchuchu**, a block-pushing puzzle: the title, the instructions and the staff roll.
 
+
+## Dumps that need no patch
+
+These No-Intro dumps were checked in an emulator and have no Japanese text to translate (at most a title logo), so they need no patch:
+
+- `Pittari! (World) (Ja) (WonderWitch) (Unl)`
+- `Noiz (World) (v0.62) (Proto) (WonderWitch) (Unl)`
+- `Well-being (World) (WonderWitch) (Unl)`
+- `Migi Mawari no Randi (World) (Proto) (WonderWitch) (Unl)`
+- `Panic Wonder (World) (WonderWitch) (Unl)`
+- `Magical Harvest (World) (v0.99) (WonderWitch) (Unl)`
+- `Magical Harvest (World) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
+- `Juicy Crew (World) (WonderWitch) (Unl)`
+- `Pepperas! (World) (v0.20) (Proto) (WonderWitch) (Unl)`
+- `Pepperas! (World) (v0.40) (Proto) (WonderWitch) (Unl)`
+- `Satori - WonderSwan Remix (World) (WonderWitch) (Unl)`
+- `Testarossa (World) (WonderWitch) (Unl)`
+- `Dexten (World) (WonderWitch) (Unl)`
+- `Artisan (World) (WonderWitch) (Unl)`
+- `Virus (World) (WonderWitch) (Unl)`
+- `Neko no Kurubushi (World) (WonderWitch) (Unl)`
+- `Gansaku Shuu Watch (World) (Ja) (WonderWitch) (Unl)`
+- `Hanabi (World) (Proto) (WonderWitch) (Unl)`
+- `Guruguru Ringuru (World) (WonderWitch) (Unl)`
+- `Hoippuru for WonderSwan (World) (Ja) (v1.00) (WonderWitch) (Unl)`
+- `Solfege (World) (WonderWitch) (Unl)`
+- `Dicing Knight (World) (WonderWitch) (Unl)`
+
+Witch Typing (`Witch Typing (World) (Ja) (WonderWitch) (Unl)`) is not translated either: it is a Japanese typing game, and typing the kana is the game itself.
+
 ## How it was made
 
 These programs draw their text with FreyaOS, the WonderWitch operating system, whose text routines show both Shift-JIS characters and ASCII letters as 8-pixel cells. Claude found every Shift-JIS string in the program area of each dump (the last 64 KiB hold FreyaOS and are left alone), translated it and wrote the English in place: one cell per letter, the same width in cells as the Japanese, and never more bytes than the space before the next string. Strings that overwrite each other on screen keep the original padding. The header checksum of the original dump is kept.
