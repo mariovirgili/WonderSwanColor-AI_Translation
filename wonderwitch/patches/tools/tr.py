@@ -1,0 +1,27 @@
+# English for the three WonderWitch games: offset -> text (cp932). Width in cells kept close to the Japanese.
+OMI={0x6d02:"Tokyo",0x6d22:"Shinjuku Manju",0x6d46:"Yokohama",0x6d66:"Sparrow Cookie",0x6d8a:"Atami",0x6daa:"Onsen Egg",
+0x6dce:"Shizuoka",0x6dee:"Tea Pudding",0x6e12:"Hamamatsu",0x6e32:"Eel Pie",0x6e56:"Nagoya",0x6e76:"Baked Uiro",0x6e9a:"Kyoto",
+0x6eba:"Shamisen",0x6ede:"Osaka",0x6efe:"Half-Moon Pon",0x6f22:"Home",0x6f66:"Airport",0x6f86:"Plane Balloon",0x6faa:"Hawaii",
+0x6fca:"Aloha Shirt",0x6fee:"Mu",0x700e:"Moai Mask",0x7032:"Inca Empire",0x7052:"Golden Jewel",0x7076:"Undercity",
+0x7096:"Magma Necklace",0x70ba:"Netherworld",0x70fe:"Moon",0x711e:"Moon Shard",0x7142:"Venus",0x7162:"Money Tree",
+0x7186:"Mercury",0x71a6:"Dried-Up Water",0x71ca:"Sun",0x71ea:"Prominence",0x720e:"Milky Way",0x722e:"Heaven's Gift",
+0x7252:"Heaven",0x7296:"Black Hole",0x72b6:"Dark Chocolate",0x72da:"White Hole",0x72fa:"White Chocolate",0x731e:"Rift in Time",
+0x733e:"Phantom Console",0x7362:"Heart's Maze",0x7382:"Photo Album",0x73a6:"Distant Heights",0x73c6:"God's Legacy",0x73ea:"Terminus",
+0x7432:"Buy Souvenirs!",0x7444:"Press B to start",0x7456:"To:%s",0x7460:"GAME OVER! B:Continue",0x7498:"At %s! Time:%4d",
+0x74b0:"Abroad next! No way back!",0x74dc:"Space! No jumps, no return",
+0x7512:"Last stage! km hidden soon",0x7546:"THE END  made by Nakanishi",
+0x757a:"THE END  made by Nakanishi",0x75b2:"To:%s",0x7646:"    Bought %s!",0x7662:"To:%s",
+0x766e:"????km Spd:%3d W:%d T:%4d",0x768c:"%4dkm Spd:%3d W:%d T:%4d",0x9b30:"Buy Souvenirs!"}
+TRAP={0x8ec6:"Time =",0x8ed2:"Creds=",0x8ede:"Walls=",0x8eea:"Power=",0x8ef6:"Speed=",0x8f02:"GAME OVER",0x8f12:"Continue?",
+0x8f28:"A:Yes",0x8f34:"B:End",0x8f5a:"O. Saito",0x8f64:"Thanks for playing!",0x8f7a:"By",0x8f9a:"O. Saito",
+0x8faa:"Up/Down: Stage",0x8fbc:"A: Start",0x8fce:"Total Newbie! ",0x8fe0:"Items Appear  ",0x8ff2:"A Little Trick",
+0x9004:"Bit Tricky?   ",0x9016:"Hidden Items??",0x9028:"Speed Contest ",0x903a:"Not in One Go?",0x904c:"Jam-Packed    "}
+POK={0x7492:"Bet %8ld",0x74a0:" ↑↓:Bet A:OK",0x74c0:"Swap",0x74c8:"↑↓: Keep/Swap ",0x74e6:"    A:Confirm  ",0x7504:"Swap",0x750c:"Keep",
+0x7514:"   Is this OK?",0x7532:" A:Yes   B:No  ",0x7550:"↑↓: Keep/Swap ",0x756e:"    A:Confirm  ",0x7594:"   GAME       ",
+0x75b2:"      OVER    ",0x75d0:"☆  POKER  ☆",0x75e8:"Start  ",0x75f8:"You:%s",0x7604:"  Quit ",0x762a:"☆ Hand Payouts ☆  ",
+0x7652:"Royal Flush    ×500",0x7676:"Straight Flush ×100",0x769a:"Four of a Kind × 25",0x76be:"Straight       × 15",
+0x76e2:"Full House     × 10",0x7706:"Flush          ×  6",0x772a:"3 of a Kind    ×  4",0x774e:"Two Pair       ×  2",
+0x7772:"STRT:End",0x7784:"Name:%s",0x77b4:"    No Pair   ",0x77d2:"   One Pair   ",0x77f0:"   Two Pair   ",
+0x780e:" 3 of a Kind  ",0x782c:"    Flush     ",0x784a:"  Full House  ",0x7868:"   Straight   ",0x7886:"Four of a Kind",
+0x78a4:"Straight Flush",0x78c2:" Royal  Flush ",0x78fe:" +%8ld pts ",0x7964:" High score   ",0x7982:"      entered!",
+0x79a0:"☆ 1000+ Elite  ☆",0x79f0:"Poker"}

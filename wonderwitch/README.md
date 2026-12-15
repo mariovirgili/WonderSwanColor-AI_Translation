@@ -21,7 +21,7 @@ The No-Intro dumps below are WonderWitch cartridge images: they run in WonderSwa
 
 ## Translation patches
 
-One section per title of the No-Intro WonderWitch dumps (games and demos; the tools and FreyaOS itself are left out), with a link to its WWGP card when the contest entry has the same title. Each patch will be made for the No-Intro dump named in its section; the releases will be listed here as they come out.
+One section per title of the No-Intro WonderWitch dumps (games and demos; the tools and FreyaOS itself are left out), with a link to its WWGP card when the contest entry has the same title. Each patch will be made for the No-Intro dump named in its section; the releases will be listed here as they come out. The released patches, with how to apply them, are in [patches](patches/README.md).
 
 
 | Title | System | Dumps | Patch |
@@ -146,7 +146,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Not Found](#not-found-wsc) | WonderSwan Color | 1 | — |
 | [Octopus Mahjong, The](#octopus-mahjong-the-wsc) | WonderSwan Color | 1 | — |
 | [Okiraku Daisakusen](#okiraku-daisakusen-ws) | WonderSwan | 1 | — |
-| [Omiyage o Kaou!](#omiyage-o-kaou-ws) | WonderSwan | 1 | — |
+| [Omiyage o Kaou!](#omiyage-o-kaou-ws) | WonderSwan | 1 | [EN v0.9](patches/Omiyage%20o%20Kaou!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [One Dazen Won!](#one-dazen-won-wsc) | WonderSwan Color | 1 | — |
 | [One Kiri](#one-kiri-ws) | WonderSwan | 1 | — |
 | [Ore no Kakeibo](#ore-no-kakeibo-ws) | WonderSwan | 1 | — |
@@ -168,7 +168,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Pittari!](#pittari-wsc) | WonderSwan Color | 1 | — |
 | [Pladel](#pladel-ws) | WonderSwan | 1 | — |
 | [Pladel 2](#pladel-2-wsc) | WonderSwan Color | 1 | — |
-| [Poker](#poker-wsc) | WonderSwan Color | 1 | — |
+| [Poker](#poker-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Poker%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Potential Taper - Rewoke World 03](#potential-taper---rewoke-world-03-ws) | WonderSwan | 1 | — |
 | [Project E-Force](#project-e-force-wsc) | WonderSwan Color | 2 | — |
 | [Puchipuchi](#puchipuchi-ws) | WonderSwan | 1 | — |
@@ -210,7 +210,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Testarossa](#testarossa-ws) | WonderSwan | 1 | — |
 | [Tokei](#tokei-ws) | WonderSwan | 1 | — |
 | [Tonde Stone](#tonde-stone-wsc) | WonderSwan Color | 1 | — |
-| [Trap Trap](#trap-trap-ws) | WonderSwan | 1 | — |
+| [Trap Trap](#trap-trap-ws) | WonderSwan | 1 | [EN v0.9](patches/Trap%20Trap%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Triangle](#triangle-ws) | WonderSwan | 1 | — |
 | [Truchet](#truchet-ws) | WonderSwan | 1 | — |
 | [Tsubo Game](#tsubo-game-ws) | WonderSwan | 1 | — |
@@ -1145,7 +1145,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Omiyage o Kaou! (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Omiyage%20o%20Kaou!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### One Dazen Won! (WSC)
 
@@ -1312,7 +1312,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Poker (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 14](wwgp/entries/2002-014-poker.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Poker%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Potential Taper - Rewoke World 03 (WS)
 
@@ -1629,7 +1629,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Trap Trap (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 105](wwgp/entries/2001-105-trap-trap.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Trap%20Trap%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Triangle (WS)
 
