@@ -8,6 +8,14 @@ Wing · Puzzle
 
 *Games · 7 FR*
 
+## English patch
+
+![Surround, English patch](img/Surround-World-Proto-WonderWitch-Unl.png)
+
+- [Surround (WonderWitch) (EN v0.9).bps](../../patches/Surround%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Surround (World) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [surround.lzh](http://wwgp.qute.co.jp/2002/entry/00059/surround.lzh) — Original package · 39.1 KiB

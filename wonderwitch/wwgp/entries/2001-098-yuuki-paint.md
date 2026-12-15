@@ -8,6 +8,18 @@ Yuuki Yonezawa (Yuuki!)
 
 *Open · 1 FX*
 
+## English patch
+
+![Yuuki Paint (v1.01), English patch](img/Yuuki-Paint-World-v1-01-WonderWitch-WWGP2001-Unl.png)
+
+- [Yuuki Paint (v1.01) (WonderWitch) (EN v0.9).bps](../../patches/Yuuki%20Paint%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) (Unl).wsc`
+
+![Yuuki Paint (v1.20), English patch](img/Yuuki-Paint-World-v1-20-WonderWitch-Unl.png)
+
+- [Yuuki Paint (v1.20) (WonderWitch) (EN v0.9).bps](../../patches/Yuuki%20Paint%20(v1.20)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Yuuki Paint (World) (v1.20) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [YukPaint.LZH](http://wwgp.qute.co.jp/2001/entry/00098/YukPaint.LZH) — Original package · 25.3 KiB

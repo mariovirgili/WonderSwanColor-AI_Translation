@@ -8,6 +8,14 @@ Kei
 
 *Open · 1 FX*
 
+## English patch
+
+![Mini Tennis, English patch](img/Mini-Tennis-World-WonderWitch-Unl.png)
+
+- [Mini Tennis (WonderWitch) (EN v0.9).bps](../../patches/Mini%20Tennis%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Mini Tennis (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [minite.fx](http://wwgp.qute.co.jp/2001/entry/00137/minite.fx) — FX · 41.4 KiB

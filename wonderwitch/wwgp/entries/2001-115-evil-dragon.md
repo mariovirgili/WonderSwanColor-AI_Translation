@@ -8,6 +8,14 @@ Keiichi Tago and Kazushi Takunami
 
 *Open · 9 FX*
 
+## English patch
+
+![Evil Dragon, English patch](img/Evil-Dragon-World-WonderWitch-Unl.png)
+
+- [Evil Dragon (WonderWitch) (EN v0.9).bps](../../patches/Evil%20Dragon%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Evil Dragon (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [EVIL.LZH](http://wwgp.qute.co.jp/2001/entry/00115/EVIL.LZH) — Original package · 56.2 KiB

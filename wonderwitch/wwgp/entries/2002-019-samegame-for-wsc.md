@@ -8,6 +8,14 @@ KP (Keisuke Nomura) · Puzzle
 
 *Games · 2 FX · 2 FR*
 
+## English patch
+
+![Samegame for WSC, English patch](img/Samegame-for-WSC-World-WonderWitch-Unl.png)
+
+- [Samegame for WSC (WonderWitch) (EN v0.9).bps](../../patches/Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Samegame for WSC (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [piece.lzh](http://wwgp.qute.co.jp/2002/entry/00019/piece.lzh) — Original package · 27.3 KiB

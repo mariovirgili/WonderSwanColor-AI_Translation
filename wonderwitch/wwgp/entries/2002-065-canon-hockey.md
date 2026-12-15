@@ -8,6 +8,14 @@ Ichiro Mitsuhashi · Action shooter
 
 *Games · 1 FX · 1 IL*
 
+## English patch
+
+![Canon Hockey, English patch](img/Canon-Hockey-World-WonderWitch-Unl.png)
+
+- [Canon Hockey (WonderWitch) (EN v0.9).bps](../../patches/Canon%20Hockey%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Canon Hockey (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [c\_hockey.lzh](http://wwgp.qute.co.jp/2002/entry/00065/c_hockey.lzh) — Original package · 22.2 KiB

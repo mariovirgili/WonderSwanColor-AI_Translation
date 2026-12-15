@@ -8,6 +8,14 @@ Atsushi Hashimoto / Tomohiro Yoshikawa / Tomoko Yamashita · Falling-block puzzl
 
 *Games · WonderSwan Color · 1 FX · 1 IL · 34 FR*
 
+## English patch
+
+![Monmon Gunner, English patch](img/Monmon-Gunner-World-Ja-WonderWitch-Unl.png)
+
+- [Monmon Gunner (WonderWitch) (EN v0.9).bps](../../patches/Monmon%20Gunner%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Monmon Gunner (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [00040.zip](http://wwgp.qute.co.jp/2003/entries/entries/00040/00040.zip) — Original package · 202.7 KiB

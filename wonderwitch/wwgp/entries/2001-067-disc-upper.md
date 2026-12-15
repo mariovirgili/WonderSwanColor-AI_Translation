@@ -8,6 +8,14 @@ Masaki Oki
 
 *Open · 1 FX*
 
+## English patch
+
+![Disc Upper, English patch](img/Disc-Upper-World-WonderWitch-Unl.png)
+
+- [Disc Upper (WonderWitch) (EN v0.9).bps](../../patches/Disc%20Upper%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Disc Upper (World) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [Discupper.exe](http://wwgp.qute.co.jp/2001/entry/00067/Discupper.exe) — Self-extracting EXE · 64.3 KiB

@@ -8,6 +8,14 @@ Kenji Katayanagi
 
 *Open · 1 FX*
 
+## English patch
+
+![15 Puzzle for WW, English patch](img/15-Puzzle-for-WW-World-Ja-WonderWitch-Unl.png)
+
+- [15 Puzzle for WW (WonderWitch) (EN v0.9).bps](../../patches/15%20Puzzle%20for%20WW%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `15 Puzzle for WW (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [15.fx](http://wwgp.qute.co.jp/2001/entry/00039/15.fx) — FX · 11.4 KiB

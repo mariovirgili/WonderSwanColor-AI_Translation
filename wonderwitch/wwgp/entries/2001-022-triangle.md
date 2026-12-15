@@ -8,6 +8,14 @@ Takanori Udagawa
 
 *Open · 1 FX*
 
+## English patch
+
+![Triangle, English patch](img/Triangle-World-WonderWitch-Unl.png)
+
+- [Triangle (WonderWitch) (EN v0.9).bps](../../patches/Triangle%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Triangle (World) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [daut.fx](http://wwgp.qute.co.jp/2001/entry/00022/daut.fx) — FX · 55.9 KiB

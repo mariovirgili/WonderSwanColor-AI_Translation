@@ -8,6 +8,14 @@ Shinichi Uchimura
 
 *Open · 1 FX*
 
+## English patch
+
+![Rhythmin, English patch](img/Rhythmin-World-Ja-WonderWitch-Unl.png)
+
+- [Rhythmin (WonderWitch) (EN v0.9).bps](../../patches/Rhythmin%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Rhythmin (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pazzle.fx](http://wwgp.qute.co.jp/2001/entry/00058/pazzle.fx) — FX · 43.0 KiB

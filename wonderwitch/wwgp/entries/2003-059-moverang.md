@@ -8,6 +8,14 @@ JUNSON · Action shooter
 
 *Games · WonderSwan Color · 1 FX*
 
+## English patch
+
+![Moverang, English patch](img/Moverang-World-WonderWitch-Unl.png)
+
+- [Moverang (WonderWitch) (EN v0.9).bps](../../patches/Moverang%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Moverang (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [moverang.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00059/moverang.lzh) — Original package · 37.8 KiB

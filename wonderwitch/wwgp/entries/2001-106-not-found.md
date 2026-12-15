@@ -8,6 +8,14 @@ A student at Digital Entertainment Academy
 
 *Open · 1 FX*
 
+## English patch
+
+![Not Found, English patch](img/Not-Found-World-WonderWitch-Unl.png)
+
+- [Not Found (WonderWitch) (EN v0.9).bps](../../patches/Not%20Found%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Not Found (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [found.fx](http://wwgp.qute.co.jp/2001/entry/00106/found.fx) — FX · 65.2 KiB

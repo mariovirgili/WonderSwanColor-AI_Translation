@@ -8,6 +8,14 @@ Terotero, a programmer still taking life one day at a time · Puzzle
 
 *Games · 1 FX*
 
+## English patch
+
+![Datchuchu, English patch](img/Datchuchu-World-Ja-WonderWitch-Unl.png)
+
+- [Datchuchu (WonderWitch) (EN v0.9).bps](../../patches/Datchuchu%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Datchuchu (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [escape.fx](http://wwgp.qute.co.jp/2002/entry/00069/escape.fx) — FX · 20.9 KiB

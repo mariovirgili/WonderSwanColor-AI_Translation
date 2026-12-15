@@ -8,6 +8,14 @@ Keiji Tomoda
 
 *Open · 1 FX*
 
+## English patch
+
+![Frontier, English patch](img/Frontier-World-Ja-WonderWitch-Unl.png)
+
+- [Frontier (WonderWitch) (EN v0.9).bps](../../patches/Frontier%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Frontier (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [main.fx](http://wwgp.qute.co.jp/2001/entry/00111/main.fx) — FX · 77.8 KiB

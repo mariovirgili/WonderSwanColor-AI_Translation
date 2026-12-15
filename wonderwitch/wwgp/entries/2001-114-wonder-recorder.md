@@ -8,6 +8,18 @@ Effect
 
 *Open · 1 FX · 1 FR*
 
+## English patch
+
+![Wonder Recorder (v1.00), English patch](img/Wonder-Recorder-World-Ja-v1-00-WonderWitch-WWGP2001-Unl.png)
+
+- [Wonder Recorder (v1.00) (WonderWitch) (EN v0.9).bps](../../patches/Wonder%20Recorder%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Wonder Recorder (World) (Ja) (v1.00) (WonderWitch) (WWGP2001) (Unl).ws`
+
+![Wonder Recorder (v1.01), English patch](img/Wonder-Recorder-World-Ja-v1-01-WonderWitch-Unl.png)
+
+- [Wonder Recorder (v1.01) (WonderWitch) (EN v0.9).bps](../../patches/Wonder%20Recorder%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [Wrec100w.lzh](http://wwgp.qute.co.jp/2001/entry/00114/Wrec100w.lzh) — Original package · 6.3 KiB

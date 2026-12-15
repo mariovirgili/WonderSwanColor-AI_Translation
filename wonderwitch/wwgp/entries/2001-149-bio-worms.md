@@ -8,6 +8,14 @@ Author not listed
 
 *Open · 1 FX*
 
+## English patch
+
+![Bio Worms, English patch](img/Bio-Worms-World-WonderWitch-Unl.png)
+
+- [Bio Worms (WonderWitch) (EN v0.9).bps](../../patches/Bio%20Worms%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Bio Worms (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [wBWww.LZH](http://wwgp.qute.co.jp/2001/entry/00149/wBWww.LZH) — Original package · 18.7 KiB

@@ -8,6 +8,14 @@ A college student who started learning C thanks to WonderWitch
 
 *Open · 1 FX*
 
+## English patch
+
+![Ping Pong Spy, English patch](img/Ping-Pong-Spy-World-Ja-WonderWitch-Unl.png)
+
+- [Ping Pong Spy (WonderWitch) (EN v0.9).bps](../../patches/Ping%20Pong%20Spy%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Ping Pong Spy (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [sakuhin.fx](http://wwgp.qute.co.jp/2001/entry/00059/sakuhin.fx) — FX · 6.1 KiB
