@@ -26,41 +26,41 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 
 | Title | System | Dumps | Patch |
 | --- | --- | --- | --- |
-| [15 Game](#15-game-ws) | WonderSwan | 1 | — |
+| [15 Game](#15-game-ws) | WonderSwan | 1 | [EN v0.9](patches/15%20Game%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [15 Puzzle](#15-puzzle-ws) | WonderSwan | 1 | — |
-| [15 Puzzle for WW](#15-puzzle-for-ww-ws) | WonderSwan | 1 | — |
+| [15 Puzzle for WW](#15-puzzle-for-ww-ws) | WonderSwan | 1 | [EN v0.9](patches/15%20Puzzle%20for%20WW%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [3D Othello](#3d-othello-wsc) | WonderSwan Color | 1 | — |
 | [4 Koma TV](#4-koma-tv-wsc) | WonderSwan Color | 1 | — |
-| [50 Oto Nyouryoku](#50-oto-nyouryoku-ws) | WonderSwan | 1 | — |
+| [50 Oto Nyouryoku](#50-oto-nyouryoku-ws) | WonderSwan | 1 | [EN v0.9](patches/50%20Oto%20Nyouryoku%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [7 Days Left](#7-days-left-ws) | WonderSwan | 2 | — |
 | [Arial](#arial-wsc) | WonderSwan Color | 1 | — |
 | [Artisan](#artisan-wsc) | WonderSwan Color | 1 | — |
-| [Arubi](#arubi-wsc) | WonderSwan Color | 1 | — |
-| [Atakshii](#atakshii-ws) | WonderSwan | 1 | — |
-| [Atchi Muite Hoitsu!](#atchi-muite-hoitsu-wsc) | WonderSwan Color | 1 | — |
-| [Atodashi](#atodashi-ws) | WonderSwan | 1 | — |
+| [Arubi](#arubi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Arubi%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Atakshii](#atakshii-ws) | WonderSwan | 1 | [EN v0.9](patches/Atakshii%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Atchi Muite Hoitsu!](#atchi-muite-hoitsu-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Atchi%20Muite%20Hoitsu!%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Atodashi](#atodashi-ws) | WonderSwan | 1 | [EN v0.9](patches/Atodashi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [B.A.F.](#baf-ws) | WonderSwan | 1 | — |
 | [Ball and Block](#ball-and-block-ws) | WonderSwan | 1 | — |
-| [Balloon](#balloon-ws) | WonderSwan | 1 | — |
+| [Balloon](#balloon-ws) | WonderSwan | 1 | [EN v0.9](patches/Balloon%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Battle Mosquito](#battle-mosquito-ws) | WonderSwan | 1 | — |
 | [Beem](#beem-ws) | WonderSwan | 1 | — |
-| [Bio Worms](#bio-worms-wsc) | WonderSwan Color | 1 | — |
+| [Bio Worms](#bio-worms-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Bio%20Worms%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [BloodStorm](#bloodstorm-wsc) | WonderSwan Color | 1 | — |
 | [BNU](#bnu-ws) | WonderSwan | 1 | — |
 | [BOM Danna](#bom-danna-wsc) | WonderSwan Color | 1 | — |
 | [Buro](#buro-ws) | WonderSwan | 1 | — |
-| [Bury](#bury-wsc) | WonderSwan Color | 1 | — |
+| [Bury](#bury-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Bury%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [C-Man](#c-man-ws) | WonderSwan | 1 | — |
-| [Canon Hockey](#canon-hockey-wsc) | WonderSwan Color | 1 | — |
-| [Castle](#castle-ws) | WonderSwan | 1 | — |
+| [Canon Hockey](#canon-hockey-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Canon%20Hockey%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Castle](#castle-ws) | WonderSwan | 1 | [EN v0.9](patches/Castle%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Cave Flyer](#cave-flyer-ws) | WonderSwan | 2 | — |
-| [Chains](#chains-wsc) | WonderSwan Color | 1 | — |
+| [Chains](#chains-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Chains%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Charaga](#charaga-wsc) | WonderSwan Color | 1 | — |
-| [Chikyou o Mamore Ozon-sou](#chikyou-o-mamore-ozon-sou-ws) | WonderSwan | 1 | — |
+| [Chikyou o Mamore Ozon-sou](#chikyou-o-mamore-ozon-sou-ws) | WonderSwan | 1 | [EN v0.9](patches/Chikyou%20o%20Mamore%20Ozon-sou%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Chuuka Taisen](#chuuka-taisen-ws) | WonderSwan | 1 | — |
 | [CNLink](#cnlink-wsc) | WonderSwan Color | 1 | — |
 | [Coar Crashers](#coar-crashers-wsc) | WonderSwan Color | 1 | — |
-| [collo](#collo-wsc) | WonderSwan Color | 1 | — |
+| [collo](#collo-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/collo%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Course Out](#course-out-wsc) | WonderSwan Color | 1 | — |
 | [Course Out 2](#course-out-2-wsc) | WonderSwan Color | 1 | — |
 | [Course Out 3](#course-out-3-wsc) | WonderSwan Color | 1 | — |
@@ -69,51 +69,51 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Darkhero Figment - Doris Edition](#darkhero-figment---doris-edition-wsc) | WonderSwan Color | 1 | — |
 | [Darkhero Figment 2](#darkhero-figment-2-wsc) | WonderSwan Color | 1 | — |
 | [Dash Straight](#dash-straight-ws) | WonderSwan | 1 | — |
-| [Datchuchu](#datchuchu-ws) | WonderSwan | 1 | — |
-| [Denkou Keijiki](#denkou-keijiki-ws) | WonderSwan | 1 | — |
+| [Datchuchu](#datchuchu-ws) | WonderSwan | 1 | [EN v0.9](patches/Datchuchu%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Denkou Keijiki](#denkou-keijiki-ws) | WonderSwan | 1 | [EN v0.9](patches/Denkou%20Keijiki%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Dexten](#dexten-ws) | WonderSwan | 1 | — |
 | [Dicing Knight](#dicing-knight-wsc) | WonderSwan Color | 1 | — |
 | [DicingKnight Legion](#dicingknight-legion-wsc) | WonderSwan Color | 1 | — |
-| [Disc Upper](#disc-upper-ws) | WonderSwan | 1 | — |
+| [Disc Upper](#disc-upper-ws) | WonderSwan | 1 | [EN v0.9](patches/Disc%20Upper%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Dolls](#dolls-ws) | WonderSwan | 1 | — |
-| [Doukutsu Tantei Oke](#doukutsu-tantei-oke-ws) | WonderSwan | 1 | — |
+| [Doukutsu Tantei Oke](#doukutsu-tantei-oke-ws) | WonderSwan | 1 | [EN v0.9](patches/Doukutsu%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Doukyuu Tantei Oke Solo](#doukyuu-tantei-oke-solo-wsc) | WonderSwan Color | 1 | — |
 | [EF-Cribbage](#ef-cribbage-ws) | WonderSwan | 1 | — |
 | [Es=Loss Zero Side](#esloss-zero-side-wsc) | WonderSwan Color | 1 | — |
-| [Evil Dragon](#evil-dragon-wsc) | WonderSwan Color | 1 | — |
+| [Evil Dragon](#evil-dragon-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Evil%20Dragon%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Features](#features-ws) | WonderSwan | 1 | — |
 | [Features](#features-wsc) | WonderSwan Color | 1 | — |
 | [Flip](#flip-wsc) | WonderSwan Color | 1 | — |
-| [Frontier](#frontier-ws) | WonderSwan | 1 | — |
+| [Frontier](#frontier-ws) | WonderSwan | 1 | [EN v0.9](patches/Frontier%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Gachagacha Nyouryoku](#gachagacha-nyouryoku-ws) | WonderSwan | 1 | — |
 | [Gansaku Shuu Watch](#gansaku-shuu-watch-wsc) | WonderSwan Color | 1 | — |
 | [GB Yu-Gi-Oh Database](#gb-yu-gi-oh-database-ws) | WonderSwan | 1 | — |
 | [GPS TOOL for WonderSwan](#gps-tool-for-wonderswan-wsc) | WonderSwan Color | 1 | — |
 | [Guruguru Ringuru](#guruguru-ringuru-wsc) | WonderSwan Color | 1 | — |
 | [Hanabi](#hanabi-wsc) | WonderSwan Color | 1 | — |
-| [Hashire! Taiboku!](#hashire-taiboku-wsc) | WonderSwan Color | 1 | — |
-| [Hayauchi!](#hayauchi-ws) | WonderSwan | 1 | — |
-| [Hebi](#hebi-wsc) | WonderSwan Color | 1 | — |
+| [Hashire! Taiboku!](#hashire-taiboku-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Hashire!%20Taiboku!%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Hayauchi!](#hayauchi-ws) | WonderSwan | 1 | [EN v0.9](patches/Hayauchi!%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Hebi](#hebi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Hebi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Hex Calculator](#hex-calculator-ws) | WonderSwan | 1 | — |
-| [Hima Tsubushi](#hima-tsubushi-ws) | WonderSwan | 1 | — |
-| [Hirotte, Yokete!!](#hirotte-yokete-wsc) | WonderSwan Color | 1 | — |
+| [Hima Tsubushi](#hima-tsubushi-ws) | WonderSwan | 1 | [EN v0.9](patches/Hima%20Tsubushi%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Hirotte, Yokete!!](#hirotte-yokete-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Hirotte,%20Yokete!!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Hito](#hito-ws) | WonderSwan | 1 | — |
-| [Hoippuru for WonderSwan](#hoippuru-for-wonderswan-wsc) | WonderSwan Color | 2 | — |
+| [Hoippuru for WonderSwan](#hoippuru-for-wonderswan-wsc) | WonderSwan Color | 2 | [EN v0.9](patches/Hoippuru%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [House Keeper](#house-keeper-wsc) | WonderSwan Color | 1 | — |
 | [House Keeper - 1.5 Generation](#house-keeper---15-generation-wsc) | WonderSwan Color | 1 | — |
 | [Hurry Up!](#hurry-up-wsc) | WonderSwan Color | 1 | — |
-| [Ice Cream Shop](#ice-cream-shop-wsc) | WonderSwan Color | 1 | — |
+| [Ice Cream Shop](#ice-cream-shop-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Ice%20Cream%20Shop%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Illusion Garden](#illusion-garden-wsc) | WonderSwan Color | 1 | — |
-| [Inu Renda](#inu-renda-ws) | WonderSwan | 1 | — |
-| [Inu Renda 2](#inu-renda-2-wsc) | WonderSwan Color | 1 | — |
+| [Inu Renda](#inu-renda-ws) | WonderSwan | 1 | [EN v0.9](patches/Inu%20Renda%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Inu Renda 2](#inu-renda-2-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Inu%20Renda%202%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Invader DX & Boss DX](#invader-dx--boss-dx-ws) | WonderSwan | 1 | — |
 | [Ishikari](#ishikari-ws) | WonderSwan | 1 | — |
 | [Isomon - Get Oh No!!](#isomon---get-oh-no-wsc) | WonderSwan Color | 1 | — |
-| [Jiban Ryuoki - WonderSwan Edition](#jiban-ryuoki---wonderswan-edition-ws) | WonderSwan | 1 | — |
+| [Jiban Ryuoki - WonderSwan Edition](#jiban-ryuoki---wonderswan-edition-ws) | WonderSwan | 1 | [EN v0.9](patches/Jiban%20Ryuoki%20-%20WonderSwan%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Judgement Silversword](#judgement-silversword-wsc) | WonderSwan Color | 1 | — |
 | [Juicy Crew](#juicy-crew-wsc) | WonderSwan Color | 1 | — |
 | [Jump on Step](#jump-on-step-ws) | WonderSwan | 1 | — |
-| [Kaihi Tantei Oke](#kaihi-tantei-oke-ws) | WonderSwan | 1 | — |
+| [Kaihi Tantei Oke](#kaihi-tantei-oke-ws) | WonderSwan | 1 | [EN v0.9](patches/Kaihi%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Kaikon](#kaikon-wsc) | WonderSwan Color | 1 | — |
 | [Kana](#kana-ws) | WonderSwan | 1 | — |
 | [Kanain](#kanain-wsc) | WonderSwan Color | 1 | — |
@@ -124,50 +124,50 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [LifeGame for WonderWitch](#lifegame-for-wonderwitch-ws) | WonderSwan | 1 | — |
 | [LNPUT](#lnput-ws) | WonderSwan | 1 | — |
 | [Lolita Queen](#lolita-queen-wsc) | WonderSwan Color | 1 | — |
-| [Long Vowel, The](#long-vowel-the-ws) | WonderSwan | 1 | — |
+| [Long Vowel, The](#long-vowel-the-ws) | WonderSwan | 1 | [EN v0.9](patches/Long%20Vowel,%20The%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Mac the Speed Shooter](#mac-the-speed-shooter-ws) | WonderSwan | 1 | — |
 | [Magical Harvest](#magical-harvest-wsc) | WonderSwan Color | 2 | — |
-| [Mahha de Tsuugaku!!](#mahha-de-tsuugaku-wsc) | WonderSwan Color | 1 | — |
+| [Mahha de Tsuugaku!!](#mahha-de-tsuugaku-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Mahha%20de%20Tsuugaku!!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Mawase Mawase WonderSwan Mawase](#mawase-mawase-wonderswan-mawase-wsc) | WonderSwan Color | 1 | — |
-| [Maze Maze](#maze-maze-wsc) | WonderSwan Color | 1 | — |
+| [Maze Maze](#maze-maze-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Maze%20Maze%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Migi Mawari no Randi](#migi-mawari-no-randi-ws) | WonderSwan | 1 | — |
-| [Mini Tennis](#mini-tennis-wsc) | WonderSwan Color | 1 | — |
+| [Mini Tennis](#mini-tennis-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Mini%20Tennis%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Mogura Tatake](#mogura-tatake-ws) | WonderSwan | 1 | — |
-| [Monmon Gunner](#monmon-gunner-wsc) | WonderSwan Color | 1 | — |
-| [Moverang](#moverang-wsc) | WonderSwan Color | 1 | — |
-| [Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting](#mr-oha-no-ko-bouken---sai-shuushou-saraba-aishi-no-shooting-ws) | WonderSwan | 1 | — |
+| [Monmon Gunner](#monmon-gunner-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Monmon%20Gunner%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Moverang](#moverang-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Moverang%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting](#mr-oha-no-ko-bouken---sai-shuushou-saraba-aishi-no-shooting-ws) | WonderSwan | 1 | [EN v0.9](patches/Mr.%20Oha%20no%20Ko%20Bouken%20-%20Sai%20Shuushou%20Saraba%20Aishi%20no%20Shooting%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Multi-BoaRD](#multi-board-wsc) | WonderSwan Color | 1 | — |
 | [Nametry](#nametry-wsc) | WonderSwan Color | 2 | — |
 | [Neko no Kurubushi](#neko-no-kurubushi-wsc) | WonderSwan Color | 1 | — |
-| [Neojan](#neojan-wsc) | WonderSwan Color | 1 | — |
+| [Neojan](#neojan-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Neojan%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Nigero!](#nigero-ws) | WonderSwan | 1 | — |
-| [Nijiiro Dandodan](#nijiiro-dandodan-wsc) | WonderSwan Color | 1 | — |
+| [Nijiiro Dandodan](#nijiiro-dandodan-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Nijiiro%20Dandodan%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Noiz](#noiz-ws) | WonderSwan | 1 | — |
-| [Not Found](#not-found-wsc) | WonderSwan Color | 1 | — |
+| [Not Found](#not-found-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Not%20Found%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Octopus Mahjong, The](#octopus-mahjong-the-wsc) | WonderSwan Color | 1 | — |
-| [Okiraku Daisakusen](#okiraku-daisakusen-ws) | WonderSwan | 1 | — |
+| [Okiraku Daisakusen](#okiraku-daisakusen-ws) | WonderSwan | 1 | [EN v0.9](patches/Okiraku%20Daisakusen%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Omiyage o Kaou!](#omiyage-o-kaou-ws) | WonderSwan | 1 | [EN v0.9](patches/Omiyage%20o%20Kaou!%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [One Dazen Won!](#one-dazen-won-wsc) | WonderSwan Color | 1 | — |
+| [One Dazen Won!](#one-dazen-won-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/One%20Dazen%20Won!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [One Kiri](#one-kiri-ws) | WonderSwan | 1 | — |
-| [Ore no Kakeibo](#ore-no-kakeibo-ws) | WonderSwan | 1 | — |
-| [otto](#otto-ws) | WonderSwan | 1 | — |
+| [Ore no Kakeibo](#ore-no-kakeibo-ws) | WonderSwan | 1 | [EN v0.9](patches/Ore%20no%20Kakeibo%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [otto](#otto-ws) | WonderSwan | 1 | [EN v0.9](patches/otto%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Ougon](#ougon-wsc) | WonderSwan Color | 1 | — |
 | [Oyogu Kamo](#oyogu-kamo-ws) | WonderSwan | 1 | — |
 | [Panic Wonder](#panic-wonder-wsc) | WonderSwan Color | 1 | — |
 | [Panzer Battle 3](#panzer-battle-3-ws) | WonderSwan | 1 | — |
 | [Pastel Fantasy Deluxe](#pastel-fantasy-deluxe-wsc) | WonderSwan Color | 1 | — |
-| [Patto Golf](#patto-golf-wsc) | WonderSwan Color | 1 | — |
+| [Patto Golf](#patto-golf-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Patto%20Golf%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [PDA Mini for WonderWitch](#pda-mini-for-wonderwitch-ws) | WonderSwan | 1 | — |
 | [Pepperas!](#pepperas-ws) | WonderSwan | 1 | — |
 | [Pepperas!](#pepperas-wsc) | WonderSwan Color | 1 | — |
 | [Petit Balls](#petit-balls-wsc) | WonderSwan Color | 1 | — |
 | [Petit PazzLe](#petit-pazzle-wsc) | WonderSwan Color | 1 | — |
 | [Petit Shooo](#petit-shooo-wsc) | WonderSwan Color | 1 | — |
-| [Ping Pong Spy](#ping-pong-spy-ws) | WonderSwan | 1 | — |
+| [Ping Pong Spy](#ping-pong-spy-ws) | WonderSwan | 1 | [EN v0.9](patches/Ping%20Pong%20Spy%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Pink Passer](#pink-passer-wsc) | WonderSwan Color | 1 | — |
 | [Pittari!](#pittari-wsc) | WonderSwan Color | 1 | — |
-| [Pladel](#pladel-ws) | WonderSwan | 1 | — |
-| [Pladel 2](#pladel-2-wsc) | WonderSwan Color | 1 | — |
+| [Pladel](#pladel-ws) | WonderSwan | 1 | [EN v0.9](patches/Pladel%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Pladel 2](#pladel-2-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Pladel%202%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Poker](#poker-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Poker%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Potential Taper - Rewoke World 03](#potential-taper---rewoke-world-03-ws) | WonderSwan | 1 | — |
 | [Project E-Force](#project-e-force-wsc) | WonderSwan Color | 2 | — |
@@ -175,46 +175,46 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Pudding Maker](#pudding-maker-ws) | WonderSwan | 1 | — |
 | [Putipati](#putipati-wsc) | WonderSwan Color | 2 | — |
 | [Radius Theta](#radius-theta-ws) | WonderSwan | 1 | — |
-| [Rave Hunter](#rave-hunter-wsc) | WonderSwan Color | 1 | — |
-| [Real Cheese](#real-cheese-wsc) | WonderSwan Color | 1 | — |
+| [Rave Hunter](#rave-hunter-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Rave%20Hunter%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Real Cheese](#real-cheese-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Real%20Cheese%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Rect for WonderSwan](#rect-for-wonderswan-wsc) | WonderSwan Color | 1 | — |
-| [Renda Machine](#renda-machine-ws) | WonderSwan | 1 | — |
+| [Renda Machine](#renda-machine-ws) | WonderSwan | 1 | [EN v0.9](patches/Renda%20Machine%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [ReSiA System](#resia-system-ws) | WonderSwan | 1 | — |
 | [Reversi](#reversi-wsc) | WonderSwan Color | 1 | — |
-| [Rhythmin](#rhythmin-wsc) | WonderSwan Color | 1 | — |
+| [Rhythmin](#rhythmin-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Rhythmin%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Saint Dagrat Monogatari](#saint-dagrat-monogatari-ws) | WonderSwan | 1 | — |
-| [Samegame for WSC](#samegame-for-wsc-wsc) | WonderSwan Color | 1 | — |
+| [Samegame for WSC](#samegame-for-wsc-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Samoner](#samoner-wsc) | WonderSwan Color | 1 | — |
 | [Saorin Puzzle](#saorin-puzzle-wsc) | WonderSwan Color | 1 | — |
 | [Satori - WonderSwan Remix](#satori---wonderswan-remix-wsc) | WonderSwan Color | 1 | — |
 | [Self Produce](#self-produce-wsc) | WonderSwan Color | 1 | — |
-| [Senbetsu](#senbetsu-ws) | WonderSwan | 1 | — |
+| [Senbetsu](#senbetsu-ws) | WonderSwan | 1 | [EN v0.9](patches/Senbetsu%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Sensuikan](#sensuikan-ws) | WonderSwan | 1 | — |
-| [Shageki Tantei Oke](#shageki-tantei-oke-ws) | WonderSwan | 1 | — |
+| [Shageki Tantei Oke](#shageki-tantei-oke-ws) | WonderSwan | 1 | [EN v0.9](patches/Shageki%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Shinobi, The](#shinobi-the-ws) | WonderSwan | 1 | — |
 | [Shokaku 80186](#shokaku-80186-wsc) | WonderSwan Color | 1 | — |
-| [SLG Kyara Idou Sanpuru](#slg-kyara-idou-sanpuru-wsc) | WonderSwan Color | 1 | — |
-| [Slipull](#slipull-ws) | WonderSwan | 1 | — |
+| [SLG Kyara Idou Sanpuru](#slg-kyara-idou-sanpuru-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/SLG%20Kyara%20Idou%20Sanpuru%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Slipull](#slipull-ws) | WonderSwan | 1 | [EN v0.9](patches/Slipull%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Slipull Lite](#slipull-lite-ws) | WonderSwan | 1 | — |
 | [Snake for WonderWitch](#snake-for-wonderwitch-ws) | WonderSwan | 1 | — |
 | [Solfege](#solfege-wsc) | WonderSwan Color | 1 | — |
-| [Star Ochi](#star-ochi-wsc) | WonderSwan Color | 1 | — |
+| [Star Ochi](#star-ochi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Star%20Ochi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Starlight Waltz](#starlight-waltz-wsc) | WonderSwan Color | 1 | — |
-| [Surround](#surround-wsc) | WonderSwan Color | 1 | — |
+| [Surround](#surround-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Surround%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Taisen Othello Game](#taisen-othello-game-ws) | WonderSwan | 1 | — |
-| [Taitoru Moji Koudo-hyo](#taitoru-moji-koudo-hyo-ws) | WonderSwan | 1 | — |
+| [Taitoru Moji Koudo-hyo](#taitoru-moji-koudo-hyo-ws) | WonderSwan | 1 | [EN v0.9](patches/Taitoru%20Moji%20Koudo-hyo%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Tank Island](#tank-island-wsc) | WonderSwan Color | 1 | — |
 | [Tank Move Color](#tank-move-color-wsc) | WonderSwan Color | 1 | — |
 | [TankQ!](#tankq-wsc) | WonderSwan Color | 1 | — |
 | [Teroteroropa](#teroteroropa-ws) | WonderSwan | 1 | — |
 | [Testarossa](#testarossa-ws) | WonderSwan | 1 | — |
 | [Tokei](#tokei-ws) | WonderSwan | 1 | — |
-| [Tonde Stone](#tonde-stone-wsc) | WonderSwan Color | 1 | — |
+| [Tonde Stone](#tonde-stone-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Tonde%20Stone%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Trap Trap](#trap-trap-ws) | WonderSwan | 1 | [EN v0.9](patches/Trap%20Trap%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Triangle](#triangle-ws) | WonderSwan | 1 | — |
+| [Triangle](#triangle-ws) | WonderSwan | 1 | [EN v0.9](patches/Triangle%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Truchet](#truchet-ws) | WonderSwan | 1 | — |
-| [Tsubo Game](#tsubo-game-ws) | WonderSwan | 1 | — |
-| [Tsunahiki](#tsunahiki-ws) | WonderSwan | 1 | — |
+| [Tsubo Game](#tsubo-game-ws) | WonderSwan | 1 | [EN v0.9](patches/Tsubo%20Game%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Tsunahiki](#tsunahiki-ws) | WonderSwan | 1 | [EN v0.9](patches/Tsunahiki%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Tumble](#tumble-ws) | WonderSwan | 1 | — |
 | [Umetatte](#umetatte-ws) | WonderSwan | 1 | — |
 | [UnderBabel](#underbabel-wsc) | WonderSwan Color | 2 | — |
@@ -223,19 +223,19 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [vs-shooting](#vs-shooting-ws) | WonderSwan | 1 | — |
 | [Wago](#wago-ws) | WonderSwan | 1 | — |
 | [War Cup](#war-cup-wsc) | WonderSwan Color | 1 | — |
-| [Wave Q](#wave-q-ws) | WonderSwan | 1 | — |
-| [Wave R](#wave-r-ws) | WonderSwan | 2 | — |
+| [Wave Q](#wave-q-ws) | WonderSwan | 1 | [EN v0.9](patches/Wave%20Q%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Wave R](#wave-r-ws) | WonderSwan | 2 | [EN v0.9 (v1.0 dump)](patches/Wave%20R%20(v1.0)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.1 dump)](patches/Wave%20R%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Well-being](#well-being-wsc) | WonderSwan Color | 1 | — |
 | [Witch Typing](#witch-typing-wsc) | WonderSwan Color | 1 | — |
-| [Witches!](#witches-wsc) | WonderSwan Color | 1 | — |
+| [Witches!](#witches-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Witches!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [With a Dory](#with-a-dory-ws) | WonderSwan | 1 | — |
 | [Wonder Racer](#wonder-racer-wsc) | WonderSwan Color | 1 | — |
-| [Wonder Recorder](#wonder-recorder-ws) | WonderSwan | 2 | — |
+| [Wonder Recorder](#wonder-recorder-ws) | WonderSwan | 2 | [EN v0.9 (v1.00 dump)](patches/Wonder%20Recorder%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.01 dump)](patches/Wonder%20Recorder%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Wonder Su-Zi-](#wonder-su-zi--ws) | WonderSwan | 1 | — |
 | [Yoke Bin](#yoke-bin-ws) | WonderSwan | 1 | — |
 | [Yokeru Kamo](#yokeru-kamo-wsc) | WonderSwan Color | 2 | — |
-| [Yopparau Game for WonderWitch](#yopparau-game-for-wonderwitch-ws) | WonderSwan | 1 | — |
-| [Yuuki Paint](#yuuki-paint-wsc) | WonderSwan Color | 2 | — |
+| [Yopparau Game for WonderWitch](#yopparau-game-for-wonderwitch-ws) | WonderSwan | 1 | [EN v0.9](patches/Yopparau%20Game%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Yuuki Paint](#yuuki-paint-wsc) | WonderSwan Color | 2 | [EN v0.9 (v1.01 dump)](patches/Yuuki%20Paint%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.20 dump)](patches/Yuuki%20Paint%20(v1.20)%20(WonderWitch)%20(EN%20v0.9).bps) |
 
 ### 15 Game (WS)
 
@@ -243,7 +243,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `15 Game (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 131](wwgp/entries/2001-131-15-game.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/15%20Game%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### 15 Puzzle (WS)
 
@@ -259,7 +259,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `15 Puzzle for WW (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 39](wwgp/entries/2001-039-15-puzzle-for-ww.md), [WWGP 2001 No. 108](wwgp/entries/2001-108-15-puzzle.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/15%20Puzzle%20for%20WW%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### 3D Othello (WSC)
 
@@ -281,7 +281,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `50 Oto Nyouryoku (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/50%20Oto%20Nyouryoku%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### 7 Days Left (WS)
 
@@ -312,28 +312,28 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Arubi (World) (Ja) (v0.08) (Proto) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Arubi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Atakshii (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Atakshii (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Atakshii%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Atchi Muite Hoitsu! (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Atchi Muite Hoitsu! (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Atchi%20Muite%20Hoitsu!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Atodashi (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Atodashi (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Atodashi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### B.A.F. (WS)
 
@@ -357,7 +357,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Balloon (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 83](wwgp/entries/2001-083-balloon.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Balloon%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Battle Mosquito (WS)
 
@@ -381,7 +381,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Bio Worms (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 149](wwgp/entries/2001-149-bio-worms.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Bio%20Worms%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### BloodStorm (WSC)
 
@@ -419,7 +419,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Bury (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 45](wwgp/entries/2001-045-bury.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Bury%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### C-Man (WS)
 
@@ -435,7 +435,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Canon Hockey (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 65](wwgp/entries/2002-065-canon-hockey.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Canon%20Hockey%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Castle (WS)
 
@@ -443,7 +443,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Castle (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 119](wwgp/entries/2001-119-castle.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Castle%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Cave Flyer (WS)
 
@@ -458,7 +458,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Chains (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Chains%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Charaga (WSC)
 
@@ -472,7 +472,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Chikyou o Mamore Ozon-sou (World) (Ja) (Proto) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Chikyou%20o%20Mamore%20Ozon-sou%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Chuuka Taisen (WS)
 
@@ -502,7 +502,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `collo (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 109](wwgp/entries/2001-109-collo.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/collo%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Course Out (WSC)
 
@@ -571,14 +571,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Datchuchu (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 69](wwgp/entries/2002-069-datchuchu.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Datchuchu%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Denkou Keijiki (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Denkou Keijiki (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Denkou%20Keijiki%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Dexten (WS)
 
@@ -609,7 +609,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Disc Upper (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 67](wwgp/entries/2001-067-disc-upper.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Disc%20Upper%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Dolls (WS)
 
@@ -624,7 +624,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Doukutsu Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Doukutsu%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Doukyuu Tantei Oke Solo (WSC)
 
@@ -654,7 +654,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Evil Dragon (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 115](wwgp/entries/2001-115-evil-dragon.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Evil%20Dragon%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Features (WS)
 
@@ -686,7 +686,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Frontier (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 111](wwgp/entries/2001-111-frontier.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Frontier%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Gachagacha Nyouryoku (WS)
 
@@ -736,21 +736,21 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Hashire! Taiboku! (World) (v0.5) (Proto) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hashire!%20Taiboku!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hayauchi! (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Hayauchi! (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hayauchi!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hebi (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Hebi (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hebi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hex Calculator (WS)
 
@@ -764,14 +764,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Hima Tsubushi (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hima%20Tsubushi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hirotte, Yokete!! (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Hirotte, Yokete!! (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hirotte,%20Yokete!!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hito (WS)
 
@@ -787,7 +787,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dumps:
   - `Hoippuru for WonderSwan (World) (Ja) (v1.00) (WonderWitch) (Unl)`
   - `Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Hoippuru%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### House Keeper (WSC)
 
@@ -818,7 +818,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Ice Cream Shop (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Ice%20Cream%20Shop%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Illusion Garden (WSC)
 
@@ -833,14 +833,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Inu Renda (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Inu%20Renda%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Inu Renda 2 (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Inu Renda 2 (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Inu%20Renda%202%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Invader DX & Boss DX (WS)
 
@@ -869,7 +869,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Jiban Ryuoki - WonderSwan Edition (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Jiban%20Ryuoki%20-%20WonderSwan%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Judgement Silversword (WSC)
 
@@ -900,7 +900,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Kaihi Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Kaihi%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Kaikon (WSC)
 
@@ -983,7 +983,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Long Vowel, The (World) (Ja) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Long%20Vowel,%20The%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Mac the Speed Shooter (WS)
 
@@ -1006,7 +1006,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Mahha de Tsuugaku!! (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Mahha%20de%20Tsuugaku!!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Mawase Mawase WonderSwan Mawase (WSC)
 
@@ -1020,7 +1020,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Maze Maze (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Maze%20Maze%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Migi Mawari no Randi (WS)
 
@@ -1035,7 +1035,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Mini Tennis (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 137](wwgp/entries/2001-137-mini-tennis.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Mini%20Tennis%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Mogura Tatake (WS)
 
@@ -1050,7 +1050,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Monmon Gunner (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 40](wwgp/entries/2003-040-mon-mon-gunner.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Monmon%20Gunner%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Moverang (WSC)
 
@@ -1058,14 +1058,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Moverang (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 59](wwgp/entries/2003-059-moverang.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Moverang%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Mr.%20Oha%20no%20Ko%20Bouken%20-%20Sai%20Shuushou%20Saraba%20Aishi%20no%20Shooting%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Multi-BoaRD (WSC)
 
@@ -1095,7 +1095,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Neojan (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Neojan%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Nigero! (WS)
 
@@ -1109,7 +1109,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Nijiiro Dandodan (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Nijiiro%20Dandodan%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Noiz (WS)
 
@@ -1124,7 +1124,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Not Found (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 106](wwgp/entries/2001-106-not-found.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Not%20Found%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Octopus Mahjong, The (WSC)
 
@@ -1138,7 +1138,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Okiraku Daisakusen (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Okiraku%20Daisakusen%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Omiyage o Kaou! (WS)
 
@@ -1152,7 +1152,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `One Dazen Won! (World) (v0.02) (Proto) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/One%20Dazen%20Won!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### One Kiri (WS)
 
@@ -1166,7 +1166,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Ore no Kakeibo (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Ore%20no%20Kakeibo%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### otto (WS)
 
@@ -1174,7 +1174,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `otto (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 112](wwgp/entries/2001-112-otto.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/otto%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Ougon (WSC)
 
@@ -1220,7 +1220,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Patto Golf (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Patto%20Golf%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### PDA Mini for WonderWitch (WS)
 
@@ -1273,7 +1273,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Ping Pong Spy (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 59](wwgp/entries/2001-059-ping-pong-spy.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Ping%20Pong%20Spy%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Pink Passer (WSC)
 
@@ -1296,7 +1296,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Pladel (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 30](wwgp/entries/2001-030-pladel.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Pladel%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Pladel 2 (WSC)
 
@@ -1304,7 +1304,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Pladel 2 (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 50](wwgp/entries/2002-050-pladel2.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Pladel%202%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Poker (WSC)
 
@@ -1368,14 +1368,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Rave Hunter (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 58](wwgp/entries/2002-058-rave-hunter.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Rave%20Hunter%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Real Cheese (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Real Cheese (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Real%20Cheese%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Rect for WonderSwan (WSC)
 
@@ -1390,7 +1390,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Renda Machine (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Renda%20Machine%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### ReSiA System (WS)
 
@@ -1414,7 +1414,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Rhythmin (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 58](wwgp/entries/2001-058-rhythmin.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Rhythmin%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Saint Dagrat Monogatari (WS)
 
@@ -1429,7 +1429,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Samegame for WSC (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 19](wwgp/entries/2002-019-samegame-for-wsc.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Samoner (WSC)
 
@@ -1466,7 +1466,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Senbetsu (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Senbetsu%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Sensuikan (WS)
 
@@ -1480,7 +1480,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Shageki Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Shageki%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Shinobi, The (WS)
 
@@ -1501,14 +1501,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `SLG Kyara Idou Sanpuru (World) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/SLG%20Kyara%20Idou%20Sanpuru%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Slipull (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Slipull (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Slipull%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Slipull Lite (WS)
 
@@ -1538,7 +1538,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Star Ochi (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Star%20Ochi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Starlight Waltz (WSC)
 
@@ -1554,7 +1554,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Surround (World) (Proto) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 59](wwgp/entries/2002-059-surround.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Surround%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Taisen Othello Game (WS)
 
@@ -1568,7 +1568,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Taitoru Moji Koudo-hyo (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Taitoru%20Moji%20Koudo-hyo%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Tank Island (WSC)
 
@@ -1621,7 +1621,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Tonde Stone (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Tonde%20Stone%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Trap Trap (WS)
 
@@ -1637,7 +1637,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Triangle (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 22](wwgp/entries/2001-022-triangle.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Triangle%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Truchet (WS)
 
@@ -1651,14 +1651,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Tsubo Game (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Tsubo%20Game%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Tsunahiki (WS)
 
 - System: WonderSwan
 - No-Intro dump:
   - `Tsunahiki (World) (Demo) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Tsunahiki%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Tumble (WS)
 
@@ -1727,7 +1727,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Wave Q (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 80](wwgp/entries/2002-080-wave-q.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Wave%20Q%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Wave R (WS)
 
@@ -1736,7 +1736,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
   - `Wave R (World) (v1.0) (WonderWitch) (WWGP2003) (Unl)`
   - `Wave R (World) (v1.1) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 63](wwgp/entries/2003-063-wave-r.md)
-- English patch: not released yet
+- English patch: [EN v0.9 (v1.0 dump)](patches/Wave%20R%20(v1.0)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.1 dump)](patches/Wave%20R%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Well-being (WSC)
 
@@ -1760,7 +1760,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Witches! (World) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 63](wwgp/entries/2002-063-witches.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Witches!%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### With a Dory (WS)
 
@@ -1785,7 +1785,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
   - `Wonder Recorder (World) (Ja) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
   - `Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 114](wwgp/entries/2001-114-wonder-recorder.md)
-- English patch: not released yet
+- English patch: [EN v0.9 (v1.00 dump)](patches/Wonder%20Recorder%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.01 dump)](patches/Wonder%20Recorder%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Wonder Su-Zi- (WS)
 
@@ -1816,7 +1816,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Yopparau Game for WonderWitch (World) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Yopparau%20Game%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Yuuki Paint (WSC)
 
@@ -1825,4 +1825,4 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
   - `Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) (Unl)`
   - `Yuuki Paint (World) (v1.20) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 98](wwgp/entries/2001-098-yuuki-paint.md)
-- English patch: not released yet
+- English patch: [EN v0.9 (v1.01 dump)](patches/Yuuki%20Paint%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.20 dump)](patches/Yuuki%20Paint%20(v1.20)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
