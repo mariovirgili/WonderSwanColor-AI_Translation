@@ -8,6 +8,14 @@ Runark Machida · Action RPG
 
 *Games · 26 FX · 1 IL · 12 FR*
 
+## English patch
+
+![Darkhero Figment 2, English patch](img/Darkhero-Figment-2-World-Ja-WonderWitch-Unl.png)
+
+- [Darkhero Figment 2 (WonderWitch) (EN v0.9).bps](../../patches/Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [DHF2.lzh](http://wwgp.qute.co.jp/2002/entry/00043/DHF2.lzh) — Original package · 382.9 KiB

@@ -8,6 +8,14 @@ Ennui · Character raising
 
 *Games · WonderSwan Color · 23 FX*
 
+## English patch
+
+![House Keeper - 1.5 Generation, English patch](img/House-Keeper-1-5-Generation-World-Ja-Proto-WonderWitch-Unl.png)
+
+- [House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).bps](../../patches/House%20Keeper%20-%201.5%20Generation%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [hk15g.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00056/hk15g.lzh) — Original package · 265.1 KiB

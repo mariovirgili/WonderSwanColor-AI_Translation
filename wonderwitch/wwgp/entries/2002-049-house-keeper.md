@@ -8,6 +8,14 @@ Ennui · Character raising
 
 *Games · 3 FX*
 
+## English patch
+
+![House Keeper, English patch](img/House-Keeper-World-Ja-WonderWitch-Unl.png)
+
+- [House Keeper (WonderWitch) (EN v0.9).bps](../../patches/House%20Keeper%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `House Keeper (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [hk.lzh](http://wwgp.qute.co.jp/2002/entry/00049/hk.lzh) — Original package · 144.3 KiB

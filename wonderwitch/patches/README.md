@@ -110,6 +110,16 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Shokaku 80186 | WonderSwan Color | [`Shokaku 80186 (WonderWitch) (EN v0.9).bps`](Shokaku%2080186%20(WonderWitch)%20(EN%20v0.9).bps) | `Shokaku 80186 (World) (WonderWitch) (Unl).wsc` (E58EF5CB) | E1CB49A7 |
 | Wago | WonderSwan | [`Wago (WonderWitch) (EN v0.9).bps`](Wago%20(WonderWitch)%20(EN%20v0.9).bps) | `Wago (World) (Ja) (WonderWitch) (Unl).ws` (CB4C5BD1) | 69CC145F |
 | With a Dory | WonderSwan | [`With a Dory (WonderWitch) (EN v0.9).bps`](With%20a%20Dory%20(WonderWitch)%20(EN%20v0.9).bps) | `With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws` (8B8CA6EF) | 302E5D3A |
+| House Keeper | WonderSwan Color | [`House Keeper (WonderWitch) (EN v0.9).bps`](House%20Keeper%20(WonderWitch)%20(EN%20v0.9).bps) | `House Keeper (World) (Ja) (WonderWitch) (Unl).wsc` (73AE8016) | 4A8BB44F |
+| House Keeper - 1.5 Generation | WonderSwan Color | [`House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).bps`](House%20Keeper%20-%201.5%20Generation%20(WonderWitch)%20(EN%20v0.9).bps) | `House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc` (8393480D) | D8480D5A |
+| Saint Dagrat Monogatari | WonderSwan | [`Saint Dagrat Monogatari (WonderWitch) (EN v0.9).bps`](Saint%20Dagrat%20Monogatari%20(WonderWitch)%20(EN%20v0.9).bps) | `Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws` (95C903A8) | 1A779AB1 |
+| Dolls | WonderSwan | [`Dolls (WonderWitch) (EN v0.9).bps`](Dolls%20(WonderWitch)%20(EN%20v0.9).bps) | `Dolls (World) (Ja) (WonderWitch) (Unl).ws` (C3E6DEFE) | 3D7EEF05 |
+| Darkhero Figment 2 | WonderSwan Color | [`Darkhero Figment 2 (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc` (3951D2D0) | D52DD43F |
+| Darkhero Figment - Doris Edition | WonderSwan Color | [`Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%20-%20Doris%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc` (B518B51C) | 737F487B |
+| Darkhero Figment - Calibur Edition | WonderSwan Color | [`Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%20-%20Calibur%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc` (1E2B5421) | 800B2652 |
+| Es=Loss Zero Side | WonderSwan Color | [`Es=Loss Zero Side (WonderWitch) (EN v0.9).bps`](Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) | `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc` (2B2835B3) | 9BE5FBBB |
+| BOM Danna | WonderSwan Color | [`BOM Danna (WonderWitch) (EN v0.9).bps`](BOM%20Danna%20(WonderWitch)%20(EN%20v0.9).bps) | `BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc` (930D66AA) | E8E75420 |
+| Illusion Garden | WonderSwan Color | [`Illusion Garden (WonderWitch) (EN v0.9).bps`](Illusion%20Garden%20(WonderWitch)%20(EN%20v0.9).bps) | `Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc` (1FBD22DD) | A5BCE014 |
 
 ## How to patch
 
@@ -221,6 +231,16 @@ With Floating IPS, beat or ROM Patcher JS. On the command line:
     flips --apply "Shokaku 80186 (WonderWitch) (EN v0.9).bps" "Shokaku 80186 (World) (WonderWitch) (Unl).wsc" "Shokaku 80186 (WonderWitch) (EN v0.9).wsc"
     flips --apply "Wago (WonderWitch) (EN v0.9).bps" "Wago (World) (Ja) (WonderWitch) (Unl).ws" "Wago (WonderWitch) (EN v0.9).ws"
     flips --apply "With a Dory (WonderWitch) (EN v0.9).bps" "With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws" "With a Dory (WonderWitch) (EN v0.9).ws"
+    flips --apply "House Keeper (WonderWitch) (EN v0.9).bps" "House Keeper (World) (Ja) (WonderWitch) (Unl).wsc" "House Keeper (WonderWitch) (EN v0.9).wsc"
+    flips --apply "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).bps" "House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc" "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Saint Dagrat Monogatari (WonderWitch) (EN v0.9).bps" "Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws" "Saint Dagrat Monogatari (WonderWitch) (EN v0.9).ws"
+    flips --apply "Dolls (WonderWitch) (EN v0.9).bps" "Dolls (World) (Ja) (WonderWitch) (Unl).ws" "Dolls (WonderWitch) (EN v0.9).ws"
+    flips --apply "Darkhero Figment 2 (WonderWitch) (EN v0.9).bps" "Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc" "Darkhero Figment 2 (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9).bps" "Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc" "Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9).bps" "Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc" "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Es=Loss Zero Side (WonderWitch) (EN v0.9).bps" "Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc" "Es=Loss Zero Side (WonderWitch) (EN v0.9).wsc"
+    flips --apply "BOM Danna (WonderWitch) (EN v0.9).bps" "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc" "BOM Danna (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Illusion Garden (WonderWitch) (EN v0.9).bps" "Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc" "Illusion Garden (WonderWitch) (EN v0.9).wsc"
 
 You must provide your own copy of the original Japanese game to apply it.
 
@@ -329,6 +349,16 @@ You can also try the patched games in the browser with the web emulator: https:/
 - **Shokaku 80186**, a shooter that is already in English in its NIPPON/USA/EUROPE modes: the Color-only warning, the sound messages, the sound-test tune names, the staff roll and the ending messages.
 - **Wago**, a kana input test program: the title and the button help (the input itself stays Japanese kana by design).
 - **With a Dory**, a dungeon RPG prototype: the intro, the menus, the shop, house and sign text, the dungeon and battle messages, the items, skills, classes and party names.
+- **House Keeper**, a life-sim about a young man and his live-in robot maid: the whole event script (story, dialogue, choices), the schedule menus, the status sidebar, the shop and the messages.
+- **House Keeper - 1.5 Generation**, the prototype sequel of House Keeper: the whole event script, the schedule menus, the status sidebar, the shop and the messages.
+- **Saint Dagrat Monogatari**, a text RPG: the whole story and both endings, every room description, all dialogue and talk choices, the tutorials and help pages, the menus, battles, items and status screens.
+- **Dolls**, an RPG about four living dolls: the full story script, the title, the day counter, battle menus and spells, battle and event messages and the townspeople.
+- **Darkhero Figment 2**, an action game: all the story scripts (intro demos, profiles, round intros, dialogue boxes and battle balloons, episode screens, the ending and credits) plus the battle HUD, moves, names and messages.
+- **Darkhero Figment - Doris Edition**, an action game: the intro and phone call, all story cutscenes, boss and in-game balloons, the game-over line and the title subtitle.
+- **Darkhero Figment - Calibur Edition**, an action game: the prologue, the intro and phone call, all story cutscenes, boss and in-game balloons, the game-over line, the title subtitle and the ending.
+- **Es=Loss Zero Side**, an action game: the whole story script (narration, dialogue, balloons, attack captions, help screens, boss cards, the ending and staff credits), the prologue and the episode labels.
+- **BOM Danna**, a bomb-digging action game: the title and pause menus, all in-game messages, the status bar, the cafe shop, the boss warnings and profiles, the game-over and ranking screens and the whole How to Play section.
+- **Illusion Garden**, a painting adventure: the intro, all dialogue and story scenes, the menus, shops, cafe, the Art Square selling flow, the item and status screens, room names and messages.
 
 ## Dumps that need no patch
 
@@ -374,6 +404,8 @@ The translations were checked in an emulator (Beetle WonderSwan) by playing each
 
 The `tools` folder has the scripts: `strs.py` lists the Shift-JIS strings of a dump, `tr.py` holds the English for each string offset, and `apply.py` writes them into your own copy of a dump.
 
+Some games keep their story in text files inside the ROM file system (House Keeper, Saint Dagrat Monogatari, Dolls, Darkhero Figment 2, Es=Loss Zero Side). Claude translated those script files too, keeping every script command, and moved the files that grew into free space of the dump, updating the file system entry. Where a game's text routine draws only full-width characters, the English uses full-width letters.
+
 ## Known issues
 
 - Omiyage o Kaou!: the arrival and purchase screens and the ending were not reached in testing; their messages were kept within the original width.
@@ -406,3 +438,13 @@ The `tools` folder has the scripts: `strs.py` lists the Shift-JIS strings of a d
 - Pastel Fantasy Deluxe: the title logo is graphics and stays Japanese.
 - Shokaku 80186: the optional NIPPON CHILD kana mode stays Japanese (custom glyphs); the staff roll and the ending were not reached in testing.
 - With a Dory: the battle, level-up and shop purchase screens were not reached in testing.
+- House Keeper: the dialogue box font has only fullwidth glyphs, so the English uses fullwidth letters; weekdays are single letters (M T W T F S S); some late events were checked only with a test build, not in normal play.
+- House Keeper - 1.5 Generation: same as House Keeper; two lines that the original script gives to the wrong speaker were fixed.
+- Saint Dagrat Monogatari: name entry still uses the original katakana table; chapters 1-4, the endings and the battle screen were checked only by width, not in play.
+- Dolls: the later story, events and battles were not reached in testing (one emulator); the day screen reads "1 day"; spell menus use 5-letter short names.
+- Darkhero Figment 2: the large episode slogans and some opening/ending graphics stay Japanese; later episodes were checked by loading their scenes into episode 1; the pause and level-up screens were not reached.
+- Darkhero Figment - Doris Edition: lines are short because each line has a fixed tile block.
+- Darkhero Figment - Calibur Edition: lines are short because each line has a fixed tile block; some late Estimator screens were checked only by a layout simulation.
+- Es=Loss Zero Side: the story font has no ASCII, so the English uses fullwidth letters; the intro banner and logo are graphics; later scenes were checked by loading them into the first scene; the patch also fixes a font path so the text keeps drawing correctly in emulators.
+- BOM Danna: the bonus stage and a few rare messages were not reached in testing.
+- Illusion Garden: the ending scene and a few buyers were not reached in testing; the intro lines that the original draws black on black are made readable.

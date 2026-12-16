@@ -8,6 +8,14 @@ Runark Machida · Fighting action
 
 *Games · WonderSwan Color · 18 FX · 1 IL · 10 FR*
 
+## English patch
+
+![Es=Loss Zero Side, English patch](img/Es-Loss-Zero-Side-World-Ja-WonderWitch-Unl.png)
+
+- [Es=Loss Zero Side (WonderWitch) (EN v0.9).bps](../../patches/Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [EsLossZero.zip](http://wwgp.qute.co.jp/2003/entries/entries/00041/EsLossZero.zip) — Original package · 523.1 KiB

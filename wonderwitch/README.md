@@ -47,7 +47,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Bio Worms](#bio-worms-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Bio%20Worms%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [BloodStorm](#bloodstorm-wsc) | WonderSwan Color | 1 | — |
 | [BNU](#bnu-ws) | WonderSwan | 1 | — |
-| [BOM Danna](#bom-danna-wsc) | WonderSwan Color | 1 | — |
+| [BOM Danna](#bom-danna-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/BOM%20Danna%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Buro](#buro-ws) | WonderSwan | 1 | — |
 | [Bury](#bury-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Bury%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [C-Man](#c-man-ws) | WonderSwan | 1 | — |
@@ -65,9 +65,9 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Course Out 2](#course-out-2-wsc) | WonderSwan Color | 1 | — |
 | [Course Out 3](#course-out-3-wsc) | WonderSwan Color | 1 | — |
 | [Dai Meikyuu](#dai-meikyuu-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Dai%20Meikyuu%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Darkhero Figment - Calibur Edition](#darkhero-figment---calibur-edition-wsc) | WonderSwan Color | 1 | — |
-| [Darkhero Figment - Doris Edition](#darkhero-figment---doris-edition-wsc) | WonderSwan Color | 1 | — |
-| [Darkhero Figment 2](#darkhero-figment-2-wsc) | WonderSwan Color | 1 | — |
+| [Darkhero Figment - Calibur Edition](#darkhero-figment---calibur-edition-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Darkhero%20Figment%20-%20Calibur%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Darkhero Figment - Doris Edition](#darkhero-figment---doris-edition-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Darkhero%20Figment%20-%20Doris%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [Darkhero Figment 2](#darkhero-figment-2-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Dash Straight](#dash-straight-ws) | WonderSwan | 1 | [EN v0.9](patches/Dash%20Straight%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Datchuchu](#datchuchu-ws) | WonderSwan | 1 | [EN v0.9](patches/Datchuchu%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Denkou Keijiki](#denkou-keijiki-ws) | WonderSwan | 1 | [EN v0.9](patches/Denkou%20Keijiki%20(WonderWitch)%20(EN%20v0.9).bps) |
@@ -75,11 +75,11 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Dicing Knight](#dicing-knight-wsc) | WonderSwan Color | 1 | not needed |
 | [DicingKnight Legion](#dicingknight-legion-wsc) | WonderSwan Color | 1 | not needed |
 | [Disc Upper](#disc-upper-ws) | WonderSwan | 1 | [EN v0.9](patches/Disc%20Upper%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Dolls](#dolls-ws) | WonderSwan | 1 | — |
+| [Dolls](#dolls-ws) | WonderSwan | 1 | [EN v0.9](patches/Dolls%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Doukutsu Tantei Oke](#doukutsu-tantei-oke-ws) | WonderSwan | 1 | [EN v0.9](patches/Doukutsu%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Doukyuu Tantei Oke Solo](#doukyuu-tantei-oke-solo-wsc) | WonderSwan Color | 1 | — |
 | [EF-Cribbage](#ef-cribbage-ws) | WonderSwan | 1 | [EN v0.9 (v0.28 dump)](patches/EF-Cribbage%20(v0.28)%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Es=Loss Zero Side](#esloss-zero-side-wsc) | WonderSwan Color | 1 | — |
+| [Es=Loss Zero Side](#esloss-zero-side-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Evil Dragon](#evil-dragon-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Evil%20Dragon%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Features](#features-ws) | WonderSwan | 1 | — |
 | [Features](#features-wsc) | WonderSwan Color | 1 | — |
@@ -99,11 +99,11 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Hirotte, Yokete!!](#hirotte-yokete-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Hirotte,%20Yokete!!%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Hito](#hito-ws) | WonderSwan | 1 | — |
 | [Hoippuru for WonderSwan](#hoippuru-for-wonderswan-wsc) | WonderSwan Color | 2 | [EN v0.9](patches/Hoippuru%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [House Keeper](#house-keeper-wsc) | WonderSwan Color | 1 | — |
-| [House Keeper - 1.5 Generation](#house-keeper---15-generation-wsc) | WonderSwan Color | 1 | — |
+| [House Keeper](#house-keeper-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/House%20Keeper%20(WonderWitch)%20(EN%20v0.9).bps) |
+| [House Keeper - 1.5 Generation](#house-keeper---15-generation-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/House%20Keeper%20-%201.5%20Generation%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Hurry Up!](#hurry-up-wsc) | WonderSwan Color | 1 | — |
 | [Ice Cream Shop](#ice-cream-shop-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Ice%20Cream%20Shop%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Illusion Garden](#illusion-garden-wsc) | WonderSwan Color | 1 | — |
+| [Illusion Garden](#illusion-garden-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Illusion%20Garden%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Inu Renda](#inu-renda-ws) | WonderSwan | 1 | [EN v0.9](patches/Inu%20Renda%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Inu Renda 2](#inu-renda-2-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Inu%20Renda%202%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Invader DX & Boss DX](#invader-dx--boss-dx-ws) | WonderSwan | 1 | [EN v0.9](patches/Invader%20DX%20%26%20Boss%20DX%20(WonderWitch)%20(EN%20v0.9).bps) |
@@ -182,7 +182,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [ReSiA System](#resia-system-ws) | WonderSwan | 1 | — |
 | [Reversi](#reversi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Reversi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Rhythmin](#rhythmin-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Rhythmin%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Saint Dagrat Monogatari](#saint-dagrat-monogatari-ws) | WonderSwan | 1 | — |
+| [Saint Dagrat Monogatari](#saint-dagrat-monogatari-ws) | WonderSwan | 1 | [EN v0.9](patches/Saint%20Dagrat%20Monogatari%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Samegame for WSC](#samegame-for-wsc-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Samoner](#samoner-wsc) | WonderSwan Color | 1 | — |
 | [Saorin Puzzle](#saorin-puzzle-wsc) | WonderSwan Color | 1 | — |
@@ -403,7 +403,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `BOM Danna (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/BOM%20Danna%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Buro (WS)
 
@@ -540,14 +540,14 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Darkhero%20Figment%20-%20Calibur%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Darkhero Figment - Doris Edition (WSC)
 
 - System: WonderSwan Color
 - No-Intro dump:
   - `Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Darkhero%20Figment%20-%20Doris%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Darkhero Figment 2 (WSC)
 
@@ -555,7 +555,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 43](wwgp/entries/2002-043-darkhero-figment2.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Dash Straight (WS)
 
@@ -617,7 +617,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Dolls (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 27](wwgp/entries/2002-027-dolls.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Dolls%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Doukutsu Tantei Oke (WS)
 
@@ -646,7 +646,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 41](wwgp/entries/2003-041-es-loss-zero-side.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Evil Dragon (WSC)
 
@@ -796,7 +796,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `House Keeper (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 49](wwgp/entries/2002-049-house-keeper.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/House%20Keeper%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### House Keeper - 1.5 Generation (WSC)
 
@@ -804,7 +804,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 56](wwgp/entries/2003-056-house-keeper-1-5-generation.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/House%20Keeper%20-%201.5%20Generation%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Hurry Up! (WSC)
 
@@ -827,7 +827,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Illusion Garden (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2003 No. 9](wwgp/entries/2003-009-illusion-garden.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Illusion%20Garden%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Inu Renda (WS)
 
@@ -1422,7 +1422,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Saint%20Dagrat%20Monogatari%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Samegame for WSC (WSC)
 

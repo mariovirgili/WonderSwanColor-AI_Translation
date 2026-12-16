@@ -8,6 +8,14 @@ TOMOHIRO · ADV RPG
 
 *Games · WonderSwan Color · 1 FX · 1 IL · 36 FR*
 
+## English patch
+
+![Illusion Garden, English patch](img/Illusion-Garden-World-Ja-WonderWitch-Unl.png)
+
+- [Illusion Garden (WonderWitch) (EN v0.9).bps](../../patches/Illusion%20Garden%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [IllusionGarden.zip](http://wwgp.qute.co.jp/2003/entries/entries/00009/IllusionGarden.zip) — Original package · 163.0 KiB
