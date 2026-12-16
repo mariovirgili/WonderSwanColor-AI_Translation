@@ -8,6 +8,14 @@ Kensuke Mamizu
 
 *Open · 4 FX*
 
+## English patch
+
+![Pastel Fantasy Deluxe, English patch](img/Pastel-Fantasy-Deluxe-World-WonderWitch-Unl.png)
+
+- [Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps](../../patches/Pastel%20Fantasy%20Deluxe%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Pastel Fantasy Deluxe (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pfwwdx.lzh](http://wwgp.qute.co.jp/2001/entry/00138/pfwwdx.lzh) — Original package · 31.6 KiB

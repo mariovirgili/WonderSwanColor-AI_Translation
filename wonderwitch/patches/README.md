@@ -88,6 +88,28 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Reversi | WonderSwan Color | [`Reversi (WonderWitch) (EN v0.9).bps`](Reversi%20(WonderWitch)%20(EN%20v0.9).bps) | `Reversi (World) (Ja) (WonderWitch) (Unl).wsc` (525E367B) | 3296ACEB |
 | Taisen Othello Game | WonderSwan | [`Taisen Othello Game (WonderWitch) (EN v0.9).bps`](Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) | `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws` (18597D3C) | DF9FCB3B |
 | War Cup | WonderSwan Color | [`War Cup (WonderWitch) (EN v0.9).bps`](War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) | `War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc` (BD2A1D58) | 59127E0A |
+| 4 Koma TV | WonderSwan Color | [`4 Koma TV (WonderWitch) (EN v0.9).bps`](4%20Koma%20TV%20(WonderWitch)%20(EN%20v0.9).bps) | `4 Koma TV (World) (Ja) (WonderWitch) (Unl).wsc` (B0A64ACE) | 8084E95C |
+| 7 Days Left | WonderSwan | [`7 Days Left (v1.00) (WonderWitch) (EN v0.9).bps`](7%20Days%20Left%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps) | `7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) (Unl).ws` (ABD2BD16) | EBE7826C |
+| 7 Days Left | WonderSwan | [`7 Days Left (v1.01) (WonderWitch) (EN v0.9).bps`](7%20Days%20Left%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) | `7 Days Left (World) (Ja) (v1.01) (WonderWitch) (Unl).ws` (553B1D62) | 150E2218 |
+| Beem | WonderSwan | [`Beem (WonderWitch) (EN v0.9).bps`](Beem%20(WonderWitch)%20(EN%20v0.9).bps) | `Beem (World) (Demo) (WonderWitch) (Unl).ws` (038D2CDB) | A015AEDC |
+| CNLink | WonderSwan Color | [`CNLink (WonderWitch) (EN v0.9).bps`](CNLink%20(WonderWitch)%20(EN%20v0.9).bps) | `CNLink (World) (Ja) (WonderWitch) (Unl).wsc` (B9C79859) | 44E59DB4 |
+| Cardinal Sins - Recycle Edition | WonderSwan Color | [`Cardinal Sins - Recycle Edition (v1.00) (WonderWitch) (EN v0.9).bps`](Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps) | `Cardinal Sins - Recycle Edition (World) (Ja) (v1.00) (WonderWitch) (Aftermarket) (Unl).wsc` (4FE0C856) | 0D1EF45F |
+| Cardinal Sins - Recycle Edition | WonderSwan Color | [`Cardinal Sins - Recycle Edition (v1.01) (WonderWitch) (EN v0.9).bps`](Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) | `Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch) (Aftermarket) (Unl).wsc` (990E0749) | 718F797A |
+| Cardinal Sins - Recycle Edition | WonderSwan Color | [`Cardinal Sins - Recycle Edition (v1.02) (WonderWitch) (EN v0.9).bps`](Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.02)%20(WonderWitch)%20(EN%20v0.9).bps) | `Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl).wsc` (DEAEC59B) | AE4B2BDC |
+| Dai Meikyuu | WonderSwan Color | [`Dai Meikyuu (WonderWitch) (EN v0.9).bps`](Dai%20Meikyuu%20(WonderWitch)%20(EN%20v0.9).bps) | `Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc` (A8B42C3A) | 2705D992 |
+| Dash Straight | WonderSwan | [`Dash Straight (WonderWitch) (EN v0.9).bps`](Dash%20Straight%20(WonderWitch)%20(EN%20v0.9).bps) | `Dash Straight (World) (Ja) (WonderWitch) (Unl).ws` (12CEFB60) | F7709DE0 |
+| EF-Cribbage | WonderSwan | [`EF-Cribbage (v0.28) (WonderWitch) (EN v0.9).bps`](EF-Cribbage%20(v0.28)%20(WonderWitch)%20(EN%20v0.9).bps) | `EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws` (A1722E79) | 720273F8 |
+| Invader DX & Boss DX | WonderSwan | [`Invader DX & Boss DX (WonderWitch) (EN v0.9).bps`](Invader%20DX%20%26%20Boss%20DX%20(WonderWitch)%20(EN%20v0.9).bps) | `Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws` (106CBD97) | 296C91A8 |
+| Kirin Editor + Kuro Pad | WonderSwan | [`Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).bps`](Kirin%20Editor%20%2B%20Kuro%20Pad%20(WonderWitch)%20(EN%20v0.9).bps) | `Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws` (0B006D79) | BF2A7CDA |
+| Kiss Communication | WonderSwan | [`Kiss Communication (WonderWitch) (EN v0.9).bps`](Kiss%20Communication%20(WonderWitch)%20(EN%20v0.9).bps) | `Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws` (ACC09417) | 0D41F41B |
+| One Kiri | WonderSwan | [`One Kiri (WonderWitch) (EN v0.9).bps`](One%20Kiri%20(WonderWitch)%20(EN%20v0.9).bps) | `One Kiri (World) (Ja) (WonderWitch) (Unl).ws` (A2A7AF25) | DA3481B3 |
+| PDA Mini for WonderWitch | WonderSwan | [`PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps`](PDA%20Mini%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws` (E2382A31) | A010C994 |
+| Panzer Battle 3 | WonderSwan | [`Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9).bps`](Panzer%20Battle%203%20(v3.00)%20(WonderWitch)%20(EN%20v0.9).bps) | `Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws` (CE510135) | A6DBDA4F |
+| Pastel Fantasy Deluxe | WonderSwan Color | [`Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps`](Pastel%20Fantasy%20Deluxe%20(WonderWitch)%20(EN%20v0.9).bps) | `Pastel Fantasy Deluxe (World) (WonderWitch) (Unl).wsc` (0FCA47C9) | B679F8E6 |
+| Self Produce | WonderSwan Color | [`Self Produce (WonderWitch) (EN v0.9).bps`](Self%20Produce%20(WonderWitch)%20(EN%20v0.9).bps) | `Self Produce (World) (Proto) (WonderWitch) (Unl).wsc` (F1F0A499) | A554DD99 |
+| Shokaku 80186 | WonderSwan Color | [`Shokaku 80186 (WonderWitch) (EN v0.9).bps`](Shokaku%2080186%20(WonderWitch)%20(EN%20v0.9).bps) | `Shokaku 80186 (World) (WonderWitch) (Unl).wsc` (E58EF5CB) | E1CB49A7 |
+| Wago | WonderSwan | [`Wago (WonderWitch) (EN v0.9).bps`](Wago%20(WonderWitch)%20(EN%20v0.9).bps) | `Wago (World) (Ja) (WonderWitch) (Unl).ws` (CB4C5BD1) | 69CC145F |
+| With a Dory | WonderSwan | [`With a Dory (WonderWitch) (EN v0.9).bps`](With%20a%20Dory%20(WonderWitch)%20(EN%20v0.9).bps) | `With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws` (8B8CA6EF) | 302E5D3A |
 
 ## How to patch
 
@@ -177,6 +199,28 @@ With Floating IPS, beat or ROM Patcher JS. On the command line:
     flips --apply "Reversi (WonderWitch) (EN v0.9).bps" "Reversi (World) (Ja) (WonderWitch) (Unl).wsc" "Reversi (WonderWitch) (EN v0.9).wsc"
     flips --apply "Taisen Othello Game (WonderWitch) (EN v0.9).bps" "Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws" "Taisen Othello Game (WonderWitch) (EN v0.9).ws"
     flips --apply "War Cup (WonderWitch) (EN v0.9).bps" "War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc" "War Cup (WonderWitch) (EN v0.9).wsc"
+    flips --apply "4 Koma TV (WonderWitch) (EN v0.9).bps" "4 Koma TV (World) (Ja) (WonderWitch) (Unl).wsc" "4 Koma TV (WonderWitch) (EN v0.9).wsc"
+    flips --apply "7 Days Left (v1.00) (WonderWitch) (EN v0.9).bps" "7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) (Unl).ws" "7 Days Left (v1.00) (WonderWitch) (EN v0.9).ws"
+    flips --apply "7 Days Left (v1.01) (WonderWitch) (EN v0.9).bps" "7 Days Left (World) (Ja) (v1.01) (WonderWitch) (Unl).ws" "7 Days Left (v1.01) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Beem (WonderWitch) (EN v0.9).bps" "Beem (World) (Demo) (WonderWitch) (Unl).ws" "Beem (WonderWitch) (EN v0.9).ws"
+    flips --apply "CNLink (WonderWitch) (EN v0.9).bps" "CNLink (World) (Ja) (WonderWitch) (Unl).wsc" "CNLink (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Cardinal Sins - Recycle Edition (v1.00) (WonderWitch) (EN v0.9).bps" "Cardinal Sins - Recycle Edition (World) (Ja) (v1.00) (WonderWitch) (Aftermarket) (Unl).wsc" "Cardinal Sins - Recycle Edition (v1.00) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Cardinal Sins - Recycle Edition (v1.01) (WonderWitch) (EN v0.9).bps" "Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch) (Aftermarket) (Unl).wsc" "Cardinal Sins - Recycle Edition (v1.01) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Cardinal Sins - Recycle Edition (v1.02) (WonderWitch) (EN v0.9).bps" "Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl).wsc" "Cardinal Sins - Recycle Edition (v1.02) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Dai Meikyuu (WonderWitch) (EN v0.9).bps" "Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc" "Dai Meikyuu (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Dash Straight (WonderWitch) (EN v0.9).bps" "Dash Straight (World) (Ja) (WonderWitch) (Unl).ws" "Dash Straight (WonderWitch) (EN v0.9).ws"
+    flips --apply "EF-Cribbage (v0.28) (WonderWitch) (EN v0.9).bps" "EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws" "EF-Cribbage (v0.28) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Invader DX & Boss DX (WonderWitch) (EN v0.9).bps" "Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws" "Invader DX & Boss DX (WonderWitch) (EN v0.9).ws"
+    flips --apply "Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).bps" "Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws" "Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).ws"
+    flips --apply "Kiss Communication (WonderWitch) (EN v0.9).bps" "Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws" "Kiss Communication (WonderWitch) (EN v0.9).ws"
+    flips --apply "One Kiri (WonderWitch) (EN v0.9).bps" "One Kiri (World) (Ja) (WonderWitch) (Unl).ws" "One Kiri (WonderWitch) (EN v0.9).ws"
+    flips --apply "PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps" "PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws" "PDA Mini for WonderWitch (WonderWitch) (EN v0.9).ws"
+    flips --apply "Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9).bps" "Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws" "Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps" "Pastel Fantasy Deluxe (World) (WonderWitch) (Unl).wsc" "Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Self Produce (WonderWitch) (EN v0.9).bps" "Self Produce (World) (Proto) (WonderWitch) (Unl).wsc" "Self Produce (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Shokaku 80186 (WonderWitch) (EN v0.9).bps" "Shokaku 80186 (World) (WonderWitch) (Unl).wsc" "Shokaku 80186 (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Wago (WonderWitch) (EN v0.9).bps" "Wago (World) (Ja) (WonderWitch) (Unl).ws" "Wago (WonderWitch) (EN v0.9).ws"
+    flips --apply "With a Dory (WonderWitch) (EN v0.9).bps" "With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws" "With a Dory (WonderWitch) (EN v0.9).ws"
 
 You must provide your own copy of the original Japanese game to apply it.
 
@@ -266,6 +310,25 @@ You can also try the patched games in the browser with the web emulator: https:/
 - **Reversi**, Reversi against the computer or over the link cable: the menu, the results and the link error messages.
 - **Taisen Othello Game**, a link-cable Othello: the side panel, the score line and all the prompts.
 - **War Cup**, a soccer game prototype: the menus, the league tables and the link and file messages.
+- **4 Koma TV**, a branching four-panel "TV show": all the narration lines.
+- **7 Days Left**, a seven-day RPG: the intro and ending story, all the town, shop, dojo, magic lab, inn and bar menus, the NPC talk, the signs, the battles, the item, spell, skill and monster names, the status screens and the save prompts.
+- **Beem**, an action demo: the story text, the controls and the credit.
+- **CNLink**, a color-matching puzzle: the start prompt, the results screen and the messages.
+- **Cardinal Sins - Recycle Edition**, a vertical shooter: the system messages (the game screens are already in English).
+- **Dai Meikyuu**, a first-person dungeon crawler: the title, the intro story, all the dialogue and messages, the items and the credits.
+- **Dash Straight**, a car racing and management game: the title menu, the race, file and garage menus, the prompts, the shop and parts messages and the errors.
+- **EF-Cribbage**, Cribbage against the computer (played vertically): the menu, the scoring calls, the prompts and the records screens.
+- **Invader DX & Boss DX**, a shooter pair: the in-game counters, the staff credits and the stage-clear messages.
+- **Kirin Editor + Kuro Pad**, a text editor and pad: the kana keyboard help, the settings windows and the messages (typing stays Japanese by design).
+- **Kiss Communication**, a rhythm game for one or two players: the menu, the options, the help pages and the results with advice.
+- **One Kiri**, a reflex duel: the title logo text, the clock line, the instructions and the result and play-again prompts.
+- **PDA Mini for WonderWitch**, a tiny PDA (notepad, calendar, clock): the menus, the date format and the settings.
+- **Panzer Battle 3**, a WWII tank card battle: the commands, the unit names, the events, the prompts and the result window.
+- **Pastel Fantasy Deluxe**, a sliding puzzle: the file selection window, the puzzle set names and the messages.
+- **Self Produce**, a vertical shooter prototype: the system message (the game screens are already in English).
+- **Shokaku 80186**, a shooter that is already in English in its NIPPON/USA/EUROPE modes: the Color-only warning, the sound messages, the sound-test tune names, the staff roll and the ending messages.
+- **Wago**, a kana input test program: the title and the button help (the input itself stays Japanese kana by design).
+- **With a Dory**, a dungeon RPG prototype: the intro, the menus, the shop, house and sign text, the dungeon and battle messages, the items, skills, classes and party names.
 
 ## Dumps that need no patch
 
@@ -295,6 +358,13 @@ These No-Intro dumps were checked in an emulator and have no Japanese text to tr
 - `Dicing Knight (World) (WonderWitch) (Unl)`
 
 Witch Typing (`Witch Typing (World) (Ja) (WonderWitch) (Unl)`) is not translated either: it is a Japanese typing game, and typing the kana is the game itself.
+- `DicingKnight Legion (World) (v2.1) (Demo) (WonderWitch) (Unl)`
+
+The kana input programs below show Japanese kana on purpose (the kana are what you type), so they have nothing to translate either:
+
+- `Kanain (World) (Ja) (WonderWitch) (Unl)`
+- `LNPUT (World) (Ja) (WonderWitch) (Unl)`
+- `Gachagacha Nyouryoku (World) (Ja) (WonderWitch) (Unl)`
 
 ## How it was made
 
@@ -324,3 +394,15 @@ The `tools` folder has the scripts: `strs.py` lists the Shift-JIS strings of a d
 - Taisen Othello Game: the game needs two linked consoles; only the waiting screen was reached in testing.
 - War Cup: the league tables and the link match were not reached in testing.
 - Link-cable games were tested with a single emulator: two-player screens were not reached.
+- 4 Koma TV: the signs in the pictures (station names, etc.) are graphics and stay Japanese.
+- 7 Days Left: space is very tight, so many names are abbreviated (titles are 2 letters, times of day are Mo/Nn/Ev/Nt/Md/Dn); the ending and score screens were checked only by width, not on screen; very long player names can push some battle lines past the screen edge.
+- Dai Meikyuu: the later floors were not reached in testing.
+- Dash Straight: the fuel, tire and distance input screens were not reached in testing.
+- EF-Cribbage: some records screens were not reached in testing.
+- Invader DX & Boss DX: the logos are graphics; the credits and clear screens were not reached in testing.
+- Kiss Communication: the two-player mode was not reached in testing.
+- One Kiri: two result lines were not seen on screen (the timing depends on the clock).
+- PDA Mini for WonderWitch: the kanji input mode labels stay Japanese; most menus were checked only in the data, not on screen.
+- Pastel Fantasy Deluxe: the title logo is graphics and stays Japanese.
+- Shokaku 80186: the optional NIPPON CHILD kana mode stays Japanese (custom glyphs); the staff roll and the ending were not reached in testing.
+- With a Dory: the battle, level-up and shop purchase screens were not reached in testing.

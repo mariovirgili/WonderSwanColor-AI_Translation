@@ -8,6 +8,14 @@ Kuniharu Ogura
 
 *Open · 3 FX*
 
+## English patch
+
+![Dash Straight, English patch](img/Dash-Straight-World-Ja-WonderWitch-Unl.png)
+
+- [Dash Straight (WonderWitch) (EN v0.9).bps](../../patches/Dash%20Straight%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Dash Straight (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [DashS.LZH](http://wwgp.qute.co.jp/2001/entry/00025/DashS.LZH) — Original package · 53.2 KiB

@@ -8,6 +8,14 @@ Smaug, Bato and Nofu
 
 *Open · 1 FX*
 
+## English patch
+
+![With a Dory, English patch](img/With-a-Dory-World-Ja-Proto-WonderWitch-Unl.png)
+
+- [With a Dory (WonderWitch) (EN v0.9).bps](../../patches/With%20a%20Dory%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [wad00.zip](http://wwgp.qute.co.jp/2001/entry/00132/wad00.zip) — Original package · 48.1 KiB

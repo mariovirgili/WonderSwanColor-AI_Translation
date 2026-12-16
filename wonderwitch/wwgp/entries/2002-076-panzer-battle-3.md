@@ -8,6 +8,14 @@ koro · Card game
 
 *Games · 1 FX*
 
+## English patch
+
+![Panzer Battle 3 (v3.00), English patch](img/Panzer-Battle-3-World-Ja-v3-00-WonderWitch-Unl.png)
+
+- [Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9).bps](../../patches/Panzer%20Battle%203%20(v3.00)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [panzerb3.zip](http://wwgp.qute.co.jp/2002/entry/00076/panzerb3.zip) — Original package · 15.2 KiB

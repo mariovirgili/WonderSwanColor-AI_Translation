@@ -8,6 +8,14 @@ JEKYLL · Text editor
 
 *Challenge · WonderSwan Color · 1 FX*
 
+## English patch
+
+![Kirin Editor + Kuro Pad, English patch](img/Kirin-Editor-Kuro-Pad-World-Ja-WonderWitch-Unl.png)
+
+- [Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).bps](../../patches/Kirin%20Editor%20%2B%20Kuro%20Pad%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [kirin.zip](http://wwgp.qute.co.jp/2003/entries/entries/00021/kirin.zip) — Original package · 27.7 KiB

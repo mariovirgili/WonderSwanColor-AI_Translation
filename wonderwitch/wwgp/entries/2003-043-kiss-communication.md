@@ -8,6 +8,14 @@ Kiss Communication Production Committee · Romance and communication action game
 
 *Games · WonderSwan · 1 FX*
 
+## English patch
+
+![Kiss Communication, English patch](img/Kiss-Communication-World-Ja-WonderWitch-Unl.png)
+
+- [Kiss Communication (WonderWitch) (EN v0.9).bps](../../patches/Kiss%20Communication%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [Kiss.EXE](http://wwgp.qute.co.jp/2003/entries/entries/00043/Kiss.EXE) — Self-extracting EXE · 113.0 KiB
