@@ -8,6 +8,15 @@ Genjiro Iikawa · Sports simulation with adventure elements
 
 *Games · 1 FX · 12 FR*
 
+
+## English patch
+
+![Pink Passer, English patch](img/Pink-Passer-World-Ja-v0-01-Proto-WonderWitch-Unl.png)
+
+- [Pink Passer (WonderWitch) (EN v0.9).bps](../../patches/Pink%20Passer%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pinkpass.LZH](http://wwgp.qute.co.jp/2002/entry/00041/pinkpass.LZH) — Original package · 307.1 KiB

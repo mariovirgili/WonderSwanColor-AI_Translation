@@ -8,6 +8,15 @@ Hiroaki Nakamura
 
 *Open · 1 FX*
 
+
+## English patch
+
+![GPS TOOL for WonderSwan, English patch](img/GPS-TOOL-for-WonderSwan-World-Ja-WonderWitch-Unl.png)
+
+- [GPS TOOL for WonderSwan (WonderWitch) (EN v0.9).bps](../../patches/GPS%20TOOL%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [gar2ws.ZIP](http://wwgp.qute.co.jp/2001/entry/00054/gar2ws.ZIP) — Original package · 46.5 KiB

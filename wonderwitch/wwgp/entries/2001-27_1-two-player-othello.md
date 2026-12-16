@@ -8,6 +8,14 @@ Katsuhiro Shishido
 
 *Open · 1 FX*
 
+## English patch
+
+![Taisen Othello Game, English patch](img/Taisen-Othello-Game-World-Ja-WonderWitch-Unl.png)
+
+- [Taisen Othello Game (WonderWitch) (EN v0.9).bps](../../patches/Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [othello.EXE](http://wwgp.qute.co.jp/2001/entry/00027.1/othello.EXE) — Self-extracting EXE · 34.0 KiB

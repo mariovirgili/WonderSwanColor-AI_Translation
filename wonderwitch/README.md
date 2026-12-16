@@ -29,7 +29,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [15 Game](#15-game-ws) | WonderSwan | 1 | [EN v0.9](patches/15%20Game%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [15 Puzzle](#15-puzzle-ws) | WonderSwan | 1 | — |
 | [15 Puzzle for WW](#15-puzzle-for-ww-ws) | WonderSwan | 1 | [EN v0.9](patches/15%20Puzzle%20for%20WW%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [3D Othello](#3d-othello-wsc) | WonderSwan Color | 1 | — |
+| [3D Othello](#3d-othello-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/3D%20Othello%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [4 Koma TV](#4-koma-tv-wsc) | WonderSwan Color | 1 | — |
 | [50 Oto Nyouryoku](#50-oto-nyouryoku-ws) | WonderSwan | 1 | [EN v0.9](patches/50%20Oto%20Nyouryoku%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [7 Days Left](#7-days-left-ws) | WonderSwan | 2 | — |
@@ -88,7 +88,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Gachagacha Nyouryoku](#gachagacha-nyouryoku-ws) | WonderSwan | 1 | — |
 | [Gansaku Shuu Watch](#gansaku-shuu-watch-wsc) | WonderSwan Color | 1 | not needed |
 | [GB Yu-Gi-Oh Database](#gb-yu-gi-oh-database-ws) | WonderSwan | 1 | — |
-| [GPS TOOL for WonderSwan](#gps-tool-for-wonderswan-wsc) | WonderSwan Color | 1 | — |
+| [GPS TOOL for WonderSwan](#gps-tool-for-wonderswan-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/GPS%20TOOL%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Guruguru Ringuru](#guruguru-ringuru-wsc) | WonderSwan Color | 1 | not needed |
 | [Hanabi](#hanabi-wsc) | WonderSwan Color | 1 | not needed |
 | [Hashire! Taiboku!](#hashire-taiboku-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Hashire!%20Taiboku!%20(WonderWitch)%20(EN%20v0.9).bps) |
@@ -164,7 +164,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Petit PazzLe](#petit-pazzle-wsc) | WonderSwan Color | 1 | — |
 | [Petit Shooo](#petit-shooo-wsc) | WonderSwan Color | 1 | — |
 | [Ping Pong Spy](#ping-pong-spy-ws) | WonderSwan | 1 | [EN v0.9](patches/Ping%20Pong%20Spy%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Pink Passer](#pink-passer-wsc) | WonderSwan Color | 1 | — |
+| [Pink Passer](#pink-passer-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Pink%20Passer%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Pittari!](#pittari-wsc) | WonderSwan Color | 1 | not needed |
 | [Pladel](#pladel-ws) | WonderSwan | 1 | [EN v0.9](patches/Pladel%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Pladel 2](#pladel-2-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Pladel%202%20(WonderWitch)%20(EN%20v0.9).bps) |
@@ -180,7 +180,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Rect for WonderSwan](#rect-for-wonderswan-wsc) | WonderSwan Color | 1 | — |
 | [Renda Machine](#renda-machine-ws) | WonderSwan | 1 | [EN v0.9](patches/Renda%20Machine%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [ReSiA System](#resia-system-ws) | WonderSwan | 1 | — |
-| [Reversi](#reversi-wsc) | WonderSwan Color | 1 | — |
+| [Reversi](#reversi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Reversi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Rhythmin](#rhythmin-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Rhythmin%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Saint Dagrat Monogatari](#saint-dagrat-monogatari-ws) | WonderSwan | 1 | — |
 | [Samegame for WSC](#samegame-for-wsc-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) |
@@ -201,7 +201,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Star Ochi](#star-ochi-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Star%20Ochi%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Starlight Waltz](#starlight-waltz-wsc) | WonderSwan Color | 1 | — |
 | [Surround](#surround-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/Surround%20(WonderWitch)%20(EN%20v0.9).bps) |
-| [Taisen Othello Game](#taisen-othello-game-ws) | WonderSwan | 1 | — |
+| [Taisen Othello Game](#taisen-othello-game-ws) | WonderSwan | 1 | [EN v0.9](patches/Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Taitoru Moji Koudo-hyo](#taitoru-moji-koudo-hyo-ws) | WonderSwan | 1 | [EN v0.9](patches/Taitoru%20Moji%20Koudo-hyo%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Tank Island](#tank-island-wsc) | WonderSwan Color | 1 | — |
 | [Tank Move Color](#tank-move-color-wsc) | WonderSwan Color | 1 | — |
@@ -222,7 +222,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 | [Virus](#virus-ws) | WonderSwan | 1 | not needed |
 | [vs-shooting](#vs-shooting-ws) | WonderSwan | 1 | — |
 | [Wago](#wago-ws) | WonderSwan | 1 | — |
-| [War Cup](#war-cup-wsc) | WonderSwan Color | 1 | — |
+| [War Cup](#war-cup-wsc) | WonderSwan Color | 1 | [EN v0.9](patches/War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Wave Q](#wave-q-ws) | WonderSwan | 1 | [EN v0.9](patches/Wave%20Q%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Wave R](#wave-r-ws) | WonderSwan | 2 | [EN v0.9 (v1.0 dump)](patches/Wave%20R%20(v1.0)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.1 dump)](patches/Wave%20R%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) |
 | [Well-being](#well-being-wsc) | WonderSwan Color | 1 | not needed |
@@ -267,7 +267,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `3D Othello (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 51](wwgp/entries/2001-051-3d-othello.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/3D%20Othello%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### 4 Koma TV (WSC)
 
@@ -715,7 +715,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 54](wwgp/entries/2001-054-gps-tool-for-wonderswan.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/GPS%20TOOL%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Guruguru Ringuru (WSC)
 
@@ -1282,7 +1282,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2002 No. 41](wwgp/entries/2002-041-pink-passer.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Pink%20Passer%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Pittari! (WSC)
 
@@ -1407,7 +1407,7 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - No-Intro dump:
   - `Reversi (World) (Ja) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 56](wwgp/entries/2001-056-reversi.md)
-- English patch: not released yet
+- English patch: [EN v0.9](patches/Reversi%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Rhythmin (WSC)
 
@@ -1562,7 +1562,8 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan
 - No-Intro dump:
   - `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl)`
-- English patch: not released yet
+- WWGP card: [WWGP 2001 No. 27-1](wwgp/entries/2001-27_1-two-player-othello.md)
+- English patch: [EN v0.9](patches/Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Taitoru Moji Koudo-hyo (WS)
 
@@ -1720,7 +1721,8 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
 - System: WonderSwan Color
 - No-Intro dump:
   - `War Cup (World) (Ja) (Proto) (WonderWitch) (Unl)`
-- English patch: not released yet
+- WWGP card: [WWGP 2003 No. 32](wwgp/entries/2003-032-war-cup-prototype.md)
+- English patch: [EN v0.9](patches/War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
 
 ### Wave Q (WS)
 

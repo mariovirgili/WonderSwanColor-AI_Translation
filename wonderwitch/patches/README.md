@@ -82,6 +82,12 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Wave R | WonderSwan | [`Wave R (v1.0) (WonderWitch) (EN v0.9).bps`](Wave%20R%20(v1.0)%20(WonderWitch)%20(EN%20v0.9).bps) | `Wave R (World) (v1.0) (WonderWitch) (WWGP2003) (Unl).ws` (06F6914E) | 0B57AEA7 |
 | Wave R | WonderSwan | [`Wave R (v1.1) (WonderWitch) (EN v0.9).bps`](Wave%20R%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Wave R (World) (v1.1) (WonderWitch) (Unl).ws` (8902B717) | 10E9966D |
 | Datchuchu | WonderSwan | [`Datchuchu (WonderWitch) (EN v0.9).bps`](Datchuchu%20(WonderWitch)%20(EN%20v0.9).bps) | `Datchuchu (World) (Ja) (WonderWitch) (Unl).ws` (6B73ECED) | F3D7563F |
+| 3D Othello | WonderSwan Color | [`3D Othello (WonderWitch) (EN v0.9).bps`](3D%20Othello%20(WonderWitch)%20(EN%20v0.9).bps) | `3D Othello (World) (Ja) (WonderWitch) (Unl).wsc` (A6A6EC51) | 15A56B58 |
+| GPS TOOL for WonderSwan | WonderSwan Color | [`GPS TOOL for WonderSwan (WonderWitch) (EN v0.9).bps`](GPS%20TOOL%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) | `GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc` (982F57F7) | 2F58B6B7 |
+| Pink Passer | WonderSwan Color | [`Pink Passer (WonderWitch) (EN v0.9).bps`](Pink%20Passer%20(WonderWitch)%20(EN%20v0.9).bps) | `Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc` (588CB4E5) | 43DE30AE |
+| Reversi | WonderSwan Color | [`Reversi (WonderWitch) (EN v0.9).bps`](Reversi%20(WonderWitch)%20(EN%20v0.9).bps) | `Reversi (World) (Ja) (WonderWitch) (Unl).wsc` (525E367B) | 3296ACEB |
+| Taisen Othello Game | WonderSwan | [`Taisen Othello Game (WonderWitch) (EN v0.9).bps`](Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) | `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws` (18597D3C) | DF9FCB3B |
+| War Cup | WonderSwan Color | [`War Cup (WonderWitch) (EN v0.9).bps`](War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) | `War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc` (BD2A1D58) | 59127E0A |
 
 ## How to patch
 
@@ -165,6 +171,12 @@ With Floating IPS, beat or ROM Patcher JS. On the command line:
     flips --apply "Wave R (v1.0) (WonderWitch) (EN v0.9).bps" "Wave R (World) (v1.0) (WonderWitch) (WWGP2003) (Unl).ws" "Wave R (v1.0) (WonderWitch) (EN v0.9).ws"
     flips --apply "Wave R (v1.1) (WonderWitch) (EN v0.9).bps" "Wave R (World) (v1.1) (WonderWitch) (Unl).ws" "Wave R (v1.1) (WonderWitch) (EN v0.9).ws"
     flips --apply "Datchuchu (WonderWitch) (EN v0.9).bps" "Datchuchu (World) (Ja) (WonderWitch) (Unl).ws" "Datchuchu (WonderWitch) (EN v0.9).ws"
+    flips --apply "3D Othello (WonderWitch) (EN v0.9).bps" "3D Othello (World) (Ja) (WonderWitch) (Unl).wsc" "3D Othello (WonderWitch) (EN v0.9).wsc"
+    flips --apply "GPS TOOL for WonderSwan (WonderWitch) (EN v0.9).bps" "GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc" "GPS TOOL for WonderSwan (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Pink Passer (WonderWitch) (EN v0.9).bps" "Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc" "Pink Passer (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Reversi (WonderWitch) (EN v0.9).bps" "Reversi (World) (Ja) (WonderWitch) (Unl).wsc" "Reversi (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Taisen Othello Game (WonderWitch) (EN v0.9).bps" "Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws" "Taisen Othello Game (WonderWitch) (EN v0.9).ws"
+    flips --apply "War Cup (WonderWitch) (EN v0.9).bps" "War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc" "War Cup (WonderWitch) (EN v0.9).wsc"
 
 You must provide your own copy of the original Japanese game to apply it.
 
@@ -248,6 +260,12 @@ You can also try the patched games in the browser with the web emulator: https:/
 - **Wave R**, an action game: the title, the help and the miss messages.
 - **Datchuchu**, a block-pushing puzzle: the title, the instructions and the staff roll.
 
+- **3D Othello**, a 3D Othello for one player or two over the link cable: the menus, the color choice, the score panel and the messages.
+- **GPS TOOL for WonderSwan**, a GARMIN GPS track-log tool (needs a serial link to the GPS): the menu, the transfer screens and the button help.
+- **Pink Passer**, a soccer game prototype: the match-time menu, the save/load menu and the link and file messages.
+- **Reversi**, Reversi against the computer or over the link cable: the menu, the results and the link error messages.
+- **Taisen Othello Game**, a link-cable Othello: the side panel, the score line and all the prompts.
+- **War Cup**, a soccer game prototype: the menus, the league tables and the link and file messages.
 
 ## Dumps that need no patch
 
@@ -299,3 +317,10 @@ The `tools` folder has the scripts: `strs.py` lists the Shift-JIS strings of a d
 - Ore no Kakeibo: yen amounts are shown as "Y".
 - Chains: the messages were not reached in testing.
 - Games that show text only on a monochrome WonderSwan or without the sound library were checked on a WonderSwan Color, where those messages do not appear.
+- 3D Othello: the two-player link screens were not reached in testing (one emulator).
+- GPS TOOL for WonderSwan: the transfer screens need a GARMIN GPS on the serial port and were not reached in testing.
+- Pink Passer: the link match was not reached in testing.
+- Reversi: the link game was not reached in testing (one emulator).
+- Taisen Othello Game: the game needs two linked consoles; only the waiting screen was reached in testing.
+- War Cup: the league tables and the link match were not reached in testing.
+- Link-cable games were tested with a single emulator: two-player screens were not reached.
