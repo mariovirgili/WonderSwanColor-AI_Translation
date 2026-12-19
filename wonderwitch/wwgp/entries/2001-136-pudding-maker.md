@@ -8,6 +8,14 @@ Ham Ham
 
 *Open · 1 FX*
 
+## English patch
+
+![Pudding Maker, English patch](img/Pudding-Maker-World-WonderWitch-Unl.png)
+
+- [Pudding Maker (WonderWitch) (EN v0.9).bps](../../patches/Pudding%20Maker%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Pudding Maker (World) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [PuddingMaker20010131.LZH](http://wwgp.qute.co.jp/2001/entry/00136/PuddingMaker20010131.LZH) — Original package · 76.4 KiB

@@ -8,6 +8,14 @@ La Tache · Tabletop game
 
 *Games · 7 FX*
 
+## English patch
+
+![Petit Balls, English patch](img/Petit-Balls-World-WonderWitch-Unl.png)
+
+- [Petit Balls (WonderWitch) (EN v0.9).bps](../../patches/Petit%20Balls%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Petit Balls (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pballs.lzh](http://wwgp.qute.co.jp/2002/entry/00034/pballs.lzh) — Original package · 67.4 KiB

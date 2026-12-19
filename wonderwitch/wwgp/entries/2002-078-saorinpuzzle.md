@@ -8,6 +8,14 @@ Takahiro Inoki · Action puzzle
 
 *Games · 1 FX*
 
+## English patch
+
+![Saorin Puzzle, English patch](img/Saorin-Puzzle-World-Demo-WonderWitch-Unl.png)
+
+- [Saorin Puzzle (WonderWitch) (EN v0.9).bps](../../patches/Saorin%20Puzzle%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Saorin Puzzle (World) (Demo) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [saorinpuzzle.lzh](http://wwgp.qute.co.jp/2002/entry/00078/saorinpuzzle.lzh) — Original package · 35.7 KiB

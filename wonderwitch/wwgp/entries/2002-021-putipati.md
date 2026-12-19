@@ -8,6 +8,18 @@ Kenta Cho (ABA. "Saba") · Bubble-popping action
 
 *Games · 1 FX*
 
+## English patch
+
+![Putipati (v1.11), English patch](img/Putipati-World-v1-11-WonderWitch-WWGP2002-Unl.png)
+
+- [Putipati (v1.11) (WonderWitch) (EN v0.9).bps](../../patches/Putipati%20(v1.11)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl).wsc`
+
+![Putipati (v1.12), English patch](img/Putipati-World-v1-12-WonderWitch-Unl.png)
+
+- [Putipati (v1.12) (WonderWitch) (EN v0.9).bps](../../patches/Putipati%20(v1.12)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Putipati (World) (v1.12) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [putipati1\_11.zip](http://wwgp.qute.co.jp/2002/entry/00021/putipati1_11.zip) — Original package · 70.0 KiB

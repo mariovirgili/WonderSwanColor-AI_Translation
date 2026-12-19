@@ -8,6 +8,14 @@ La Tache · Shooter
 
 *Games · 6 FX*
 
+## English patch
+
+![Petit Shooo, English patch](img/Petit-Shooo-World-WonderWitch-Unl.png)
+
+- [Petit Shooo (WonderWitch) (EN v0.9).bps](../../patches/Petit%20Shooo%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Petit Shooo (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pshoo.lzh](http://wwgp.qute.co.jp/2002/entry/00037/pshoo.lzh) — Original package · 54.2 KiB

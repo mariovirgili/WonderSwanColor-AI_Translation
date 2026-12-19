@@ -8,6 +8,14 @@ Ennui
 
 *Open · 14 FX*
 
+## English patch
+
+![ReSiA System (v0.10), English patch](img/ReSiA-System-World-Ja-v0-10-Proto-WonderWitch-Unl.png)
+
+- [ReSiA System (v0.10) (WonderWitch) (EN v0.9).bps](../../patches/ReSiA%20System%20(v0.10)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [resiasys.lzh](http://wwgp.qute.co.jp/2001/entry/00026/resiasys.lzh) — Original package · 114.9 KiB

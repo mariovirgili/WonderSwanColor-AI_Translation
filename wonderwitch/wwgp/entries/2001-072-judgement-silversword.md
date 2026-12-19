@@ -8,6 +8,14 @@ M-KAI
 
 *Open · 1 FX · 1 IL · 10 FR*
 
+## English patch
+
+![Judgement Silversword, English patch](img/Judgement-Silversword-World-Ja-WonderWitch-Unl.png)
+
+- [Judgement Silversword (WonderWitch) (EN v0.9).bps](../../patches/Judgement%20Silversword%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Judgement Silversword (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [JUDGE\_SS.lzh](http://wwgp.qute.co.jp/2001/entry/00072/JUDGE_SS.lzh) — Original package · 50.9 KiB

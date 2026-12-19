@@ -8,6 +8,14 @@ Exiat · Scrolling action
 
 *Games · WonderSwan Color · 1 FX*
 
+## English patch
+
+![Course Out 3 (v0.0.1), English patch](img/Course-Out-3-World-Ja-v0-0-1-Proto-WonderWitch-Unl.png)
+
+- [Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).bps](../../patches/Course%20Out%203%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [co3.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00057/co3.lzh) — Original package · 22.7 KiB

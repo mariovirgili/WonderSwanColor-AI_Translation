@@ -8,6 +8,18 @@ Kohei Ota · RPG
 
 *Games · WonderSwan Color · 3 FX · 6 FR*
 
+## English patch
+
+![UnderBabel (Supporting Data), English patch](img/UnderBabel-Supporting-Data-World-Ja-WonderWitch-Unl.png)
+
+- [UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps](../../patches/UnderBabel%20(Supporting%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl).wsc`
+
+![UnderBabel (Main Data), English patch](img/UnderBabel-Main-Data-World-Ja-WonderWitch-Unl.png)
+
+- [UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps](../../patches/UnderBabel%20(Main%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [00023A.zip](http://wwgp.qute.co.jp/2003/entries/entries/00023/00023A.zip) — Original package · 107.4 KiB

@@ -8,6 +8,14 @@ Akiyoshi Hanai
 
 *Open · 1 FX · 8 FR*
 
+## English patch
+
+![Ishikari, English patch](img/Ishikari-World-Ja-WonderWitch-Unl.png)
+
+- [Ishikari (WonderWitch) (EN v0.9).bps](../../patches/Ishikari%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Ishikari (World) (Ja) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [ishikari.lzh](http://wwgp.qute.co.jp/2001/entry/00014/ishikari.lzh) — Original package · 35.7 KiB

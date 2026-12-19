@@ -8,6 +8,14 @@ Exiat · Scrolling action
 
 *Games · 1 FX*
 
+## English patch
+
+![Course Out 2 (v0.0.1), English patch](img/Course-Out-2-World-Ja-v0-0-1-WonderWitch-Unl.png)
+
+- [Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps](../../patches/Course%20Out%202%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [co0512.lzh](http://wwgp.qute.co.jp/2002/entry/00077/co0512.lzh) — Original package · 15.0 KiB

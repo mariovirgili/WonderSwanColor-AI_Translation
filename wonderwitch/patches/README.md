@@ -33,7 +33,7 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | 15 Game | WonderSwan | [`15 Game (WonderWitch) (EN v0.9).bps`](15%20Game%20(WonderWitch)%20(EN%20v0.9).bps) | `15 Game (World) (Ja) (WonderWitch) (Unl).ws` (095900C4) | F12DDA24 |
 | Disc Upper | WonderSwan | [`Disc Upper (WonderWitch) (EN v0.9).bps`](Disc%20Upper%20(WonderWitch)%20(EN%20v0.9).bps) | `Disc Upper (World) (WonderWitch) (Unl).ws` (3FFF34BA) | 2AAAFA39 |
 | Inu Renda | WonderSwan | [`Inu Renda (WonderWitch) (EN v0.9).bps`](Inu%20Renda%20(WonderWitch)%20(EN%20v0.9).bps) | `Inu Renda (World) (Ja) (WonderWitch) (Unl).ws` (1F3E9D0D) | 6D6742ED |
-| Mini Tennis | WonderSwan Color | [`Mini Tennis (WonderWitch) (EN v0.9).bps`](Mini%20Tennis%20(WonderWitch)%20(EN%20v0.9).bps) | `Mini Tennis (World) (WonderWitch) (Unl).wsc` (02A13DF7) | 7C739D16 |
+| Mini Tennis | WonderSwan Color | [`Mini Tennis (WonderWitch) (EN v0.9).bps`](Mini%20Tennis%20(WonderWitch)%20(EN%20v0.9).bps) | `Mini Tennis (World) (WonderWitch) (Unl).wsc` (02A13DF7) | 64449FDA |
 | Arubi | WonderSwan Color | [`Arubi (WonderWitch) (EN v0.9).bps`](Arubi%20(WonderWitch)%20(EN%20v0.9).bps) | `Arubi (World) (Ja) (v0.08) (Proto) (WonderWitch) (Unl).wsc` (758299F9) | 93F47FAD |
 | Tonde Stone | WonderSwan Color | [`Tonde Stone (WonderWitch) (EN v0.9).bps`](Tonde%20Stone%20(WonderWitch)%20(EN%20v0.9).bps) | `Tonde Stone (World) (WonderWitch) (Unl).wsc` (BEA730C6) | 79CD2846 |
 | Hayauchi! | WonderSwan | [`Hayauchi! (WonderWitch) (EN v0.9).bps`](Hayauchi!%20(WonderWitch)%20(EN%20v0.9).bps) | `Hayauchi! (World) (Ja) (WonderWitch) (Unl).ws` (016F0191) | 52B4E4F5 |
@@ -47,7 +47,7 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Bio Worms | WonderSwan Color | [`Bio Worms (WonderWitch) (EN v0.9).bps`](Bio%20Worms%20(WonderWitch)%20(EN%20v0.9).bps) | `Bio Worms (World) (WonderWitch) (Unl).wsc` (60C6B1A6) | C1721F80 |
 | Atchi Muite Hoitsu! | WonderSwan Color | [`Atchi Muite Hoitsu! (WonderWitch) (EN v0.9).bps`](Atchi%20Muite%20Hoitsu!%20(WonderWitch)%20(EN%20v0.9).bps) | `Atchi Muite Hoitsu! (World) (Ja) (WonderWitch) (Unl).wsc` (C1CE966F) | 9ED746D8 |
 | Rave Hunter | WonderSwan Color | [`Rave Hunter (WonderWitch) (EN v0.9).bps`](Rave%20Hunter%20(WonderWitch)%20(EN%20v0.9).bps) | `Rave Hunter (World) (WonderWitch) (Unl).wsc` (E912A376) | CF23A222 |
-| Doukutsu Tantei Oke | WonderSwan | [`Doukutsu Tantei Oke (WonderWitch) (EN v0.9).bps`](Doukutsu%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) | `Doukutsu Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (4C580C60) | 5FE8D552 |
+| Doukutsu Tantei Oke | WonderSwan | [`Doukutsu Tantei Oke (WonderWitch) (EN v0.9).bps`](Doukutsu%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) | `Doukutsu Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (4C580C60) | F3FC9B35 |
 | Atodashi | WonderSwan | [`Atodashi (WonderWitch) (EN v0.9).bps`](Atodashi%20(WonderWitch)%20(EN%20v0.9).bps) | `Atodashi (World) (WonderWitch) (Unl).ws` (1630D75E) | 266F611A |
 | Hoippuru for WonderSwan | WonderSwan Color | [`Hoippuru for WonderSwan (WonderWitch) (EN v0.9).bps`](Hoippuru%20for%20WonderSwan%20(WonderWitch)%20(EN%20v0.9).bps) | `Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) (Unl).wsc` (D9C701A4) | B7EDC4DB |
 | Inu Renda 2 | WonderSwan Color | [`Inu Renda 2 (WonderWitch) (EN v0.9).bps`](Inu%20Renda%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Inu Renda 2 (World) (Ja) (WonderWitch) (Unl).wsc` (CCA71DCE) | C1BC3474 |
@@ -59,7 +59,7 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Evil Dragon | WonderSwan Color | [`Evil Dragon (WonderWitch) (EN v0.9).bps`](Evil%20Dragon%20(WonderWitch)%20(EN%20v0.9).bps) | `Evil Dragon (World) (WonderWitch) (Unl).wsc` (AE2864D9) | 7D431D87 |
 | Hebi | WonderSwan Color | [`Hebi (WonderWitch) (EN v0.9).bps`](Hebi%20(WonderWitch)%20(EN%20v0.9).bps) | `Hebi (World) (Ja) (WonderWitch) (Unl).wsc` (11A3209E) | 76E2C9F3 |
 | Samegame for WSC | WonderSwan Color | [`Samegame for WSC (WonderWitch) (EN v0.9).bps`](Samegame%20for%20WSC%20(WonderWitch)%20(EN%20v0.9).bps) | `Samegame for WSC (World) (WonderWitch) (Unl).wsc` (50DB2635) | 95D292B3 |
-| Pladel 2 | WonderSwan Color | [`Pladel 2 (WonderWitch) (EN v0.9).bps`](Pladel%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Pladel 2 (World) (WonderWitch) (Unl).wsc` (9FDC9413) | DA151578 |
+| Pladel 2 | WonderSwan Color | [`Pladel 2 (WonderWitch) (EN v0.9).bps`](Pladel%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Pladel 2 (World) (WonderWitch) (Unl).wsc` (9FDC9413) | 5FE81B90 |
 | Nijiiro Dandodan | WonderSwan Color | [`Nijiiro Dandodan (WonderWitch) (EN v0.9).bps`](Nijiiro%20Dandodan%20(WonderWitch)%20(EN%20v0.9).bps) | `Nijiiro Dandodan (World) (Ja) (WonderWitch) (Unl).wsc` (3F743F54) | F609AACE |
 | Shageki Tantei Oke | WonderSwan | [`Shageki Tantei Oke (WonderWitch) (EN v0.9).bps`](Shageki%20Tantei%20Oke%20(WonderWitch)%20(EN%20v0.9).bps) | `Shageki Tantei Oke (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (45ED59E0) | 54661DB7 |
 | Senbetsu | WonderSwan | [`Senbetsu (WonderWitch) (EN v0.9).bps`](Senbetsu%20(WonderWitch)%20(EN%20v0.9).bps) | `Senbetsu (World) (Ja) (WonderWitch) (Unl).ws` (A2AEEA26) | 98D22C41 |
@@ -88,7 +88,7 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Reversi | WonderSwan Color | [`Reversi (WonderWitch) (EN v0.9).bps`](Reversi%20(WonderWitch)%20(EN%20v0.9).bps) | `Reversi (World) (Ja) (WonderWitch) (Unl).wsc` (525E367B) | 3296ACEB |
 | Taisen Othello Game | WonderSwan | [`Taisen Othello Game (WonderWitch) (EN v0.9).bps`](Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) | `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws` (18597D3C) | DF9FCB3B |
 | War Cup | WonderSwan Color | [`War Cup (WonderWitch) (EN v0.9).bps`](War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) | `War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc` (BD2A1D58) | 59127E0A |
-| 4 Koma TV | WonderSwan Color | [`4 Koma TV (WonderWitch) (EN v0.9).bps`](4%20Koma%20TV%20(WonderWitch)%20(EN%20v0.9).bps) | `4 Koma TV (World) (Ja) (WonderWitch) (Unl).wsc` (B0A64ACE) | 8084E95C |
+| 4 Koma TV | WonderSwan Color | [`4 Koma TV (WonderWitch) (EN v0.9).bps`](4%20Koma%20TV%20(WonderWitch)%20(EN%20v0.9).bps) | `4 Koma TV (World) (Ja) (WonderWitch) (Unl).wsc` (B0A64ACE) | B6BE9137 |
 | 7 Days Left | WonderSwan | [`7 Days Left (v1.00) (WonderWitch) (EN v0.9).bps`](7%20Days%20Left%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps) | `7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) (Unl).ws` (ABD2BD16) | EBE7826C |
 | 7 Days Left | WonderSwan | [`7 Days Left (v1.01) (WonderWitch) (EN v0.9).bps`](7%20Days%20Left%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps) | `7 Days Left (World) (Ja) (v1.01) (WonderWitch) (Unl).ws` (553B1D62) | 150E2218 |
 | Beem | WonderSwan | [`Beem (WonderWitch) (EN v0.9).bps`](Beem%20(WonderWitch)%20(EN%20v0.9).bps) | `Beem (World) (Demo) (WonderWitch) (Unl).ws` (038D2CDB) | A015AEDC |
@@ -99,27 +99,89 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Dai Meikyuu | WonderSwan Color | [`Dai Meikyuu (WonderWitch) (EN v0.9).bps`](Dai%20Meikyuu%20(WonderWitch)%20(EN%20v0.9).bps) | `Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc` (A8B42C3A) | 2705D992 |
 | Dash Straight | WonderSwan | [`Dash Straight (WonderWitch) (EN v0.9).bps`](Dash%20Straight%20(WonderWitch)%20(EN%20v0.9).bps) | `Dash Straight (World) (Ja) (WonderWitch) (Unl).ws` (12CEFB60) | F7709DE0 |
 | EF-Cribbage | WonderSwan | [`EF-Cribbage (v0.28) (WonderWitch) (EN v0.9).bps`](EF-Cribbage%20(v0.28)%20(WonderWitch)%20(EN%20v0.9).bps) | `EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws` (A1722E79) | 720273F8 |
-| Invader DX & Boss DX | WonderSwan | [`Invader DX & Boss DX (WonderWitch) (EN v0.9).bps`](Invader%20DX%20%26%20Boss%20DX%20(WonderWitch)%20(EN%20v0.9).bps) | `Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws` (106CBD97) | 296C91A8 |
+| Invader DX & Boss DX | WonderSwan | [`Invader DX & Boss DX (WonderWitch) (EN v0.9).bps`](Invader%20DX%20%26%20Boss%20DX%20(WonderWitch)%20(EN%20v0.9).bps) | `Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws` (106CBD97) | 42EA9BA3 |
 | Kirin Editor + Kuro Pad | WonderSwan | [`Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).bps`](Kirin%20Editor%20%2B%20Kuro%20Pad%20(WonderWitch)%20(EN%20v0.9).bps) | `Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws` (0B006D79) | BF2A7CDA |
 | Kiss Communication | WonderSwan | [`Kiss Communication (WonderWitch) (EN v0.9).bps`](Kiss%20Communication%20(WonderWitch)%20(EN%20v0.9).bps) | `Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws` (ACC09417) | 0D41F41B |
 | One Kiri | WonderSwan | [`One Kiri (WonderWitch) (EN v0.9).bps`](One%20Kiri%20(WonderWitch)%20(EN%20v0.9).bps) | `One Kiri (World) (Ja) (WonderWitch) (Unl).ws` (A2A7AF25) | DA3481B3 |
-| PDA Mini for WonderWitch | WonderSwan | [`PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps`](PDA%20Mini%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws` (E2382A31) | A010C994 |
+| PDA Mini for WonderWitch | WonderSwan | [`PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps`](PDA%20Mini%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws` (E2382A31) | B33CAD9F |
 | Panzer Battle 3 | WonderSwan | [`Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9).bps`](Panzer%20Battle%203%20(v3.00)%20(WonderWitch)%20(EN%20v0.9).bps) | `Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws` (CE510135) | A6DBDA4F |
-| Pastel Fantasy Deluxe | WonderSwan Color | [`Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps`](Pastel%20Fantasy%20Deluxe%20(WonderWitch)%20(EN%20v0.9).bps) | `Pastel Fantasy Deluxe (World) (WonderWitch) (Unl).wsc` (0FCA47C9) | B679F8E6 |
+| Pastel Fantasy Deluxe | WonderSwan Color | [`Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps`](Pastel%20Fantasy%20Deluxe%20(WonderWitch)%20(EN%20v0.9).bps) | `Pastel Fantasy Deluxe (World) (WonderWitch) (Unl).wsc` (0FCA47C9) | C066CFCA |
 | Self Produce | WonderSwan Color | [`Self Produce (WonderWitch) (EN v0.9).bps`](Self%20Produce%20(WonderWitch)%20(EN%20v0.9).bps) | `Self Produce (World) (Proto) (WonderWitch) (Unl).wsc` (F1F0A499) | A554DD99 |
-| Shokaku 80186 | WonderSwan Color | [`Shokaku 80186 (WonderWitch) (EN v0.9).bps`](Shokaku%2080186%20(WonderWitch)%20(EN%20v0.9).bps) | `Shokaku 80186 (World) (WonderWitch) (Unl).wsc` (E58EF5CB) | E1CB49A7 |
+| Shokaku 80186 | WonderSwan Color | [`Shokaku 80186 (WonderWitch) (EN v0.9).bps`](Shokaku%2080186%20(WonderWitch)%20(EN%20v0.9).bps) | `Shokaku 80186 (World) (WonderWitch) (Unl).wsc` (E58EF5CB) | 61D25C5A |
 | Wago | WonderSwan | [`Wago (WonderWitch) (EN v0.9).bps`](Wago%20(WonderWitch)%20(EN%20v0.9).bps) | `Wago (World) (Ja) (WonderWitch) (Unl).ws` (CB4C5BD1) | 69CC145F |
 | With a Dory | WonderSwan | [`With a Dory (WonderWitch) (EN v0.9).bps`](With%20a%20Dory%20(WonderWitch)%20(EN%20v0.9).bps) | `With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws` (8B8CA6EF) | 302E5D3A |
 | House Keeper | WonderSwan Color | [`House Keeper (WonderWitch) (EN v0.9).bps`](House%20Keeper%20(WonderWitch)%20(EN%20v0.9).bps) | `House Keeper (World) (Ja) (WonderWitch) (Unl).wsc` (73AE8016) | 4A8BB44F |
 | House Keeper - 1.5 Generation | WonderSwan Color | [`House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).bps`](House%20Keeper%20-%201.5%20Generation%20(WonderWitch)%20(EN%20v0.9).bps) | `House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc` (8393480D) | D8480D5A |
 | Saint Dagrat Monogatari | WonderSwan | [`Saint Dagrat Monogatari (WonderWitch) (EN v0.9).bps`](Saint%20Dagrat%20Monogatari%20(WonderWitch)%20(EN%20v0.9).bps) | `Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws` (95C903A8) | 1A779AB1 |
 | Dolls | WonderSwan | [`Dolls (WonderWitch) (EN v0.9).bps`](Dolls%20(WonderWitch)%20(EN%20v0.9).bps) | `Dolls (World) (Ja) (WonderWitch) (Unl).ws` (C3E6DEFE) | 3D7EEF05 |
-| Darkhero Figment 2 | WonderSwan Color | [`Darkhero Figment 2 (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc` (3951D2D0) | D52DD43F |
+| Darkhero Figment 2 | WonderSwan Color | [`Darkhero Figment 2 (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%202%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc` (3951D2D0) | 82E213AE |
 | Darkhero Figment - Doris Edition | WonderSwan Color | [`Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%20-%20Doris%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc` (B518B51C) | 737F487B |
 | Darkhero Figment - Calibur Edition | WonderSwan Color | [`Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9).bps`](Darkhero%20Figment%20-%20Calibur%20Edition%20(WonderWitch)%20(EN%20v0.9).bps) | `Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc` (1E2B5421) | 800B2652 |
-| Es=Loss Zero Side | WonderSwan Color | [`Es=Loss Zero Side (WonderWitch) (EN v0.9).bps`](Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) | `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc` (2B2835B3) | 9BE5FBBB |
+| Es=Loss Zero Side | WonderSwan Color | [`Es=Loss Zero Side (WonderWitch) (EN v0.9).bps`](Es%3DLoss%20Zero%20Side%20(WonderWitch)%20(EN%20v0.9).bps) | `Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc` (2B2835B3) | B8B83303 |
 | BOM Danna | WonderSwan Color | [`BOM Danna (WonderWitch) (EN v0.9).bps`](BOM%20Danna%20(WonderWitch)%20(EN%20v0.9).bps) | `BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc` (930D66AA) | E8E75420 |
 | Illusion Garden | WonderSwan Color | [`Illusion Garden (WonderWitch) (EN v0.9).bps`](Illusion%20Garden%20(WonderWitch)%20(EN%20v0.9).bps) | `Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc` (1FBD22DD) | A5BCE014 |
+| Hito | WonderSwan | [`Hito (WonderWitch) (EN v0.9).bps`](Hito%20(WonderWitch)%20(EN%20v0.9).bps) | `Hito (World) (Ja) (WonderWitch) (Unl).ws` (BA051D69) | E382BF1D |
+| Pudding Maker | WonderSwan | [`Pudding Maker (WonderWitch) (EN v0.9).bps`](Pudding%20Maker%20(WonderWitch)%20(EN%20v0.9).bps) | `Pudding Maker (World) (WonderWitch) (Unl).ws` (F3BCB194) | CD654C69 |
+| Kana | WonderSwan | [`Kana (WonderWitch) (EN v0.9).bps`](Kana%20(WonderWitch)%20(EN%20v0.9).bps) | `Kana (World) (Ja) (WonderWitch) (Unl).ws` (B048E00B) | 1CD470D6 |
+| Ishikari | WonderSwan | [`Ishikari (WonderWitch) (EN v0.9).bps`](Ishikari%20(WonderWitch)%20(EN%20v0.9).bps) | `Ishikari (World) (Ja) (WonderWitch) (Unl).ws` (8240AD86) | 06326A78 |
+| C-Man | WonderSwan | [`C-Man (WonderWitch) (EN v0.9).bps`](C-Man%20(WonderWitch)%20(EN%20v0.9).bps) | `C-Man (World) (Ja) (WonderWitch) (Unl).ws` (ADB27977) | 0D13E2B5 |
+| Honey | WonderSwan | [`Honey (v0.4) (WonderWitch) (EN v0.9).bps`](Honey%20(v0.4)%20(WonderWitch)%20(EN%20v0.9).bps) | `Honey (World) (Ja) (v0.4) (WonderWitch) (Program) (Unl).ws` (5B892C30) | 514BBBD2 |
+| Chuuka Taisen | WonderSwan | [`Chuuka Taisen (WonderWitch) (EN v0.9).bps`](Chuuka%20Taisen%20(WonderWitch)%20(EN%20v0.9).bps) | `Chuuka Taisen (World) (WonderWitch) (Unl).ws` (D53161B2) | 69CE8765 |
+| Pocket Musician | WonderSwan | [`Pocket Musician (WonderWitch) (EN v0.9).bps`](Pocket%20Musician%20(WonderWitch)%20(EN%20v0.9).bps) | `Pocket Musician (World) (Ja) (WonderWitch) (Program) (Unl).ws` (C0AE5C27) | 15D6E08D |
+| Nigero! | WonderSwan | [`Nigero! (WonderWitch) (EN v0.9).bps`](Nigero!%20(WonderWitch)%20(EN%20v0.9).bps) | `Nigero! (World) (WonderWitch) (Unl).ws` (CBD54885) | 4CA4DA5E |
+| BNU | WonderSwan | [`BNU (v1.1) (WonderWitch) (EN v0.9).bps`](BNU%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `BNU (World) (v1.1) (WonderWitch) (Unl).ws` (E0021D6B) | E4A4F1C4 |
+| Shinobi, The | WonderSwan | [`Shinobi, The (WonderWitch) (EN v0.9).bps`](Shinobi,%20The%20(WonderWitch)%20(EN%20v0.9).bps) | `Shinobi, The (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (CF087D98) | 69A7969F |
+| Broom | WonderSwan | [`Broom (WonderWitch) (EN v0.9).bps`](Broom%20(WonderWitch)%20(EN%20v0.9).bps) | `Broom (World) (WonderWitch) (Program) (Unl).ws` (7DD96405) | 64807016 |
+| Exnos | WonderSwan | [`Exnos (WonderWitch) (EN v0.9).bps`](Exnos%20(WonderWitch)%20(EN%20v0.9).bps) | `Exnos (World) (Ja) (WonderWitch) (Program) (Unl).ws` (1FBA3FCC) | B5432E0C |
+| Truchet | WonderSwan | [`Truchet (WonderWitch) (EN v0.9).bps`](Truchet%20(WonderWitch)%20(EN%20v0.9).bps) | `Truchet (World) (WonderWitch) (Unl).ws` (224B58F5) | 68967464 |
+| Ritual | WonderSwan | [`Ritual (WonderWitch) (EN v0.9).bps`](Ritual%20(WonderWitch)%20(EN%20v0.9).bps) | `Ritual (World) (Ja) (Demo) (WonderWitch) (Program) (Unl).ws` (3115C951) | 07F4B119 |
+| Puchipuchi | WonderSwan | [`Puchipuchi (WonderWitch) (EN v0.9).bps`](Puchipuchi%20(WonderWitch)%20(EN%20v0.9).bps) | `Puchipuchi (World) (WonderWitch) (Unl).ws` (79C048F7) | 8AB0A6F3 |
+| Yoneshichi Note TR2 | WonderSwan | [`Yoneshichi Note TR2 (WonderWitch) (EN v0.9).bps`](Yoneshichi%20Note%20TR2%20(WonderWitch)%20(EN%20v0.9).bps) | `Yoneshichi Note TR2 (World) (Ja) (WonderWitch) (Program) (Unl).ws` (3303640F) | 7904E644 |
+| Slipull Lite | WonderSwan | [`Slipull Lite (WonderWitch) (EN v0.9).bps`](Slipull%20Lite%20(WonderWitch)%20(EN%20v0.9).bps) | `Slipull Lite (World) (Proto) (WonderWitch) (Unl).ws` (EDBDAED6) | 0BF99DBD |
+| ReSiA System | WonderSwan | [`ReSiA System (v0.10) (WonderWitch) (EN v0.9).bps`](ReSiA%20System%20(v0.10)%20(WonderWitch)%20(EN%20v0.9).bps) | `ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) (Unl).ws` (54F597A5) | 591597FD |
+| Mogura Tatake | WonderSwan | [`Mogura Tatake (WonderWitch) (EN v0.9).bps`](Mogura%20Tatake%20(WonderWitch)%20(EN%20v0.9).bps) | `Mogura Tatake (World) (Ja) (WonderWitch) (Unl).ws` (1454110B) | B1793561 |
+| Tokei | WonderSwan | [`Tokei (WonderWitch) (EN v0.9).bps`](Tokei%20(WonderWitch)%20(EN%20v0.9).bps) | `Tokei (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (21530217) | 52AB770A |
+| Radius Theta | WonderSwan | [`Radius Theta (WonderWitch) (EN v0.9).bps`](Radius%20Theta%20(WonderWitch)%20(EN%20v0.9).bps) | `Radius Theta (World) (WonderWitch) (Unl).ws` (21398F12) | 5FD1CD03 |
+| Neko no Me Byua | WonderSwan | [`Neko no Me Byua (WonderWitch) (EN v0.9).bps`](Neko%20no%20Me%20Byua%20(WonderWitch)%20(EN%20v0.9).bps) | `Neko no Me Byua (World) (WonderWitch) (Program) (Unl).ws` (CF9868DA) | 00BD415C |
+| SMFPlay | WonderSwan | [`SMFPlay (v0.1) (WonderWitch) (EN v0.9).bps`](SMFPlay%20(v0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `SMFPlay (World) (Ja) (v0.1) (WonderWitch) (Program) (Unl).ws` (9A9C45D0) | E2D1C9E7 |
+| Tumble | WonderSwan | [`Tumble (WonderWitch) (EN v0.9).bps`](Tumble%20(WonderWitch)%20(EN%20v0.9).bps) | `Tumble (World) (WonderWitch) (Unl).ws` (04DDF1C0) | 98B3ACCD |
+| WonderWitch EP-NET | WonderSwan | [`WonderWitch EP-NET (WonderWitch) (EN v0.9).bps`](WonderWitch%20EP-NET%20(WonderWitch)%20(EN%20v0.9).bps) | `WonderWitch EP-NET (World) (Ja) (WonderWitch) (Program) (Unl).ws` (72DB30FD) | 25869A7F |
+| Features | WonderSwan | [`Features (v2.001) (WonderWitch) (EN v0.9).bps`](Features%20(v2.001)%20(WonderWitch)%20(EN%20v0.9).bps) | `Features (World) (v2.001) (WonderWitch) (Unl).ws` (F6569CC8) | 4D93D2B3 |
+| GB Yu-Gi-Oh Database | WonderSwan | [`GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).bps`](GB%20Yu-Gi-Oh%20Database%20(WonderWitch)%20(EN%20v0.9).bps) | `GB Yu-Gi-Oh Database (World) (Ja) (WonderWitch) (Unl).ws` (BB90306F) | 6F59A850 |
+| Judgement Silversword | WonderSwan Color | [`Judgement Silversword (WonderWitch) (EN v0.9).bps`](Judgement%20Silversword%20(WonderWitch)%20(EN%20v0.9).bps) | `Judgement Silversword (World) (Ja) (WonderWitch) (Unl).wsc` (B2DFE2B6) | 55732697 |
+| Kuttsuke Su | WonderSwan Color | [`Kuttsuke Su (WonderWitch) (EN v0.9).bps`](Kuttsuke%20Su%20(WonderWitch)%20(EN%20v0.9).bps) | `Kuttsuke Su (World) (Ja) (WonderWitch) (Unl).wsc` (09A94F00) | 11A27DE2 |
+| Course Out 2 | WonderSwan Color | [`Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%202%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl).wsc` (4995EB60) | AC1809ED |
+| Kasanegasane | WonderSwan Color | [`Kasanegasane (WonderWitch) (EN v0.9).bps`](Kasanegasane%20(WonderWitch)%20(EN%20v0.9).bps) | `Kasanegasane (World) (Ja) (WonderWitch) (Unl).wsc` (EFA0D4B1) | D88E8317 |
+| Petit PazzLe | WonderSwan Color | [`Petit PazzLe (WonderWitch) (EN v0.9).bps`](Petit%20PazzLe%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit PazzLe (World) (Ja) (WonderWitch) (Unl).wsc` (9C0DFCC5) | BC90F11C |
+| Melodion | WonderSwan Color | [`Melodion (WonderWitch) (EN v0.9).bps`](Melodion%20(WonderWitch)%20(EN%20v0.9).bps) | `Melodion (World) (WonderWitch) (Program) (Unl).wsc` (17F889EA) | DDE16977 |
+| Petit Shooo | WonderSwan Color | [`Petit Shooo (WonderWitch) (EN v0.9).bps`](Petit%20Shooo%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit Shooo (World) (WonderWitch) (Unl).wsc` (5D6A60E0) | 8A9D6870 |
+| Kaikon | WonderSwan Color | [`Kaikon (WonderWitch) (EN v0.9).bps`](Kaikon%20(WonderWitch)%20(EN%20v0.9).bps) | `Kaikon (World) (Ja) (WonderWitch) (Unl).wsc` (F3E39740) | 355F2D39 |
+| Samoner | WonderSwan Color | [`Samoner (WonderWitch) (EN v0.9).bps`](Samoner%20(WonderWitch)%20(EN%20v0.9).bps) | `Samoner (World) (Ja) (WonderWitch) (Unl).wsc` (C59BF216) | 421FB7FA |
+| Putipati | WonderSwan Color | [`Putipati (v1.11) (WonderWitch) (EN v0.9).bps`](Putipati%20(v1.11)%20(WonderWitch)%20(EN%20v0.9).bps) | `Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl).wsc` (F4B6EEF1) | 136F4441 |
+| Lolita Queen | WonderSwan Color | [`Lolita Queen (WonderWitch) (EN v0.9).bps`](Lolita%20Queen%20(WonderWitch)%20(EN%20v0.9).bps) | `Lolita Queen (World) (WonderWitch) (Unl).wsc` (A1818B41) | EC31A2F8 |
+| Course Out | WonderSwan Color | [`Course Out (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc` (5635E2D6) | 0A9B1959 |
+| Petit SounD | WonderSwan Color | [`Petit SounD (WonderWitch) (EN v0.9).bps`](Petit%20SounD%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit SounD (World) (Ja) (WonderWitch) (Program).wsc` (BB00FD33) | 89B8939E |
+| UnderBabel | WonderSwan Color | [`UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Supporting%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl).wsc` (F0B5886C) | 7FB7F10B |
+| Isigarki | WonderSwan Color | [`Isigarki (WonderWitch) (EN v0.9).bps`](Isigarki%20(WonderWitch)%20(EN%20v0.9).bps) | `Isigarki (World) (WonderWitch) (Program) (Unl).wsc` (FFE8CEE7) | FCC17E61 |
+| Saorin Puzzle | WonderSwan Color | [`Saorin Puzzle (WonderWitch) (EN v0.9).bps`](Saorin%20Puzzle%20(WonderWitch)%20(EN%20v0.9).bps) | `Saorin Puzzle (World) (Demo) (WonderWitch) (Unl).wsc` (F32DB2F1) | 0CBC8A6E |
+| Putipati | WonderSwan Color | [`Putipati (v1.12) (WonderWitch) (EN v0.9).bps`](Putipati%20(v1.12)%20(WonderWitch)%20(EN%20v0.9).bps) | `Putipati (World) (v1.12) (WonderWitch) (Unl).wsc` (A109567E) | 80FDF65C |
+| Course Out 3 | WonderSwan Color | [`Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%203%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc` (1143A561) | 93EAC9C0 |
+| 12 Dots Text Viewer | WonderSwan Color | [`12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9).bps`](12%20Dots%20Text%20Viewer%20(v0.55)%20(WonderWitch)%20(EN%20v0.9).bps) | `12 Dots Text Viewer (World) (v0.55) (WonderWitch) (Program) (Unl).wsc` (BB52342C) | F3DB3276 |
+| Tank Move Color | WonderSwan Color | [`Tank Move Color (WonderWitch) (EN v0.9).bps`](Tank%20Move%20Color%20(WonderWitch)%20(EN%20v0.9).bps) | `Tank Move Color (World) (WonderWitch) (Unl).wsc` (EC2E8B11) | 148E6274 |
+| UnderBabel | WonderSwan Color | [`UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Main%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl).wsc` (776D961C) | E5466E2A |
+| Petit Balls | WonderSwan Color | [`Petit Balls (WonderWitch) (EN v0.9).bps`](Petit%20Balls%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit Balls (World) (WonderWitch) (Unl).wsc` (2F9BAE0A) | 485D0996 |
+| Doukyuu Tantei Oke Solo | WonderSwan Color | [`Doukyuu Tantei Oke Solo (WonderWitch) (EN v0.9).bps`](Doukyuu%20Tantei%20Oke%20Solo%20(WonderWitch)%20(EN%20v0.9).bps) | `Doukyuu Tantei Oke Solo (World) (Ja) (WonderWitch) (Unl).wsc` (65334388) | 469F02F4 |
+| Visual Sequencer MUCOS | WonderSwan Color | [`Visual Sequencer MUCOS (WonderWitch) (EN v0.9).bps`](Visual%20Sequencer%20MUCOS%20(WonderWitch)%20(EN%20v0.9).bps) | `Visual Sequencer MUCOS (World) (Ja) (WonderWitch) (Program) (Unl).wsc` (D008C8CC) | 5D565980 |
+| Mawase Mawase WonderSwan Mawase | WonderSwan Color | [`Mawase Mawase WonderSwan Mawase (WonderWitch) (EN v0.9).bps`](Mawase%20Mawase%20WonderSwan%20Mawase%20(WonderWitch)%20(EN%20v0.9).bps) | `Mawase Mawase WonderSwan Mawase (World) (WonderWitch) (Unl).wsc` (858C53BB) | 1E5162F2 |
+| Biorhythm for WonderWitch | WonderSwan Color | [`Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps`](Biorhythm%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl).wsc` (A5F52B59) | 6EE88E7C |
+| Features | WonderSwan Color | [`Features (WonderWitch) (EN v0.9).bps`](Features%20(WonderWitch)%20(EN%20v0.9).bps) | `Features (World) (WonderWitch) (Unl).wsc` (3C995A4B) | 8A9FFBCA |
+| Project E-Force | WonderSwan Color | [`Project E-Force (2001-11-10) (WonderWitch) (EN v0.9).bps`](Project%20E-Force%20(2001-11-10)%20(WonderWitch)%20(EN%20v0.9).bps) | `Project E-Force (World) (2001-11-10) (Proto) (WonderWitch) (Unl).wsc` (7E86E88E) | 5825EC5D |
+| Project E-Force | WonderSwan Color | [`Project E-Force (2002-05-29) (WonderWitch) (EN v0.9).bps`](Project%20E-Force%20(2002-05-29)%20(WonderWitch)%20(EN%20v0.9).bps) | `Project E-Force (World) (2002-05-29) (Proto) (WonderWitch) (Unl).wsc` (0900B618) | 0D9203B1 |
+| Flip | WonderSwan Color | [`Flip (WonderWitch) (EN v0.9).bps`](Flip%20(WonderWitch)%20(EN%20v0.9).bps) | `Flip (World) (Proto) (WonderWitch) (Unl).wsc` (8111A9B1) | 0BE32D7A |
+| Isomon - Get Oh No!! | WonderSwan Color | [`Isomon - Get Oh No!! (WonderWitch) (EN v0.9).bps`](Isomon%20-%20Get%20Oh%20No!!%20(WonderWitch)%20(EN%20v0.9).bps) | `Isomon - Get Oh No!! (World) (Ja) (WonderWitch) (Unl).wsc` (3884DD9F) | CBA4B1B0 |
+| Octopus Mahjong, The | WonderSwan Color | [`Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9).bps`](Octopus%20Mahjong,%20The%20(v0.92)%20(WonderWitch)%20(EN%20v0.9).bps) | `Octopus Mahjong, The (World) (Ja) (v0.92) (WonderWitch) (Unl).wsc` (420FF6CE) | 3ACAD6F7 |
+| Pianica | WonderSwan Color | [`Pianica (WonderWitch) (EN v0.9).bps`](Pianica%20(WonderWitch)%20(EN%20v0.9).bps) | `Pianica (World) (WonderWitch) (Program) (Unl).wsc` (3E16B1AF) | 87553C83 |
+| Alchemist Marie & Elie - Futari no Atelier | WonderSwan Color | [`Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps`](Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20(WonderWitch)%20(EN%20v0.9).bps) | `Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc` (30EF908E) | A1F5FFEF |
 
 ## How to patch
 
@@ -241,6 +303,68 @@ With Floating IPS, beat or ROM Patcher JS. On the command line:
     flips --apply "Es=Loss Zero Side (WonderWitch) (EN v0.9).bps" "Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc" "Es=Loss Zero Side (WonderWitch) (EN v0.9).wsc"
     flips --apply "BOM Danna (WonderWitch) (EN v0.9).bps" "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc" "BOM Danna (WonderWitch) (EN v0.9).wsc"
     flips --apply "Illusion Garden (WonderWitch) (EN v0.9).bps" "Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc" "Illusion Garden (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Hito (WonderWitch) (EN v0.9).bps" "Hito (World) (Ja) (WonderWitch) (Unl).ws" "Hito (WonderWitch) (EN v0.9).ws"
+    flips --apply "Pudding Maker (WonderWitch) (EN v0.9).bps" "Pudding Maker (World) (WonderWitch) (Unl).ws" "Pudding Maker (WonderWitch) (EN v0.9).ws"
+    flips --apply "Kana (WonderWitch) (EN v0.9).bps" "Kana (World) (Ja) (WonderWitch) (Unl).ws" "Kana (WonderWitch) (EN v0.9).ws"
+    flips --apply "Ishikari (WonderWitch) (EN v0.9).bps" "Ishikari (World) (Ja) (WonderWitch) (Unl).ws" "Ishikari (WonderWitch) (EN v0.9).ws"
+    flips --apply "C-Man (WonderWitch) (EN v0.9).bps" "C-Man (World) (Ja) (WonderWitch) (Unl).ws" "C-Man (WonderWitch) (EN v0.9).ws"
+    flips --apply "Honey (v0.4) (WonderWitch) (EN v0.9).bps" "Honey (World) (Ja) (v0.4) (WonderWitch) (Program) (Unl).ws" "Honey (v0.4) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Chuuka Taisen (WonderWitch) (EN v0.9).bps" "Chuuka Taisen (World) (WonderWitch) (Unl).ws" "Chuuka Taisen (WonderWitch) (EN v0.9).ws"
+    flips --apply "Pocket Musician (WonderWitch) (EN v0.9).bps" "Pocket Musician (World) (Ja) (WonderWitch) (Program) (Unl).ws" "Pocket Musician (WonderWitch) (EN v0.9).ws"
+    flips --apply "Nigero! (WonderWitch) (EN v0.9).bps" "Nigero! (World) (WonderWitch) (Unl).ws" "Nigero! (WonderWitch) (EN v0.9).ws"
+    flips --apply "BNU (v1.1) (WonderWitch) (EN v0.9).bps" "BNU (World) (v1.1) (WonderWitch) (Unl).ws" "BNU (v1.1) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Shinobi, The (WonderWitch) (EN v0.9).bps" "Shinobi, The (World) (Ja) (Demo) (WonderWitch) (Unl).ws" "Shinobi, The (WonderWitch) (EN v0.9).ws"
+    flips --apply "Broom (WonderWitch) (EN v0.9).bps" "Broom (World) (WonderWitch) (Program) (Unl).ws" "Broom (WonderWitch) (EN v0.9).ws"
+    flips --apply "Exnos (WonderWitch) (EN v0.9).bps" "Exnos (World) (Ja) (WonderWitch) (Program) (Unl).ws" "Exnos (WonderWitch) (EN v0.9).ws"
+    flips --apply "Truchet (WonderWitch) (EN v0.9).bps" "Truchet (World) (WonderWitch) (Unl).ws" "Truchet (WonderWitch) (EN v0.9).ws"
+    flips --apply "Ritual (WonderWitch) (EN v0.9).bps" "Ritual (World) (Ja) (Demo) (WonderWitch) (Program) (Unl).ws" "Ritual (WonderWitch) (EN v0.9).ws"
+    flips --apply "Puchipuchi (WonderWitch) (EN v0.9).bps" "Puchipuchi (World) (WonderWitch) (Unl).ws" "Puchipuchi (WonderWitch) (EN v0.9).ws"
+    flips --apply "Yoneshichi Note TR2 (WonderWitch) (EN v0.9).bps" "Yoneshichi Note TR2 (World) (Ja) (WonderWitch) (Program) (Unl).ws" "Yoneshichi Note TR2 (WonderWitch) (EN v0.9).ws"
+    flips --apply "Slipull Lite (WonderWitch) (EN v0.9).bps" "Slipull Lite (World) (Proto) (WonderWitch) (Unl).ws" "Slipull Lite (WonderWitch) (EN v0.9).ws"
+    flips --apply "ReSiA System (v0.10) (WonderWitch) (EN v0.9).bps" "ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) (Unl).ws" "ReSiA System (v0.10) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Mogura Tatake (WonderWitch) (EN v0.9).bps" "Mogura Tatake (World) (Ja) (WonderWitch) (Unl).ws" "Mogura Tatake (WonderWitch) (EN v0.9).ws"
+    flips --apply "Tokei (WonderWitch) (EN v0.9).bps" "Tokei (World) (Ja) (Demo) (WonderWitch) (Unl).ws" "Tokei (WonderWitch) (EN v0.9).ws"
+    flips --apply "Radius Theta (WonderWitch) (EN v0.9).bps" "Radius Theta (World) (WonderWitch) (Unl).ws" "Radius Theta (WonderWitch) (EN v0.9).ws"
+    flips --apply "Neko no Me Byua (WonderWitch) (EN v0.9).bps" "Neko no Me Byua (World) (WonderWitch) (Program) (Unl).ws" "Neko no Me Byua (WonderWitch) (EN v0.9).ws"
+    flips --apply "SMFPlay (v0.1) (WonderWitch) (EN v0.9).bps" "SMFPlay (World) (Ja) (v0.1) (WonderWitch) (Program) (Unl).ws" "SMFPlay (v0.1) (WonderWitch) (EN v0.9).ws"
+    flips --apply "Tumble (WonderWitch) (EN v0.9).bps" "Tumble (World) (WonderWitch) (Unl).ws" "Tumble (WonderWitch) (EN v0.9).ws"
+    flips --apply "WonderWitch EP-NET (WonderWitch) (EN v0.9).bps" "WonderWitch EP-NET (World) (Ja) (WonderWitch) (Program) (Unl).ws" "WonderWitch EP-NET (WonderWitch) (EN v0.9).ws"
+    flips --apply "Features (v2.001) (WonderWitch) (EN v0.9).bps" "Features (World) (v2.001) (WonderWitch) (Unl).ws" "Features (v2.001) (WonderWitch) (EN v0.9).ws"
+    flips --apply "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).bps" "GB Yu-Gi-Oh Database (World) (Ja) (WonderWitch) (Unl).ws" "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).ws"
+    flips --apply "Judgement Silversword (WonderWitch) (EN v0.9).bps" "Judgement Silversword (World) (Ja) (WonderWitch) (Unl).wsc" "Judgement Silversword (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Kuttsuke Su (WonderWitch) (EN v0.9).bps" "Kuttsuke Su (World) (Ja) (WonderWitch) (Unl).wsc" "Kuttsuke Su (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps" "Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl).wsc" "Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Kasanegasane (WonderWitch) (EN v0.9).bps" "Kasanegasane (World) (Ja) (WonderWitch) (Unl).wsc" "Kasanegasane (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Petit PazzLe (WonderWitch) (EN v0.9).bps" "Petit PazzLe (World) (Ja) (WonderWitch) (Unl).wsc" "Petit PazzLe (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Melodion (WonderWitch) (EN v0.9).bps" "Melodion (World) (WonderWitch) (Program) (Unl).wsc" "Melodion (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Petit Shooo (WonderWitch) (EN v0.9).bps" "Petit Shooo (World) (WonderWitch) (Unl).wsc" "Petit Shooo (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Kaikon (WonderWitch) (EN v0.9).bps" "Kaikon (World) (Ja) (WonderWitch) (Unl).wsc" "Kaikon (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Samoner (WonderWitch) (EN v0.9).bps" "Samoner (World) (Ja) (WonderWitch) (Unl).wsc" "Samoner (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Putipati (v1.11) (WonderWitch) (EN v0.9).bps" "Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl).wsc" "Putipati (v1.11) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Lolita Queen (WonderWitch) (EN v0.9).bps" "Lolita Queen (World) (WonderWitch) (Unl).wsc" "Lolita Queen (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Course Out (v0.0.1) (WonderWitch) (EN v0.9).bps" "Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc" "Course Out (v0.0.1) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Petit SounD (WonderWitch) (EN v0.9).bps" "Petit SounD (World) (Ja) (WonderWitch) (Program).wsc" "Petit SounD (WonderWitch) (EN v0.9).wsc"
+    flips --apply "UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps" "UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl).wsc" "UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Isigarki (WonderWitch) (EN v0.9).bps" "Isigarki (World) (WonderWitch) (Program) (Unl).wsc" "Isigarki (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Saorin Puzzle (WonderWitch) (EN v0.9).bps" "Saorin Puzzle (World) (Demo) (WonderWitch) (Unl).wsc" "Saorin Puzzle (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Putipati (v1.12) (WonderWitch) (EN v0.9).bps" "Putipati (World) (v1.12) (WonderWitch) (Unl).wsc" "Putipati (v1.12) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).bps" "Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc" "Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9).bps" "12 Dots Text Viewer (World) (v0.55) (WonderWitch) (Program) (Unl).wsc" "12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Tank Move Color (WonderWitch) (EN v0.9).bps" "Tank Move Color (World) (WonderWitch) (Unl).wsc" "Tank Move Color (WonderWitch) (EN v0.9).wsc"
+    flips --apply "UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps" "UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl).wsc" "UnderBabel (Main Data) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Petit Balls (WonderWitch) (EN v0.9).bps" "Petit Balls (World) (WonderWitch) (Unl).wsc" "Petit Balls (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Doukyuu Tantei Oke Solo (WonderWitch) (EN v0.9).bps" "Doukyuu Tantei Oke Solo (World) (Ja) (WonderWitch) (Unl).wsc" "Doukyuu Tantei Oke Solo (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Visual Sequencer MUCOS (WonderWitch) (EN v0.9).bps" "Visual Sequencer MUCOS (World) (Ja) (WonderWitch) (Program) (Unl).wsc" "Visual Sequencer MUCOS (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Mawase Mawase WonderSwan Mawase (WonderWitch) (EN v0.9).bps" "Mawase Mawase WonderSwan Mawase (World) (WonderWitch) (Unl).wsc" "Mawase Mawase WonderSwan Mawase (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps" "Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl).wsc" "Biorhythm for WonderWitch (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Features (WonderWitch) (EN v0.9).bps" "Features (World) (WonderWitch) (Unl).wsc" "Features (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Project E-Force (2001-11-10) (WonderWitch) (EN v0.9).bps" "Project E-Force (World) (2001-11-10) (Proto) (WonderWitch) (Unl).wsc" "Project E-Force (2001-11-10) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Project E-Force (2002-05-29) (WonderWitch) (EN v0.9).bps" "Project E-Force (World) (2002-05-29) (Proto) (WonderWitch) (Unl).wsc" "Project E-Force (2002-05-29) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Flip (WonderWitch) (EN v0.9).bps" "Flip (World) (Proto) (WonderWitch) (Unl).wsc" "Flip (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Isomon - Get Oh No!! (WonderWitch) (EN v0.9).bps" "Isomon - Get Oh No!! (World) (Ja) (WonderWitch) (Unl).wsc" "Isomon - Get Oh No!! (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9).bps" "Octopus Mahjong, The (World) (Ja) (v0.92) (WonderWitch) (Unl).wsc" "Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Pianica (WonderWitch) (EN v0.9).bps" "Pianica (World) (WonderWitch) (Program) (Unl).wsc" "Pianica (WonderWitch) (EN v0.9).wsc"
+    flips --apply "Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps" "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc" "Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).wsc"
 
 You must provide your own copy of the original Japanese game to apply it.
 
@@ -389,12 +513,115 @@ These No-Intro dumps were checked in an emulator and have no Japanese text to tr
 
 Witch Typing (`Witch Typing (World) (Ja) (WonderWitch) (Unl)`) is not translated either: it is a Japanese typing game, and typing the kana is the game itself.
 - `DicingKnight Legion (World) (v2.1) (Demo) (WonderWitch) (Unl)`
+- `15 Puzzle (World) (WonderWitch) (Unl)`
+- `B.A.F. (World) (Proto) (WonderWitch) (Unl)`
+- `Battle Mosquito (World) (Ja) (WonderWitch) (Unl)`
+- `Mac the Speed Shooter (World) (Proto) (WonderWitch) (Unl)`
+- `V-Attacker (World) (WonderWitch) (Unl)`
+- `Yoke Bin (World) (Demo) (WonderWitch) (Unl)`
+- `vs-shooting (World) (Demo) (WonderWitch) (Unl)`
+- `Arial (World) (v0.21) (Proto) (WonderWitch) (Unl)`
+- `BloodStorm (World) (WonderWitch) (Unl)`
+- `Charaga (World) (WonderWitch) (Unl)`
+- `Coar Crashers (World) (Demo) (WonderWitch) (Unl)`
+- `Hurry Up! (World) (WonderWitch) (Unl)`
+- `Rect for WonderSwan (World) (WonderWitch) (Unl)`
+- `Wonder Racer (World) (WonderWitch) (Unl)`
+- `Buro (World) (WonderWitch) (Unl)`
+- `Cave Flyer (World) (Proto 1) (WonderWitch) (Unl)`
+- `Cave Flyer (World) (Proto 2) (WonderWitch) (WWGP2001) (Unl)`
+- `Wonder Su-Zi- (World) (WonderWitch) (Unl)`
+- `Multi-BoaRD (World) (WonderWitch) (Unl)`
+- `Starlight Waltz (World) (Proto) (WonderWitch) (Unl)`
+- `Tank Island (World) (WonderWitch) (Unl)`
+- `Ball and Block (World) (WonderWitch) (Unl)`
+- `Hex Calculator (World) (Ja) (WonderWitch) (Unl)`
+- `Sensuikan (World) (Demo) (WonderWitch) (Unl)`
+- `Snake for WonderWitch (World) (WonderWitch) (Unl)`
+- `Ougon (World) (WonderWitch) (Unl)`
+- `Umetatte (World) (WonderWitch) (Unl)`
+- `Nametry (World) (v1.00) (WonderWitch) (WWGP2001) (Unl)`
+- `Nametry (World) (v1.01) (WonderWitch) (Unl)`
+- `Yokeru Kamo (World) (v1.0) (WonderWitch) (WWGP2002)`
+- `Yokeru Kamo (World) (v1.1) (WonderWitch) (Unl)`
+- `LifeGame for WonderWitch (World) (WonderWitch) (Unl)`
+- `Jump on Step (World) (WonderWitch) (Unl)`
+- `Teroteroropa (World) (Demo) (WonderWitch) (Unl)`
+- `TankQ! (World) (Proto) (WonderWitch) (Unl)`
+- `WonderCell (World) (v0.2) (WonderWitch) (Aftermarket) (Unl)`
+- `Oyogu Kamo (World) (Proto) (WonderWitch) (Unl)`
+- `SE-Tester (World) (WonderWitch) (Program) (Unl)`
+- `WWTerm (World) (WonderWitch) (Program) (Unl)`
+- `Ze Sound Player + Sample Music (World) (WonderWitch) (Program) (Unl)`
+- `HG-voice-player + Sound Sample (World) (WonderWitch) (Program) (Unl)`
+- `WonderCommand (World) (WonderWitch) (Program)`
+- `3D Mapping Tool (World) (v1.10) (WonderWitch) (Program) (Unl)`
 
 The kana input programs below show Japanese kana on purpose (the kana are what you type), so they have nothing to translate either:
 
 - `Kanain (World) (Ja) (WonderWitch) (Unl)`
 - `LNPUT (World) (Ja) (WonderWitch) (Unl)`
 - `Gachagacha Nyouryoku (World) (Ja) (WonderWitch) (Unl)`
+- `Text Putter (World) (Ja) (WonderWitch) (Program) (Unl)`
+- **Hito**, a falling-person game: the title tagline and the hold-vertically notice.
+- **Pudding Maker**, an action game: the WWGP entry splash.
+- **Kana**, a kana-input sample: the title and the delete/confirm keys.
+- **Ishikari**, a puzzle game: the title logo, the clear and fail words and the save-error message.
+- **C-Man**, an alarm-clock toy: the wake-up message.
+- **Honey**, a serial program loader: the header, key help and all status and error messages.
+- **Chuuka Taisen**, a connect-four game: the title logo, the pre-match title and the turn-order roulette.
+- **Pocket Musician**, a music player and lesson tool (played vertically): the start-up hint and the lesson and song comments.
+- **Nigero!**, an escape game: the game-over line.
+- **BNU**, a puzzle game: the title-screen credit.
+- **Shinobi, The**, a ninja demo: the title.
+- **Broom**, a BASIC-like programming tool: the dialogs, the error messages and the token-type names.
+- **Exnos**, a parking-sensor controller monitor: the title bar, menus, key guide, checklist, occupancy and settings screens, quit dialog and company info.
+- **Truchet**, a tile puzzle: the title-screen credit.
+- **Ritual**, a remote shell: the usage hints, reply messages, date/df/ls formats and the reboot countdown.
+- **Puchipuchi**, a bubble-wrap toy: the title logo.
+- **Yoneshichi Note TR2**, a Japanese text editor: the whole UI (the kana keypad and the kana-to-kanji dictionary are input data and stay Japanese by design; the editor can switch to alphanumeric input).
+- **Slipull Lite**, a puzzle prototype: the credit line.
+- **ReSiA System**, a visual-novel engine sample: the whole sample scenario and its choices.
+- **Mogura Tatake**, a whack-a-mole game: the handwritten title panel.
+- **Tokei**, a clock: the date and time units.
+- **Radius Theta**, a shooter: the score-file label.
+- **Neko no Me Byua**, a cat-eyes viewer and PC transfer tool: the prompts and the bundled readme.
+- **SMFPlay**, a MIDI player: the menus, key help, file prompt and all error messages.
+- **Tumble**, a puzzle game: the title-screen credit.
+- **WonderWitch EP-NET**, a current-sensor monitor: the header, channel labels, columns, welcome line and errors.
+- **Features**, a card game about combining features: the tutorial and all card feature words.
+- **GB Yu-Gi-Oh Database**, a card password list for the Game Boy Yu-Gi-Oh! games: all 900 card names (official English names, shortened to fit) and the messages.
+- **Judgement Silversword**, the WonderWitch original of the shooter: the health notice picture.
+- **Kuttsuke Su**, a puzzle game: the title logo, the mode names and descriptions and the error messages.
+- **Course Out 2**, a driving game: the title logo, the credits, the TALL/WIDE choice and the messages.
+- **Kasanegasane**, a stacking puzzle: the title logo.
+- **Petit PazzLe**, a sliding-puzzle collection: the mode menu, side panel, options and quit prompt.
+- **Melodion**, a music tool: the report and status messages.
+- **Petit Shooo**, a shooter: the kana reading above the logo is removed.
+- **Kaikon**, a field-tilling action game: the title logo, menus, hero select, pause, day start/end, reputation ranks, results and options screens.
+- **Samoner**, a summoner strategy game: a new text renderer for Latin letters, all messages, unit and command names, the trap list and rules pages, the command menu and the win/lose screens.
+- **Putipati**, a puzzle game: the vertical title logo.
+- **Lolita Queen**, a puzzle game: the title-menu buttons and the Color-only message.
+- **Course Out**, a highway driving game: the title logo, the credits, the difficulty choice, all in-game messages, the 29 interchange signs and the ending.
+- **Petit SounD**, a sound editor and player: all 122 UI texts (own text encoding).
+- **UnderBabel**, a dungeon RPG (two dumps: the game and the character creator): all story, menus, battles, items, spells, monsters, diaries, the ending and the Hall of Fame, with a proportional English font; Latin name entry.
+- **Isigarki**, a Garmin GPS tool: the menus, the config screen, the track transfer screens, the countdown, help bars and errors.
+- **Saorin Puzzle**, a puzzle demo: the title buttons.
+- **Course Out 3**, a driving game: the title logo, the credits and the messages.
+- **12 Dots Text Viewer**, a text viewer: the header, the file list messages, the help and the free-space label.
+- **Tank Move Color**, a tank game: the Color-only warning and the sound error.
+- **Petit Balls**, a billiards-like game: the pause menu and the quit prompts.
+- **Doukyuu Tantei Oke Solo**, a pool game: the title picture and the Color-only warnings.
+- **Visual Sequencer MUCOS**, a music sequencer: the file dialogs, name entry, messages and the menu and parameter graphics.
+- **Mawase Mawase WonderSwan Mawase**, a spinning toy: the "spin it" labels.
+- **Biorhythm for WonderWitch**, a biorhythm and daily fortune program: the whole fortune generator (sentence templates and phrase lists, with an English word wrap).
+- **Features**, a card game about combining features: the tutorial and all card feature words.
+- **Project E-Force**, a shooter prototype: the health notice picture and the messages.
+- **Flip**, a puzzle prototype: the Color-only warnings.
+- **Isomon - Get Oh No!!**, a catching game: the title, menus, HUD, banners, records and results screens.
+- **Octopus Mahjong, The**, a riichi mahjong game: the title, menus, options, ranking, the action menu, all hand (yaku) names and scores, the big result words and the round plate.
+- **Pianica**, a music tool: the report and status messages.
+- **Alchemist Marie & Elie - Futari no Atelier**, the playable demo of the Atelier game: all dialogue (with a new proportional English font), the notices, the tips and fortune books, the quit prompt, the ending screen, the title ribbon and the credit.
 
 ## How it was made
 
@@ -411,9 +638,6 @@ Some games keep their story in text files inside the ROM file system (House Keep
 - Omiyage o Kaou!: the arrival and purchase screens and the ending were not reached in testing; their messages were kept within the original width.
 - Trap Trap: the closing screen was not reached in testing.
 - Hirotte, Yokete!!: the play screens were not reached in testing.
-- Mini Tennis: the Start/Quit words on the title screen are graphics and stay Japanese.
-- Doukutsu Tantei Oke: the "gakuu" sigh bubble is a graphic and stays Japanese.
-- Pladel 2: the Level/Score labels of the HUD are graphics and stay Japanese.
 - Balloon: the setting menus were not reached in testing.
 - Frontier: the battle screens were not reached in testing.
 - Ore no Kakeibo: yen amounts are shown as "Y".
@@ -426,25 +650,35 @@ Some games keep their story in text files inside the ROM file system (House Keep
 - Taisen Othello Game: the game needs two linked consoles; only the waiting screen was reached in testing.
 - War Cup: the league tables and the link match were not reached in testing.
 - Link-cable games were tested with a single emulator: two-player screens were not reached.
-- 4 Koma TV: the signs in the pictures (station names, etc.) are graphics and stay Japanese.
 - 7 Days Left: space is very tight, so many names are abbreviated (titles are 2 letters, times of day are Mo/Nn/Ev/Nt/Md/Dn); the ending and score screens were checked only by width, not on screen; very long player names can push some battle lines past the screen edge.
 - Dai Meikyuu: the later floors were not reached in testing.
 - Dash Straight: the fuel, tire and distance input screens were not reached in testing.
 - EF-Cribbage: some records screens were not reached in testing.
-- Invader DX & Boss DX: the logos are graphics; the credits and clear screens were not reached in testing.
+- Invader DX & Boss DX: the credits and clear screens were not reached in testing.
 - Kiss Communication: the two-player mode was not reached in testing.
 - One Kiri: two result lines were not seen on screen (the timing depends on the clock).
-- PDA Mini for WonderWitch: the kanji input mode labels stay Japanese; most menus were checked only in the data, not on screen.
-- Pastel Fantasy Deluxe: the title logo is graphics and stays Japanese.
-- Shokaku 80186: the optional NIPPON CHILD kana mode stays Japanese (custom glyphs); the staff roll and the ending were not reached in testing.
+- PDA Mini for WonderWitch: most menus were checked only in the data, not on screen.
+- Shokaku 80186: the staff roll and the ending were not reached in testing.
 - With a Dory: the battle, level-up and shop purchase screens were not reached in testing.
 - House Keeper: the dialogue box font has only fullwidth glyphs, so the English uses fullwidth letters; weekdays are single letters (M T W T F S S); some late events were checked only with a test build, not in normal play.
 - House Keeper - 1.5 Generation: same as House Keeper; two lines that the original script gives to the wrong speaker were fixed.
 - Saint Dagrat Monogatari: name entry still uses the original katakana table; chapters 1-4, the endings and the battle screen were checked only by width, not in play.
 - Dolls: the later story, events and battles were not reached in testing (one emulator); the day screen reads "1 day"; spell menus use 5-letter short names.
-- Darkhero Figment 2: the large episode slogans and some opening/ending graphics stay Japanese; later episodes were checked by loading their scenes into episode 1; the pause and level-up screens were not reached.
+- Darkhero Figment 2: later episodes were checked by loading their scenes into episode 1; the pause and level-up screens were not reached.
 - Darkhero Figment - Doris Edition: lines are short because each line has a fixed tile block.
 - Darkhero Figment - Calibur Edition: lines are short because each line has a fixed tile block; some late Estimator screens were checked only by a layout simulation.
-- Es=Loss Zero Side: the story font has no ASCII, so the English uses fullwidth letters; the intro banner and logo are graphics; later scenes were checked by loading them into the first scene; the patch also fixes a font path so the text keeps drawing correctly in emulators.
+- Es=Loss Zero Side: the story font has no ASCII, so the English uses fullwidth letters; later scenes were checked by loading them into the first scene; the patch also fixes a font path so the text keeps drawing correctly in emulators.
 - BOM Danna: the bonus stage and a few rare messages were not reached in testing.
 - Illusion Garden: the ending scene and a few buyers were not reached in testing; the intro lines that the original draws black on black are made readable.
+- Exnos: the Wave/Test/Data/File screens need the real board and were not seen; some labels are abbreviated.
+- Yoneshichi Note TR2: the editor menu and quit dialog were checked only against the code.
+- Features: three long words are abbreviated as first words of fused cards (PARALL, ENGLSH, NEUTRL).
+- Kaikon: only the "Apprentice" rank was seen on screen.
+- Samoner: a full match could not be driven in the emulator; battle screens were checked with test builds.
+- Course Out: "EXIATO SOFT" is a romanisation of the brand name.
+- UnderBabel: create a new party with the English character creator: old Japanese saves keep kana names.
+- Course Out 3: the message letters are small (3 px wide).
+- Biorhythm for WonderWitch: the fortune program is started from the FreyaOS menu.
+- Features: three long words are abbreviated as first words of fused cards (PARALL, ENGLSH, NEUTRL).
+- Octopus Mahjong, The: the exhaustive-draw screen sometimes hangs, as in the original; the tile faces keep the standard mahjong art.
+- Alchemist Marie & Elie - Futari no Atelier: some entries were checked on test copies only.

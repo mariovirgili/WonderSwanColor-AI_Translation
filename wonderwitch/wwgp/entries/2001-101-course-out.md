@@ -8,6 +8,14 @@ Exiat
 
 *Open · 1 FX*
 
+## English patch
+
+![Course Out (v0.0.1), English patch](img/Course-Out-World-Ja-v0-0-1-Proto-WonderWitch-Unl.png)
+
+- [Course Out (v0.0.1) (WonderWitch) (EN v0.9).bps](../../patches/Course%20Out%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [car0214.lzh](http://wwgp.qute.co.jp/2001/entry/00101/car0214.lzh) — Original package · 77.1 KiB

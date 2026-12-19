@@ -8,6 +8,14 @@ Takahiro Inoki · Action puzzle
 
 *Games · WonderSwan Color · 1 FX*
 
+## English patch
+
+![Lolita Queen, English patch](img/Lolita-Queen-World-WonderWitch-Unl.png)
+
+- [Lolita Queen (WonderWitch) (EN v0.9).bps](../../patches/Lolita%20Queen%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Lolita Queen (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [l\_queen.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00060/l_queen.lzh) — Original package · 98.2 KiB
