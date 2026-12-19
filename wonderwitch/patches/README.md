@@ -131,8 +131,8 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Nigero! | WonderSwan | [`Nigero! (WonderWitch) (EN v0.9).bps`](Nigero!%20(WonderWitch)%20(EN%20v0.9).bps) | `Nigero! (World) (WonderWitch) (Unl).ws` (CBD54885) | 4CA4DA5E |
 | BNU | WonderSwan | [`BNU (v1.1) (WonderWitch) (EN v0.9).bps`](BNU%20(v1.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `BNU (World) (v1.1) (WonderWitch) (Unl).ws` (E0021D6B) | E4A4F1C4 |
 | Shinobi, The | WonderSwan | [`Shinobi, The (WonderWitch) (EN v0.9).bps`](Shinobi,%20The%20(WonderWitch)%20(EN%20v0.9).bps) | `Shinobi, The (World) (Ja) (Demo) (WonderWitch) (Unl).ws` (CF087D98) | 69A7969F |
-| Broom | WonderSwan | [`Broom (WonderWitch) (EN v0.9).bps`](Broom%20(WonderWitch)%20(EN%20v0.9).bps) | `Broom (World) (WonderWitch) (Program) (Unl).ws` (7DD96405) | 64807016 |
-| Exnos | WonderSwan | [`Exnos (WonderWitch) (EN v0.9).bps`](Exnos%20(WonderWitch)%20(EN%20v0.9).bps) | `Exnos (World) (Ja) (WonderWitch) (Program) (Unl).ws` (1FBA3FCC) | B5432E0C |
+| Broom | WonderSwan | [`Broom (WonderWitch) (EN v0.9).bps`](Broom%20(WonderWitch)%20(EN%20v0.9).bps) | `Broom (World) (WonderWitch) (Program) (Unl).ws` (7DD96405) | 5090C7A2 |
+| Exnos | WonderSwan | [`Exnos (WonderWitch) (EN v0.9).bps`](Exnos%20(WonderWitch)%20(EN%20v0.9).bps) | `Exnos (World) (Ja) (WonderWitch) (Program) (Unl).ws` (1FBA3FCC) | 8C255E3D |
 | Truchet | WonderSwan | [`Truchet (WonderWitch) (EN v0.9).bps`](Truchet%20(WonderWitch)%20(EN%20v0.9).bps) | `Truchet (World) (WonderWitch) (Unl).ws` (224B58F5) | 68967464 |
 | Ritual | WonderSwan | [`Ritual (WonderWitch) (EN v0.9).bps`](Ritual%20(WonderWitch)%20(EN%20v0.9).bps) | `Ritual (World) (Ja) (Demo) (WonderWitch) (Program) (Unl).ws` (3115C951) | 07F4B119 |
 | Puchipuchi | WonderSwan | [`Puchipuchi (WonderWitch) (EN v0.9).bps`](Puchipuchi%20(WonderWitch)%20(EN%20v0.9).bps) | `Puchipuchi (World) (WonderWitch) (Unl).ws` (79C048F7) | 8AB0A6F3 |
@@ -150,30 +150,30 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | GB Yu-Gi-Oh Database | WonderSwan | [`GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).bps`](GB%20Yu-Gi-Oh%20Database%20(WonderWitch)%20(EN%20v0.9).bps) | `GB Yu-Gi-Oh Database (World) (Ja) (WonderWitch) (Unl).ws` (BB90306F) | 6F59A850 |
 | Judgement Silversword | WonderSwan Color | [`Judgement Silversword (WonderWitch) (EN v0.9).bps`](Judgement%20Silversword%20(WonderWitch)%20(EN%20v0.9).bps) | `Judgement Silversword (World) (Ja) (WonderWitch) (Unl).wsc` (B2DFE2B6) | 55732697 |
 | Kuttsuke Su | WonderSwan Color | [`Kuttsuke Su (WonderWitch) (EN v0.9).bps`](Kuttsuke%20Su%20(WonderWitch)%20(EN%20v0.9).bps) | `Kuttsuke Su (World) (Ja) (WonderWitch) (Unl).wsc` (09A94F00) | 11A27DE2 |
-| Course Out 2 | WonderSwan Color | [`Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%202%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl).wsc` (4995EB60) | AC1809ED |
+| Course Out 2 | WonderSwan Color | [`Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%202%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch) (Unl).wsc` (4995EB60) | E56B5894 |
 | Kasanegasane | WonderSwan Color | [`Kasanegasane (WonderWitch) (EN v0.9).bps`](Kasanegasane%20(WonderWitch)%20(EN%20v0.9).bps) | `Kasanegasane (World) (Ja) (WonderWitch) (Unl).wsc` (EFA0D4B1) | D88E8317 |
 | Petit PazzLe | WonderSwan Color | [`Petit PazzLe (WonderWitch) (EN v0.9).bps`](Petit%20PazzLe%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit PazzLe (World) (Ja) (WonderWitch) (Unl).wsc` (9C0DFCC5) | BC90F11C |
 | Melodion | WonderSwan Color | [`Melodion (WonderWitch) (EN v0.9).bps`](Melodion%20(WonderWitch)%20(EN%20v0.9).bps) | `Melodion (World) (WonderWitch) (Program) (Unl).wsc` (17F889EA) | DDE16977 |
 | Petit Shooo | WonderSwan Color | [`Petit Shooo (WonderWitch) (EN v0.9).bps`](Petit%20Shooo%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit Shooo (World) (WonderWitch) (Unl).wsc` (5D6A60E0) | 8A9D6870 |
-| Kaikon | WonderSwan Color | [`Kaikon (WonderWitch) (EN v0.9).bps`](Kaikon%20(WonderWitch)%20(EN%20v0.9).bps) | `Kaikon (World) (Ja) (WonderWitch) (Unl).wsc` (F3E39740) | 355F2D39 |
-| Samoner | WonderSwan Color | [`Samoner (WonderWitch) (EN v0.9).bps`](Samoner%20(WonderWitch)%20(EN%20v0.9).bps) | `Samoner (World) (Ja) (WonderWitch) (Unl).wsc` (C59BF216) | 421FB7FA |
+| Kaikon | WonderSwan Color | [`Kaikon (WonderWitch) (EN v0.9).bps`](Kaikon%20(WonderWitch)%20(EN%20v0.9).bps) | `Kaikon (World) (Ja) (WonderWitch) (Unl).wsc` (F3E39740) | 164B50E0 |
+| Samoner | WonderSwan Color | [`Samoner (WonderWitch) (EN v0.9).bps`](Samoner%20(WonderWitch)%20(EN%20v0.9).bps) | `Samoner (World) (Ja) (WonderWitch) (Unl).wsc` (C59BF216) | AA579C69 |
 | Putipati | WonderSwan Color | [`Putipati (v1.11) (WonderWitch) (EN v0.9).bps`](Putipati%20(v1.11)%20(WonderWitch)%20(EN%20v0.9).bps) | `Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl).wsc` (F4B6EEF1) | 136F4441 |
 | Lolita Queen | WonderSwan Color | [`Lolita Queen (WonderWitch) (EN v0.9).bps`](Lolita%20Queen%20(WonderWitch)%20(EN%20v0.9).bps) | `Lolita Queen (World) (WonderWitch) (Unl).wsc` (A1818B41) | EC31A2F8 |
 | Course Out | WonderSwan Color | [`Course Out (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc` (5635E2D6) | 0A9B1959 |
 | Petit SounD | WonderSwan Color | [`Petit SounD (WonderWitch) (EN v0.9).bps`](Petit%20SounD%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit SounD (World) (Ja) (WonderWitch) (Program).wsc` (BB00FD33) | 89B8939E |
-| UnderBabel | WonderSwan Color | [`UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Supporting%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl).wsc` (F0B5886C) | 7FB7F10B |
+| UnderBabel | WonderSwan Color | [`UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Supporting%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl).wsc` (F0B5886C) | 3DB3C569 |
 | Isigarki | WonderSwan Color | [`Isigarki (WonderWitch) (EN v0.9).bps`](Isigarki%20(WonderWitch)%20(EN%20v0.9).bps) | `Isigarki (World) (WonderWitch) (Program) (Unl).wsc` (FFE8CEE7) | FCC17E61 |
 | Saorin Puzzle | WonderSwan Color | [`Saorin Puzzle (WonderWitch) (EN v0.9).bps`](Saorin%20Puzzle%20(WonderWitch)%20(EN%20v0.9).bps) | `Saorin Puzzle (World) (Demo) (WonderWitch) (Unl).wsc` (F32DB2F1) | 0CBC8A6E |
 | Putipati | WonderSwan Color | [`Putipati (v1.12) (WonderWitch) (EN v0.9).bps`](Putipati%20(v1.12)%20(WonderWitch)%20(EN%20v0.9).bps) | `Putipati (World) (v1.12) (WonderWitch) (Unl).wsc` (A109567E) | 80FDF65C |
 | Course Out 3 | WonderSwan Color | [`Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).bps`](Course%20Out%203%20(v0.0.1)%20(WonderWitch)%20(EN%20v0.9).bps) | `Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc` (1143A561) | 93EAC9C0 |
 | 12 Dots Text Viewer | WonderSwan Color | [`12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9).bps`](12%20Dots%20Text%20Viewer%20(v0.55)%20(WonderWitch)%20(EN%20v0.9).bps) | `12 Dots Text Viewer (World) (v0.55) (WonderWitch) (Program) (Unl).wsc` (BB52342C) | F3DB3276 |
 | Tank Move Color | WonderSwan Color | [`Tank Move Color (WonderWitch) (EN v0.9).bps`](Tank%20Move%20Color%20(WonderWitch)%20(EN%20v0.9).bps) | `Tank Move Color (World) (WonderWitch) (Unl).wsc` (EC2E8B11) | 148E6274 |
-| UnderBabel | WonderSwan Color | [`UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Main%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl).wsc` (776D961C) | E5466E2A |
+| UnderBabel | WonderSwan Color | [`UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps`](UnderBabel%20(Main%20Data)%20(WonderWitch)%20(EN%20v0.9).bps) | `UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl).wsc` (776D961C) | 478C1039 |
 | Petit Balls | WonderSwan Color | [`Petit Balls (WonderWitch) (EN v0.9).bps`](Petit%20Balls%20(WonderWitch)%20(EN%20v0.9).bps) | `Petit Balls (World) (WonderWitch) (Unl).wsc` (2F9BAE0A) | 485D0996 |
 | Doukyuu Tantei Oke Solo | WonderSwan Color | [`Doukyuu Tantei Oke Solo (WonderWitch) (EN v0.9).bps`](Doukyuu%20Tantei%20Oke%20Solo%20(WonderWitch)%20(EN%20v0.9).bps) | `Doukyuu Tantei Oke Solo (World) (Ja) (WonderWitch) (Unl).wsc` (65334388) | 469F02F4 |
 | Visual Sequencer MUCOS | WonderSwan Color | [`Visual Sequencer MUCOS (WonderWitch) (EN v0.9).bps`](Visual%20Sequencer%20MUCOS%20(WonderWitch)%20(EN%20v0.9).bps) | `Visual Sequencer MUCOS (World) (Ja) (WonderWitch) (Program) (Unl).wsc` (D008C8CC) | 5D565980 |
 | Mawase Mawase WonderSwan Mawase | WonderSwan Color | [`Mawase Mawase WonderSwan Mawase (WonderWitch) (EN v0.9).bps`](Mawase%20Mawase%20WonderSwan%20Mawase%20(WonderWitch)%20(EN%20v0.9).bps) | `Mawase Mawase WonderSwan Mawase (World) (WonderWitch) (Unl).wsc` (858C53BB) | 1E5162F2 |
-| Biorhythm for WonderWitch | WonderSwan Color | [`Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps`](Biorhythm%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl).wsc` (A5F52B59) | 6EE88E7C |
+| Biorhythm for WonderWitch | WonderSwan Color | [`Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps`](Biorhythm%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) | `Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl).wsc` (A5F52B59) | 9BD337ED |
 | Features | WonderSwan Color | [`Features (WonderWitch) (EN v0.9).bps`](Features%20(WonderWitch)%20(EN%20v0.9).bps) | `Features (World) (WonderWitch) (Unl).wsc` (3C995A4B) | 8A9FFBCA |
 | Project E-Force | WonderSwan Color | [`Project E-Force (2001-11-10) (WonderWitch) (EN v0.9).bps`](Project%20E-Force%20(2001-11-10)%20(WonderWitch)%20(EN%20v0.9).bps) | `Project E-Force (World) (2001-11-10) (Proto) (WonderWitch) (Unl).wsc` (7E86E88E) | 5825EC5D |
 | Project E-Force | WonderSwan Color | [`Project E-Force (2002-05-29) (WonderWitch) (EN v0.9).bps`](Project%20E-Force%20(2002-05-29)%20(WonderWitch)%20(EN%20v0.9).bps) | `Project E-Force (World) (2002-05-29) (Proto) (WonderWitch) (Unl).wsc` (0900B618) | 0D9203B1 |
@@ -181,7 +181,7 @@ English patches for WonderWitch titles of the No-Intro WonderSwan / WonderSwan C
 | Isomon - Get Oh No!! | WonderSwan Color | [`Isomon - Get Oh No!! (WonderWitch) (EN v0.9).bps`](Isomon%20-%20Get%20Oh%20No!!%20(WonderWitch)%20(EN%20v0.9).bps) | `Isomon - Get Oh No!! (World) (Ja) (WonderWitch) (Unl).wsc` (3884DD9F) | CBA4B1B0 |
 | Octopus Mahjong, The | WonderSwan Color | [`Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9).bps`](Octopus%20Mahjong,%20The%20(v0.92)%20(WonderWitch)%20(EN%20v0.9).bps) | `Octopus Mahjong, The (World) (Ja) (v0.92) (WonderWitch) (Unl).wsc` (420FF6CE) | 3ACAD6F7 |
 | Pianica | WonderSwan Color | [`Pianica (WonderWitch) (EN v0.9).bps`](Pianica%20(WonderWitch)%20(EN%20v0.9).bps) | `Pianica (World) (WonderWitch) (Program) (Unl).wsc` (3E16B1AF) | 87553C83 |
-| Alchemist Marie & Elie - Futari no Atelier | WonderSwan Color | [`Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps`](Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20(WonderWitch)%20(EN%20v0.9).bps) | `Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc` (30EF908E) | A1F5FFEF |
+| Alchemist Marie & Elie - Futari no Atelier | WonderSwan Color | [`Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps`](Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20(WonderWitch)%20(EN%20v0.9).bps) | `Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc` (30EF908E) | A8D6B3AB |
 
 ## How to patch
 
@@ -593,7 +593,7 @@ The kana input programs below show Japanese kana on purpose (the kana are what y
 - **GB Yu-Gi-Oh Database**, a card password list for the Game Boy Yu-Gi-Oh! games: all 900 card names (official English names, shortened to fit) and the messages.
 - **Judgement Silversword**, the WonderWitch original of the shooter: the health notice picture.
 - **Kuttsuke Su**, a puzzle game: the title logo, the mode names and descriptions and the error messages.
-- **Course Out 2**, a driving game: the title logo, the credits, the TALL/WIDE choice and the messages.
+- **Course Out 2**, a driving game: the title logo, the credits, the VERT/HORZ (vertical/horizontal play) choice and the messages.
 - **Kasanegasane**, a stacking puzzle: the title logo.
 - **Petit PazzLe**, a sliding-puzzle collection: the mode menu, side panel, options and quit prompt.
 - **Melodion**, a music tool: the report and status messages.
