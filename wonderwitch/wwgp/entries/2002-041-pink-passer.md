@@ -9,6 +9,7 @@ Genjiro Iikawa · Sports simulation with adventure elements
 *Games · 1 FX · 12 FR*
 
 
+
 ## English patch
 
 ![Pink Passer, English patch](img/Pink-Passer-World-Ja-v0-01-Proto-WonderWitch-Unl.png)

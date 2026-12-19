@@ -8,6 +8,7 @@ Runark Machida · Action RPG
 
 *Games · 26 FX · 1 IL · 12 FR*
 
+
 ## English patch
 
 ![Darkhero Figment 2, English patch](img/Darkhero-Figment-2-World-Ja-WonderWitch-Unl.png)

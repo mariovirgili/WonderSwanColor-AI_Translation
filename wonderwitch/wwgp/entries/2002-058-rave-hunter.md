@@ -8,6 +8,7 @@ PASTEL GRADATION · Dance puzzle
 
 *Games · 1 FX · 1 IL*
 
+
 ## English patch
 
 ![Rave Hunter, English patch](img/Rave-Hunter-World-WonderWitch-Unl.png)

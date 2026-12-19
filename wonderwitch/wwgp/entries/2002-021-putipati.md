@@ -8,6 +8,7 @@ Kenta Cho (ABA. "Saba") · Bubble-popping action
 
 *Games · 1 FX*
 
+
 ## English patch
 
 ![Putipati (v1.11), English patch](img/Putipati-World-v1-11-WonderWitch-WWGP2002-Unl.png)

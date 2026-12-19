@@ -8,6 +8,7 @@ Ichiro Mitsuhashi · Action shooter
 
 *Games · 1 FX · 1 IL*
 
+
 ## English patch
 
 ![Canon Hockey, English patch](img/Canon-Hockey-World-WonderWitch-Unl.png)

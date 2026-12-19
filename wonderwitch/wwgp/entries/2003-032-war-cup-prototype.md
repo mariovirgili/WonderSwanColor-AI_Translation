@@ -8,7 +8,12 @@ Genjiro Iikawa · Sports RPG
 
 *Games · WonderSwan Color · 49 FX · 1 FR*
 
+
 ## English patch
+
+![War Cup, English patch](img/War-Cup-World-Ja-Proto-WonderWitch-Unl.png)
+
+- [War Cup (WonderWitch) (EN v0.9).bps](../../patches/War%20Cup%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc`
 
 ![War Cup, English patch](img/War-Cup-World-Ja-Proto-WonderWitch-Unl.png)
 

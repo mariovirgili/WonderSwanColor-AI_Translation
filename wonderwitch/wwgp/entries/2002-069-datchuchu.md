@@ -8,6 +8,7 @@ Terotero, a programmer still taking life one day at a time · Puzzle
 
 *Games · 1 FX*
 
+
 ## English patch
 
 ![Datchuchu, English patch](img/Datchuchu-World-Ja-WonderWitch-Unl.png)

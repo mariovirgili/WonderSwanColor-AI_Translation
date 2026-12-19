@@ -9,6 +9,7 @@ Hiroaki Nakamura
 *Open · 1 FX*
 
 
+
 ## English patch
 
 ![GPS TOOL for WonderSwan, English patch](img/GPS-TOOL-for-WonderSwan-World-Ja-WonderWitch-Unl.png)

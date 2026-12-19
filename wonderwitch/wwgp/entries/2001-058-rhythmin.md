@@ -8,6 +8,7 @@ Shinichi Uchimura
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Rhythmin, English patch](img/Rhythmin-World-Ja-WonderWitch-Unl.png)

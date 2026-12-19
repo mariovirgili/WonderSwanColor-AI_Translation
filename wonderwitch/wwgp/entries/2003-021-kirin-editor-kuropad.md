@@ -8,6 +8,7 @@ JEKYLL · Text editor
 
 *Challenge · WonderSwan Color · 1 FX*
 
+
 ## English patch
 
 ![Kirin Editor + Kuro Pad, English patch](img/Kirin-Editor-Kuro-Pad-World-Ja-WonderWitch-Unl.png)

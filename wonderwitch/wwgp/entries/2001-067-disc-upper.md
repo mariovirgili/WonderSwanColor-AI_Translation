@@ -8,6 +8,7 @@ Masaki Oki
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Disc Upper, English patch](img/Disc-Upper-World-WonderWitch-Unl.png)

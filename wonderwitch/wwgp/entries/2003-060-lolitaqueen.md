@@ -8,6 +8,7 @@ Takahiro Inoki · Action puzzle
 
 *Games · WonderSwan Color · 1 FX*
 
+
 ## English patch
 
 ![Lolita Queen, English patch](img/Lolita-Queen-World-WonderWitch-Unl.png)

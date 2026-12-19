@@ -8,6 +8,7 @@ Takanori Udagawa
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Triangle, English patch](img/Triangle-World-WonderWitch-Unl.png)

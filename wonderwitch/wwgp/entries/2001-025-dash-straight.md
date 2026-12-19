@@ -8,6 +8,7 @@ Kuniharu Ogura
 
 *Open · 3 FX*
 
+
 ## English patch
 
 ![Dash Straight, English patch](img/Dash-Straight-World-Ja-WonderWitch-Unl.png)

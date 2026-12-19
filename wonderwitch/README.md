@@ -7,6 +7,10 @@ This section holds:
 - the **WWGP English catalogue**: a card for each of the 278 WWGP 2001-2003 entries, with the English reading copies of its manuals and the links to Qute's original archive;
 - a place for each No-Intro WonderWitch title, where its English translation patch (`.bps`) will go once it is released.
 
+## Gallery
+
+**[WonderWitch gallery](GALLERY.md)**: a clickable picture for every No-Intro WonderWitch title, linking to its card or section with the patch.
+
 ## WWGP English catalogue
 
 **[WonderWitch Grand Prix 2001-2003](wwgp/README.md)**: the 278 contest entries by year, each with its own card: credits, the original short description, the links to its files and catalogue on Qute's original site, the SHA-256 of the downloads, and the English reading copies of its manuals (unofficial, machine-assisted translations). Also the contest's event pages (rules, entry forms, results) in English.
@@ -1829,3 +1833,210 @@ One section per title of the No-Intro WonderWitch dumps (games and demos; the to
   - `Yuuki Paint (World) (v1.20) (WonderWitch) (Unl)`
 - WWGP card: [WWGP 2001 No. 98](wwgp/entries/2001-098-yuuki-paint.md)
 - English patch: [EN v0.9 (v1.01 dump)](patches/Yuuki%20Paint%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.20 dump)](patches/Yuuki%20Paint%20(v1.20)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+## Tools and other dumps
+
+The No-Intro dumps that are not games or demos of the WWGP list above: WonderWitch tools and programs, aftermarket releases and the commercial demo.
+
+### 12 Dots Text Viewer (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `12 Dots Text Viewer (World) (v0.55) (WonderWitch) (Program) (Unl)`
+- English patch: [EN v0.9](patches/12%20Dots%20Text%20Viewer%20(v0.55)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### 3D Mapping Tool (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `3D Mapping Tool (World) (v1.10) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 73](wwgp/entries/2001-073-3d-mapping-tool.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### Alchemist Marie & Elie - Futari no Atelier (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch)`
+- English patch: [EN v0.9](patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Biorhythm for WonderWitch (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 103](wwgp/entries/2001-103-biorhythm-for-wonderswan.md)
+- English patch: [EN v0.9](patches/Biorhythm%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Broom (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Broom (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 47](wwgp/entries/2002-047-broom-mobile-programming-environment.md)
+- English patch: [EN v0.9](patches/Broom%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Cardinal Sins - Recycle Edition (WSC)
+
+- System: WonderSwan Color
+- No-Intro dumps:
+  - `Cardinal Sins - Recycle Edition (World) (Ja) (v1.00) (WonderWitch) (Aftermarket) (Unl)`
+  - `Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch) (Aftermarket) (Unl)`
+  - `Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl)`
+- English patch: [EN v0.9 (v1.00 dump)](patches/Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.00)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.01 dump)](patches/Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.01)%20(WonderWitch)%20(EN%20v0.9).bps), [EN v0.9 (v1.02 dump)](patches/Cardinal%20Sins%20-%20Recycle%20Edition%20(v1.02)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Exnos (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Exnos (World) (Ja) (WonderWitch) (Program) (Unl)`
+- English patch: [EN v0.9](patches/Exnos%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### HG-voice-player + Sound Sample (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `HG-voice-player + Sound Sample (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 28](wwgp/entries/2002-028-hg-voice-player-ver-0-01.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### Honey (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Honey (World) (Ja) (v0.4) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 12](wwgp/entries/2002-012-honey-non-flash-v0-4-2001-03-18.md)
+- English patch: [EN v0.9](patches/Honey%20(v0.4)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Isigarki (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Isigarki (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2003 No. 6](wwgp/entries/2003-006-isigarki-stone-wall.md)
+- English patch: [EN v0.9](patches/Isigarki%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Melodion (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Melodion (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 117](wwgp/entries/2001-117-pianica-melodion.md)
+- English patch: [EN v0.9](patches/Melodion%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Neko no Me Byua (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Neko no Me Byua (World) (WonderWitch) (Program) (Unl)`
+- English patch: [EN v0.9](patches/Neko%20no%20Me%20Byua%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Petit SounD (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Petit SounD (World) (Ja) (WonderWitch) (Program)`
+- WWGP card: [2002 No. 38](wwgp/entries/2002-038-petit-sound.md)
+- English patch: [EN v0.9](patches/Petit%20SounD%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Pianica (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Pianica (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 117](wwgp/entries/2001-117-pianica-melodion.md)
+- English patch: [EN v0.9](patches/Pianica%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Pocket Musician (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Pocket Musician (World) (Ja) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 63](wwgp/entries/2001-063-pocketmusician-version-1-00.md)
+- English patch: [EN v0.9](patches/Pocket%20Musician%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Ritual (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Ritual (World) (Ja) (Demo) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2003 No. 28](wwgp/entries/2003-028-ritual.md)
+- English patch: [EN v0.9](patches/Ritual%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### SE-Tester (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `SE-Tester (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 157](wwgp/entries/2001-157-se-tester-ver-0-00.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### SMFPlay (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `SMFPlay (World) (Ja) (v0.1) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 145](wwgp/entries/2001-145-smfplay-standard-midi-file-player.md)
+- English patch: [EN v0.9](patches/SMFPlay%20(v0.1)%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Text Putter (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Text Putter (World) (Ja) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 97](wwgp/entries/2001-097-text-putter.md)
+- English patch: not needed (kana input program: the kana on screen are what you type).
+
+### Visual Sequencer MUCOS (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `Visual Sequencer MUCOS (World) (Ja) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 81](wwgp/entries/2002-081-visual-sequencer-mucos.md)
+- English patch: [EN v0.9](patches/Visual%20Sequencer%20MUCOS%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### WonderCell (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `WonderCell (World) (v0.2) (WonderWitch) (Aftermarket) (Unl)`
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### WonderCommand (WSC)
+
+- System: WonderSwan Color
+- No-Intro dump:
+  - `WonderCommand (World) (WonderWitch) (Program)`
+- WWGP card: [2001 No. 8](wwgp/entries/2001-008-wondercommand.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### WonderWitch EP-NET (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `WonderWitch EP-NET (World) (Ja) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 16](wwgp/entries/2002-016-ep-net.md)
+- English patch: [EN v0.9](patches/WonderWitch%20EP-NET%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### WWTerm (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `WWTerm (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2001 No. 21](wwgp/entries/2001-021-wwterm.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).
+
+### Yoneshichi Note TR2 (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Yoneshichi Note TR2 (World) (Ja) (WonderWitch) (Program) (Unl)`
+- English patch: [EN v0.9](patches/Yoneshichi%20Note%20TR2%20(WonderWitch)%20(EN%20v0.9).bps) (see [WonderWitch patches](patches/README.md))
+
+### Ze Sound Player + Sample Music (WS)
+
+- System: WonderSwan
+- No-Intro dump:
+  - `Ze Sound Player + Sample Music (World) (WonderWitch) (Program) (Unl)`
+- WWGP card: [2002 No. 66](wwgp/entries/2002-066-ze-sound-player0-10.md)
+- English patch: not needed (checked in an emulator: no Japanese on screen).

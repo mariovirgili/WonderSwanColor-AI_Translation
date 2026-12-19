@@ -8,6 +8,7 @@ Keiichi Tago and Kazushi Takunami
 
 *Open · 9 FX*
 
+
 ## English patch
 
 ![Evil Dragon, English patch](img/Evil-Dragon-World-WonderWitch-Unl.png)

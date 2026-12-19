@@ -8,6 +8,7 @@ Keiji Tomoda
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Frontier, English patch](img/Frontier-World-Ja-WonderWitch-Unl.png)

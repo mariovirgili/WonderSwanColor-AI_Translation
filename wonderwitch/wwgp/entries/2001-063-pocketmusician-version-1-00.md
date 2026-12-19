@@ -8,6 +8,16 @@ tuka
 
 *Open · 1 FX*
 
+
+
+## English patch
+
+![Pocket Musician, English patch](img/Pocket-Musician-World-Ja-WonderWitch-Program-Unl.png)
+
+- [Pocket Musician (WonderWitch) (EN v0.9).bps](../../patches/Pocket%20Musician%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Pocket Musician (World) (Ja) (WonderWitch) (Program) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [PM100.lzh](http://wwgp.qute.co.jp/2001/entry/00063/PM100.lzh) — Original package · 26.2 KiB

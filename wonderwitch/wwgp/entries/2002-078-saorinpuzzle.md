@@ -8,6 +8,7 @@ Takahiro Inoki · Action puzzle
 
 *Games · 1 FX*
 
+
 ## English patch
 
 ![Saorin Puzzle, English patch](img/Saorin-Puzzle-World-Demo-WonderWitch-Unl.png)

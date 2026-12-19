@@ -8,6 +8,16 @@ Kensuke Mamizu · Sequencer
 
 *Tools · 2 FX · 2 IL*
 
+
+
+## English patch
+
+![Visual Sequencer MUCOS, English patch](img/Visual-Sequencer-MUCOS-World-Ja-WonderWitch-Program-Unl.png)
+
+- [Visual Sequencer MUCOS (WonderWitch) (EN v0.9).bps](../../patches/Visual%20Sequencer%20MUCOS%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Visual Sequencer MUCOS (World) (Ja) (WonderWitch) (Program) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [mucos.lzh](http://wwgp.qute.co.jp/2002/entry/00081/mucos.lzh) — Original package · 52.7 KiB

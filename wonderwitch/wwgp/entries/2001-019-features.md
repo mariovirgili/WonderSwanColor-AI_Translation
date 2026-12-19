@@ -8,11 +8,16 @@ Minoru Yoshida
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Features (v2.001), English patch](img/Features-World-v2-001-WonderWitch-Unl.png)
 
 - [Features (v2.001) (WonderWitch) (EN v0.9).bps](../../patches/Features%20(v2.001)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Features (World) (v2.001) (WonderWitch) (Unl).ws`
+
+![Features, English patch](img/Features-World-WonderWitch-Unl.png)
+
+- [Features (WonderWitch) (EN v0.9).bps](../../patches/Features%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Features (World) (WonderWitch) (Unl).wsc`
 
 How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
 

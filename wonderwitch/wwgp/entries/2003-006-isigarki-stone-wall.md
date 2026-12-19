@@ -8,6 +8,16 @@ Genjiro Iikawa · GPS navigation utility
 
 *Freestyle · WonderSwan Color \[PC\] · 1 FX · 1 FR*
 
+
+
+## English patch
+
+![Isigarki, English patch](img/Isigarki-World-WonderWitch-Program-Unl.png)
+
+- [Isigarki (WonderWitch) (EN v0.9).bps](../../patches/Isigarki%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Isigarki (World) (WonderWitch) (Program) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [isigarki.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00006/isigarki.lzh) — Original package · 203.2 KiB

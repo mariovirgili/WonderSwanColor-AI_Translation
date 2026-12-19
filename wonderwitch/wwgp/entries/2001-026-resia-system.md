@@ -8,6 +8,7 @@ Ennui
 
 *Open · 14 FX*
 
+
 ## English patch
 
 ![ReSiA System (v0.10), English patch](img/ReSiA-System-World-Ja-v0-10-Proto-WonderWitch-Unl.png)

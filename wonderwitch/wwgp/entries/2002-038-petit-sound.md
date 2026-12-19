@@ -8,6 +8,16 @@ La Tache · Sound editor
 
 *Tools · 8 FX*
 
+
+
+## English patch
+
+![Petit SounD, English patch](img/Petit-SounD-World-Ja-WonderWitch-Program.png)
+
+- [Petit SounD (WonderWitch) (EN v0.9).bps](../../patches/Petit%20SounD%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Petit SounD (World) (Ja) (WonderWitch) (Program).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [psound.lzh](http://wwgp.qute.co.jp/2002/entry/00038/psound.lzh) — Original package · 156.2 KiB

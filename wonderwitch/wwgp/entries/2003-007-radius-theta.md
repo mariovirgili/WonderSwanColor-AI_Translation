@@ -8,6 +8,14 @@ Effect · Rotating action
 
 *Games · WonderSwan / WonderSwan Color · 2 FX*
 
+## English patch
+
+![Radius Theta, English patch](img/Radius-Theta-World-WonderWitch-Unl.png)
+
+- [Radius Theta (WonderWitch) (EN v0.9).bps](../../patches/Radius%20Theta%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Radius Theta (World) (WonderWitch) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [rth100w.lzh](http://wwgp.qute.co.jp/2003/entries/entries/00007/rth100w.lzh) — Original package · 31.2 KiB

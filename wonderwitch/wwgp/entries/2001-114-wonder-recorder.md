@@ -8,6 +8,7 @@ Effect
 
 *Open · 1 FX · 1 FR*
 
+
 ## English patch
 
 ![Wonder Recorder (v1.00), English patch](img/Wonder-Recorder-World-Ja-v1-00-WonderWitch-WWGP2001-Unl.png)

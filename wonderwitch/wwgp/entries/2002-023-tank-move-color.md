@@ -8,6 +8,14 @@ Kuniharu Ogura · Tank maneuvering
 
 *Games · 1 FX*
 
+## English patch
+
+![Tank Move Color, English patch](img/Tank-Move-Color-World-WonderWitch-Unl.png)
+
+- [Tank Move Color (WonderWitch) (EN v0.9).bps](../../patches/Tank%20Move%20Color%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Tank Move Color (World) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [tmove\_cr.LZH](http://wwgp.qute.co.jp/2002/entry/00023/tmove_cr.LZH) — Original package · 33.7 KiB

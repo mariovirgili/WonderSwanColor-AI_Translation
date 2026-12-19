@@ -8,6 +8,20 @@ Seiji Kikuchi
 
 *Open · 4 FX*
 
+
+
+## English patch
+
+![Melodion, English patch](img/Melodion-World-WonderWitch-Program-Unl.png)
+
+- [Melodion (WonderWitch) (EN v0.9).bps](../../patches/Melodion%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Melodion (World) (WonderWitch) (Program) (Unl).wsc`
+
+![Pianica, English patch](img/Pianica-World-WonderWitch-Program-Unl.png)
+
+- [Pianica (WonderWitch) (EN v0.9).bps](../../patches/Pianica%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Pianica (World) (WonderWitch) (Program) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [pia\_mel.lzh](http://wwgp.qute.co.jp/2001/entry/00117/pia_mel.lzh) — Original package · 27.3 KiB

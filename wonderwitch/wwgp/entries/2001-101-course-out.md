@@ -8,6 +8,7 @@ Exiat
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Course Out (v0.0.1), English patch](img/Course-Out-World-Ja-v0-0-1-Proto-WonderWitch-Unl.png)

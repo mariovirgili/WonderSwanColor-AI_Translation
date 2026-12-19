@@ -8,6 +8,16 @@ Pholon
 
 *Open*
 
+
+
+## English patch
+
+![SMFPlay (v0.1), English patch](img/SMFPlay-World-Ja-v0-1-WonderWitch-Program-Unl.png)
+
+- [SMFPlay (v0.1) (WonderWitch) (EN v0.9).bps](../../patches/SMFPlay%20(v0.1)%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `SMFPlay (World) (Ja) (v0.1) (WonderWitch) (Program) (Unl).ws`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [SMFPlay.LZH](http://wwgp.qute.co.jp/2001/entry/00145/SMFPlay.LZH) — Original package · 9.0 KiB

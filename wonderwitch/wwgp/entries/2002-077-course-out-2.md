@@ -8,6 +8,7 @@ Exiat · Scrolling action
 
 *Games · 1 FX*
 
+
 ## English patch
 
 ![Course Out 2 (v0.0.1), English patch](img/Course-Out-2-World-Ja-v0-0-1-WonderWitch-Unl.png)

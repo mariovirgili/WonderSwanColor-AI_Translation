@@ -8,6 +8,7 @@ Kensuke Mamizu
 
 *Open · 4 FX*
 
+
 ## English patch
 
 ![Pastel Fantasy Deluxe, English patch](img/Pastel-Fantasy-Deluxe-World-WonderWitch-Unl.png)

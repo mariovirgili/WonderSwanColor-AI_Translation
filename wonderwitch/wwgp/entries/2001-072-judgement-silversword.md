@@ -8,6 +8,7 @@ M-KAI
 
 *Open · 1 FX · 1 IL · 10 FR*
 
+
 ## English patch
 
 ![Judgement Silversword, English patch](img/Judgement-Silversword-World-Ja-WonderWitch-Unl.png)

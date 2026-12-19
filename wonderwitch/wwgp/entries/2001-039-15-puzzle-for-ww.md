@@ -8,6 +8,7 @@ Kenji Katayanagi
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![15 Puzzle for WW, English patch](img/15-Puzzle-for-WW-World-Ja-WonderWitch-Unl.png)

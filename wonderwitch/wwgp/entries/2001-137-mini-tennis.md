@@ -8,6 +8,7 @@ Kei
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Mini Tennis, English patch](img/Mini-Tennis-World-WonderWitch-Unl.png)

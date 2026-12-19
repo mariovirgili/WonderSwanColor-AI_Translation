@@ -8,6 +8,7 @@ Ennui · Character raising
 
 *Games · WonderSwan Color · 23 FX*
 
+
 ## English patch
 
 ![House Keeper - 1.5 Generation, English patch](img/House-Keeper-1-5-Generation-World-Ja-Proto-WonderWitch-Unl.png)

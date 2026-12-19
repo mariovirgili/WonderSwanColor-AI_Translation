@@ -8,6 +8,7 @@ JUNSON · Action shooter
 
 *Games · WonderSwan Color · 1 FX*
 
+
 ## English patch
 
 ![Moverang, English patch](img/Moverang-World-WonderWitch-Unl.png)

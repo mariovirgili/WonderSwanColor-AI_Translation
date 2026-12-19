@@ -8,6 +8,15 @@ hiro
 
 *Open · 2 FX*
 
+
+## English patch
+
+![Biorhythm for WonderWitch, English patch](img/Biorhythm-for-WonderWitch-World-Ja-WonderWitch-Program-Unl.png)
+
+- [Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps](../../patches/Biorhythm%20for%20WonderWitch%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Biorhythm for WonderWitch (World) (Ja) (WonderWitch) (Program) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [bio.zip](http://wwgp.qute.co.jp/2001/entry/00103/bio.zip) — Original package · 31.5 KiB

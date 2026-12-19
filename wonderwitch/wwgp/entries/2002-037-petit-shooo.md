@@ -8,6 +8,7 @@ La Tache · Shooter
 
 *Games · 6 FX*
 
+
 ## English patch
 
 ![Petit Shooo, English patch](img/Petit-Shooo-World-WonderWitch-Unl.png)

@@ -8,6 +8,7 @@ Kiss Communication Production Committee · Romance and communication action game
 
 *Games · WonderSwan · 1 FX*
 
+
 ## English patch
 
 ![Kiss Communication, English patch](img/Kiss-Communication-World-Ja-WonderWitch-Unl.png)

@@ -8,6 +8,7 @@ Runark Machida · Fighting action
 
 *Games · WonderSwan Color · 18 FX · 1 IL · 10 FR*
 
+
 ## English patch
 
 ![Es=Loss Zero Side, English patch](img/Es-Loss-Zero-Side-World-Ja-WonderWitch-Unl.png)

@@ -8,6 +8,7 @@ Yuuki Yonezawa (Yuuki!)
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Yuuki Paint (v1.01), English patch](img/Yuuki-Paint-World-v1-01-WonderWitch-WWGP2001-Unl.png)

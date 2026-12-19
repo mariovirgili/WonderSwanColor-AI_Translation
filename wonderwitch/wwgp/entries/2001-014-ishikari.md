@@ -8,6 +8,7 @@ Akiyoshi Hanai
 
 *Open · 1 FX · 8 FR*
 
+
 ## English patch
 
 ![Ishikari, English patch](img/Ishikari-World-Ja-WonderWitch-Unl.png)

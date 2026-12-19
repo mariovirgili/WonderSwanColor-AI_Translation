@@ -8,6 +8,7 @@ TOMOHIRO · ADV RPG
 
 *Games · WonderSwan Color · 1 FX · 1 IL · 36 FR*
 
+
 ## English patch
 
 ![Illusion Garden, English patch](img/Illusion-Garden-World-Ja-WonderWitch-Unl.png)

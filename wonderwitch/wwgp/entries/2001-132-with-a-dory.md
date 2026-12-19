@@ -8,6 +8,7 @@ Smaug, Bato and Nofu
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![With a Dory, English patch](img/With-a-Dory-World-Ja-Proto-WonderWitch-Unl.png)

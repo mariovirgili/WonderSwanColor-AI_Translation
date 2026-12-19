@@ -8,6 +8,7 @@ KP (Keisuke Nomura) · Puzzle
 
 *Games · 2 FX · 2 FR*
 
+
 ## English patch
 
 ![Samegame for WSC, English patch](img/Samegame-for-WSC-World-WonderWitch-Unl.png)

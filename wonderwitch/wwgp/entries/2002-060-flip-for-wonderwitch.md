@@ -8,6 +8,14 @@ Takayuki Nakanishi (hIDDEN) · Action puzzle
 
 *Games · 2 FX*
 
+## English patch
+
+![Flip, English patch](img/Flip-World-Proto-WonderWitch-Unl.png)
+
+- [Flip (WonderWitch) (EN v0.9).bps](../../patches/Flip%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Flip (World) (Proto) (WonderWitch) (Unl).wsc`
+
+How to apply it, what is translated and the known issues: [WonderWitch patches](../../patches/README.md).
+
 ## Download from Qute (original archive)
 
 - [Flip.lzh](http://wwgp.qute.co.jp/2002/entry/00060/Flip.lzh) — Original package · 245.1 KiB

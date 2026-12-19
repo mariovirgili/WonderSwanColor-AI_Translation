@@ -8,7 +8,12 @@ Katsuhiro Shishido
 
 *Open · 1 FX*
 
+
 ## English patch
+
+![Taisen Othello Game, English patch](img/Taisen-Othello-Game-World-Ja-WonderWitch-Unl.png)
+
+- [Taisen Othello Game (WonderWitch) (EN v0.9).bps](../../patches/Taisen%20Othello%20Game%20(WonderWitch)%20(EN%20v0.9).bps) for the No-Intro dump `Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws`
 
 ![Taisen Othello Game, English patch](img/Taisen-Othello-Game-World-Ja-WonderWitch-Unl.png)
 

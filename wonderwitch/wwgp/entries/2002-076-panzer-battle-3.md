@@ -8,6 +8,7 @@ koro · Card game
 
 *Games · 1 FX*
 
+
 ## English patch
 
 ![Panzer Battle 3 (v3.00), English patch](img/Panzer-Battle-3-World-Ja-v3-00-WonderWitch-Unl.png)

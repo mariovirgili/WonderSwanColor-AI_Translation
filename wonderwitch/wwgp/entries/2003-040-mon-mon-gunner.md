@@ -8,6 +8,7 @@ Atsushi Hashimoto / Tomohiro Yoshikawa / Tomoko Yamashita · Falling-block puzzl
 
 *Games · WonderSwan Color · 1 FX · 1 IL · 34 FR*
 
+
 ## English patch
 
 ![Monmon Gunner, English patch](img/Monmon-Gunner-World-Ja-WonderWitch-Unl.png)

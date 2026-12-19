@@ -8,6 +8,7 @@ A college student who started learning C thanks to WonderWitch
 
 *Open · 1 FX*
 
+
 ## English patch
 
 ![Ping Pong Spy, English patch](img/Ping-Pong-Spy-World-Ja-WonderWitch-Unl.png)
